@@ -1,0 +1,293 @@
+\section{Local comparisons}\label{app:local}
+
+\subsection{The two moments at the principal level}
+
+Let \(A^\flat\) use the cut Bessel functions of
+Lemma~\ref{lem:real-cutoff}. By Corollary~\ref{cor:real-absolute-tail},
+for each \(c,s\) the sum over \(c'\) of the integrated norms of
+the kernel differences is at most \(\nu b^{-k^3 f}/2\).
+Squaring this sum bounds the sum of its squares and gives
+\[
+ \mathcal E(A_T-A_T^\flat,\Omega)
+ \le \tfrac14|\GG|\cdot\#\{c\}\, b^{-2k^3 f}
+ \le b^{-30}E_1 .
+\]
+Here \(|\GG|\le g^{fr^2}\), \(g\le b^{23}\), \(d_c\ge\#\{c\}\),
+\(r<2k\) and \(2k^3 f-23fr^2\ge30\).
+
+Use the rational discriminant
+\(D_n\bar D_n-N^2D_\varrho\bar D_\varrho\) and the link
+of Section~\ref{sec:open-cell-coordinates}.
+At nonzero discriminant let \(w\) bound the sum of the retained
+single-link squares divided by \(\nu^2\). Take \(C_0\ge E_1\),
+with \(C_0\ge\tau^{20}E_1\) if the exceptional flag position can
+occur. If some link is omitted, require
+\(C_0\ge\tau^{12}E_0/X_0^k\), where \(X_0\) is the product
+of the norms of the marked vector-fixing constraints.
+For level \(j\), put \(d_j=j-\min(j,\varrho)\) and
+\[
+ V_j=
+ \begin{cases}
+ E_0& j=\varrho+1,\\
+ \tau^{13-32j}E_1&0\le j\le\varrho .
+ \end{cases}
+\]
+The nonzero-discriminant terms have level \(j=\varrho+1\).
+On the degenerate part, unfold the class cutoffs and integrate
+over the lattice quotient of the common unipotent subgroup.
+Translation annihilates the integral if the relative character
+is nontrivial there. By the product formula the triviality
+condition is exactly agreement of the finite characters.
+Then Section~\ref{sec:link-discriminant} gives the level
+\(0\le j\le\varrho\), with nonzero \(j\)-th leading minor and
+a common norm-one leading coefficient in each subsequent position.
+
+Choose representatives modulo the two frame-fixing unipotent
+lattices with bounded real frame coordinates.
+Let \(F_\gamma\) be the gauge of such a
+term at level \(j\). Its numerator is the larger of the
+product of the real absolute values of the frame invariant
+and \(N^f|N_{E/\Q}(D_j)|/N^{2fd_j}\).
+Its denominator is the product of the two finite indices
+of the spans of the first \(\min(j,\varrho)\) conjugate
+rows in the corresponding full isotropic row spans.
+Propositions~\ref{prop:real-large-class} and~\ref{prop:real-thin-class}
+bound the cut amplitude divided by \(\nu\). In the large-class
+bound the normalization of Section~\ref{sec:finite-cell-energy}
+uses \(\prod_a c_a=v_E^n/S_0^2\), with \(S_0=\prod_{v,a}l_{v,a}\)
+and \(S_1=F_{\rm sc}\). Thus
+\[
+ r_0^2=\frac{c_G^f S_1^2}{B_\infty^2 S_0^2},\qquad
+ C_*=M_0N^{kf}g^{f\varrho(2k+2\varrho+1)}c_* .
+\]
+With \(d_I=B_\infty\) and \(v_E=m_E^f\) this gives the
+large-class normalization. In both cases the bound is
+\[
+ \alpha_j(\gamma)=\tau^2\left(
+  \frac{V_j}{M_0 g^{2kf\min(j,\varrho)} F_\gamma^{k+1}}
+                        \right)^{1/2},\qquad
+ M_0=|\overline{\mathsf S}|\,\#\{c\}\,N^{-kf}.
+\]
+Take two representatives over the same \(c,s,c'\).
+Let \(T^\circ\) be the image in the positive middle space
+of the common link, requiring both components to be
+orthogonal to the middle negative vector. Write
+\(c_T=k-\dim T^\circ\) and \(D_T\) for the discriminant
+of its intersection with the class lattice. For \(\gamma\)
+denote by \(o_\gamma\) the index of the frame-pairing
+values on that intersection and by \(s_\gamma\) the
+saturation index of the two isotropic frames together.
+Set \(P_\gamma=D_To_\gamma s_\gamma\).
+The lattice comparison in Appendix~\ref{sec:link-discriminant}
+gives
+\begin{equation}\label{eq:pair-input}
+  P_\gamma P_{\gamma'} X'^{\,2}
+       \le (2/g)^{2if} F_\gamma F_{\gamma'},\qquad
+  c_T\le i+d_j .
+\end{equation}
+The integer \(i\ge0\) is zero only for equal links.
+The factor \(X'\) is \(X_0\) for \(j=\varrho+1,\ i=0\),
+and one otherwise.
+
+The summable weights of the two terms are
+\[
+ w_{\gamma,\gamma'}=
+ \frac{D_T^{-k-1}
+     (g^{2f\min(j,\varrho)}o_\gamma s_{\gamma'})^{-k}}
+      {M_0(2\tau^2)^{c_T}} .
+\]
+Their total over ordered pairs at level \(j\) is at most
+\(2\tau^2\), by Appendix~\ref{sec:link-count}.
+In the product of class sizes use
+\(F_\gamma F_{\gamma'}\ge D_T^2\) for the factor with
+exponent \(-1/2\), and \eqref{eq:pair-input} for the
+factor with exponent \(-k/2\). This gives
+\[
+ \alpha_j(\gamma)\alpha_j(\gamma')
+ \le \frac{\tau^4 V_j(2\tau^2)^{d_j}c_{\rm ind}^{\,i}}{X'^{\,k}}
+             (w_{\gamma,\gamma'}w_{\gamma',\gamma})^{1/2}.
+\]
+Here \((2\tau^2)^{c_T}(2/g)^{ikf}\le
+(2\tau^2)^{d_j}c_{\rm ind}^{\,i}\).
+The prefactor is at most \(C_0/\tau^3\).
+For \(j=\varrho+1,\ i>0\), use
+\(\tau^{18}c_{\rm ind} E_0\le E_1\) and
+\(c_{\rm ind}\le1\). For \(j=\varrho+1,\ i=0\), an
+equal link is in this error only if omitted, and
+\(\tau^{12}E_0/X_0^k\le C_0\).
+For \(1\le j\le\varrho\) the prefactor is at most
+\(\tau^{17-32j}E_1\), and the exceptional-position assumption
+gives \(C_0/\tau^3\) at \(j=0\).
+After removing the retained squares the arithmetic--geometric
+mean and the weight sum give an error at level \(j\) of at most
+\[
+           2C_0/\tau\le C_0 b^{-30}4^{-(\varrho+1-j)}.
+\]
+Use \(kf/4\ge31+\varrho+1-j\) and \(b\ge1000\).
+Adjoin the degenerate levels in order starting with zero
+amplitude. At each step the lower-level sum and the next
+level have energy at most the displayed bound, so the enlarged
+sum costs at most four times that bound. This gives
+\(C_0b^{-30}\) for the entire degenerate amplitude.
+
+Apply the weighted triangle inequality for the squared norm
+with \(\epsilon=b^{-4}\), first to truncation and then to
+the degenerate part. The top-level error gives
+\begin{align*}
+ \mathcal E(A_T,\Omega)&\le (1+\epsilon)^2 w+
+ b^{-30}C_0\bigl((1+\epsilon)^2+(2+\epsilon)(1+\epsilon^{-1})\bigr)\\
+ &\le (1+b^{-4})^2w+b^{-12}C_0 ,
+\end{align*}
+since the parenthesis is at most \(8+4b^4\).
+Use \(w=0\) for \eqref{eq:off-energy}.
+
+For \eqref{eq:total-energy}, consider a set \(\Sigma\) of
+marked places above \(g_0\). At each \(w\in\Sigma\) fix a
+nonzero frame vector in the standard action or the dual
+action. Let \(\Omega_\Sigma\) consist of the elements fixing
+all these vectors, with the additional restriction that
+at some chosen place over \(g_0\) all the leading frame
+minors are nonzero. The additional restriction is omitted
+if \(\Sigma\) consists of all the chosen places over \(g_0\).
+With \(Y_\Sigma=b^{-6k|\Sigma|}E_0\), the single-link
+quadratic sum on this set is bounded by
+\((1+b^{-4})Y_\Sigma\) by \eqref{eq:finite-cell-single-link},
+with the same marked vector conditions. To apply the coarse estimate
+with \(C_0=Y_\Sigma\), note that
+\(\tau^{20}E_1\le \tau^{-24}E_0\le Y_\Sigma\).
+Links are omitted only if \(|\Sigma|=f\), when
+\(X_0=g_0^f\) and \(\tau^{12}g_0^{-kf}\le b^{-7kf}\le
+b^{-6kf}\). Thus the coarse estimate implies
+\begin{equation}\label{eq:fixingset}
+ \mathcal E(A,\Omega_\Sigma)
+ \le (1-b^{-4})(1+9b^{-4})Y_\Sigma .
+\end{equation}
+In fact \((1+t)^3+t^3\le(1-t)(1+9t)\)
+for \(0\le t=b^{-4}\le10^{-12}\).
+
+Induct downwards on \(|\Sigma|\). The claim is
+\(M=\sum_s\Theta(s)\le(1+9b^{-4})Y_\Sigma\) for each nonnegative
+positive-type \(\Theta\) supported on the prescribed stabilizers,
+whose mass on each set is bounded by its energy. At \(|\Sigma|=f\)
+this is \eqref{eq:fixingset}. If the claim fails, choose a missing
+place \(w\). Multiplication by any nonzero vector's stabilizer
+indicator in the standard or dual action preserves positive type
+(the indicator is a permutation coefficient). Induction bounds each
+such stabilizer mass by \(b^{-6k}M\).
+
+Over the residue field of order \(q\), consider a leading minor
+\(V^{\mathsf t}s_wU\) of size \(m'\). For \(x=Ua,y=Vb\), \(a,b\ne0\),
+and nontrivial additive character \(\psi\),
+\[
+ \left|\sum_s\Theta(s)\psi(y^{\mathsf t}s_wx)\right|
+ \le q^{r/2}b^{-6k}M.
+\]
+Indeed write \(\Theta\) as a coefficient of \(v\) with itself. Under
+the tensor product with the residue permutation representation,
+project \(v\otimes\delta_x\) and \(v\otimes\widehat{\delta}_y\)
+onto invariants (unitary Fourier transform). Their squared norms are
+the respective stabilizer masses divided by \(|\GG|\), and their
+inner product is the displayed sum divided by \(|\GG|q^{r/2}\), up
+to conjugation. Now sum over \(a\) and average over \(b\): additive
+orthogonality counts the kernel, and the terms on the two zero axes
+\(a=0\) or \(b=0\) cost at most \(2M\). Each singular minor
+has at least \(q\) kernel elements; its mass is thus at most
+\(q^{-1}(2+q^{m'+r/2}b^{-6k})M\le3b^{-10}M\), since
+\(b^{10}\le q\le b^{11}\), \(m'\le\varrho+1\) and
+\(11(m'+r/2)\le6k\). The union outside \(\Omega_\Sigma\) costs
+\(<b^{-4}M\) by summing the \(\varrho+1\) minor bounds at \(w\);
+\eqref{eq:fixingset} bounds the inside by \(<(1-b^{-4})M\), a
+contradiction. At \(\Sigma=\varnothing\) use
+\(\Theta(s)=\|P^*\rho(s)P\|_{\rm HS}^2\), the Hilbert--Schmidt
+coefficient of \(PP^*\) for conjugation by \(\rho(s)\).
+Its mass equals the energy by \eqref{eq:unfold}, proving
+\eqref{eq:total-energy}.
+
+\subsection{The conjugacy average at the level primes}
+
+Let \(K\) be the finite integral group at the pairs of marked
+places, \(K_1=K(g)\) its reduction kernel there, and \(M\)
+the Haar measure of the finite comparison. The unipotent
+phase \(\chi_g\) is supported on \(\mathsf U K_1\);
+it is the specified unipotent character there, invariant
+under \(K_1\) on the right. Put
+\[
+ \kappa(K)=\int\left|\int_K\chi_g(yxy^{-1})\,dy\right|^2 dx.
+\]
+With \(Z=K,t=0\), \eqref{eq:finite-cell-conjugacy} gives
+\(\kappa(K)\le M(K)M(K_1)(M(K)+2^{-\varrho-1}v_{\rm nu})\).
+Here the nonunit volume satisfies \(v_{\rm nu}\le2f/g_0+2f/g_1
+\le b^{-9}\) and \(2^{-\varrho-1}\le M(K)\), so the bound is
+\(2M(K_1)M(K)^2\). Normality of \(K_1\) makes the inner average
+constant on the disjoint cosets \(k_tK_1\), \(t\in\GG_j\).
+Restricting to them and dividing by \(M(K_1)M(K)^2\) gives
+\(\sum_t|\phi_t|^2\le2\).
+
+\subsection{Archimedean trace matching}
+\label{sec:infinite-tests}
+
+Use the Haar measure of Section~\ref{sec:hermitian-spaces} on
+\(G=U(p_+,p_-)\). The formal degree of a
+discrete series with Harish-Chandra parameter \(\lambda\) in
+this measure is the dimension of the compact representation
+with the same parameter \cite[Corollary~5.2]{OlbrichDegree}.
+For the semisimple formula, use
+\(U(1)\times SU(p_+,p_-)\to U(p_+,p_-)\).
+Absolute squares of coefficients depend only on the \(SU\)
+factor, and the covering preserves the probability measures
+of the compact groups and the densities on the symmetric
+spaces. The compact dimension is likewise unchanged by
+restriction to \(SU(r)\). Thus the degree at \(v\) is
+\[
+ \frac{\prod_{i<j}|\lambda_i-\lambda_j|}
+      {\prod_{i=0}^{r-1}i!}.
+\]
+
+We use the trace-one pseudo-coefficient \(\phi_\lambda\) of
+\cite[\S5.2]{ClozelDelorme}. Its trace vanishes on basic
+standard modules other than the designated discrete series.
+In particular it vanishes at other infinitesimal characters,
+by the standard-module expansion of characters. At the same
+regular integral infinitesimal character, an irreducible
+unitary representation is of the form \(A_{\mathfrak q}(\nu)\)
+by \cite[Theorem~1.2]{SalamancaRiba}. The theorem on \(SU\)
+applies here after restriction, since the central circle
+acts by scalars, and the inducing character is extended
+using the original central character. In the fundamental
+Cartan formula \cite[Proposition~6.4]{VoganZuckerman}, the
+numerator is obtained by alternating over the Levi Weyl group
+and over compact Weyl cosets. The parameters in each Levi
+block are consecutive entries of \(\nu+\rho\), since
+\(\nu\) is constant on the block and the positive system is
+ordered compatibly with the parabolic. Their diameter is at
+most \(r-1\). A block containing both signs therefore gives
+only discrete-series alternants with some opposite-sign gap
+at most \(r-1\), even after the compact Weyl permutations.
+It cannot contribute the designated discrete series, whose
+opposite-sign gaps exceed \(r-1\). If all blocks are compact,
+their Weyl groups lie in the compact Weyl group and the
+formula is the single discrete-series character with those
+parameters. This proves that the trace reads the designated
+character also on the unitary spectrum. Here one uses that
+the trace of the pseudo-coefficient depends only on the
+elliptic character, since its regular nonelliptic orbital
+integrals vanish.
+
+With torus volume one the regular elliptic orbital integral of
+\(\phi_\lambda\) is the discrete-series character at the inverse
+element \cite[\S2.2]{LabesseEndoscopy}. Choose the positive roots
+on both sides by the same order of \(\lambda\). The character formula
+on a compact Cartan has sign \((-1)^{p_+p_-}\) and has numerator
+the alternant over \(S_{p_+}\times S_{p_-}\) with the full
+root denominator \cite[Theorem~16]{HarishChandraDSII}.
+In the stable class, sum over assignments of the \(p_-\)
+negative eigenlines. Permuting the eigenvalues changes the
+denominator by the sign of the permutation. The sum of
+alternants is therefore the full \(S_r\) alternant, giving
+the compact character at the inverse element with the sign
+\((-1)^{p_+p_-}\). This is the Weyl sum of
+\cite[\S\S7.1--7.2]{LabesseEndoscopy}, with the same
+normalization as \cite[Lemma~4.6]{LabesseCM}. In particular
+there is no remaining Weyl-group factor. Hence
+\((-1)^{p_+p_-}\phi_\lambda\) matches the trace-one character
+projector on the compact group.

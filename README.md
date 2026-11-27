@@ -1,29 +1,25 @@
-# Public review of a 293-page Dirichlet GRH exposition
+# 黎曼猜想证明压缩版（322 页 → 293 页）
 
-This repository invites mathematical review of specific steps used in a condensed exposition of the generalized Riemann hypothesis for Dirichlet characters. The case of modulus one gives the Riemann hypothesis for the zeta function. The underlying Lean proof is attributed to Levent Alpöge and Claude. Kaiwen Jin prepared the upstream English exposition. This independent review project used OpenAI Codex. [Pinned 322-page upstream manuscript](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/tree/163ad1f1289299b14dad7f48aa292cd5f85c69ca)
+**[阅读 293 页英文全文（PDF）](manuscript/dirichlet-grh-293.pdf)** · **[下载 LaTeX 源码（ZIP）](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/releases/download/293p-v1/dirichlet-grh-293-tex.zip)** · [在线浏览源码](manuscript/) · [提交勘误](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/issues/new)
 
-**Access to the 293-page edition.** The revised PDF and its LaTeX sources are held locally pending permission to distribute the adapted manuscript. Its PDF SHA-256 is **f23c93162130fbc8c0ad94be04de036234a5936304a93b0f4d57452c24251587**. The public notes below contain arguments a reader can evaluate directly. A full line-by-line review of the revised English text still requires that text.
+这份英文稿将 Kaiwen Jin 整理的 **322 页狄利克雷广义黎曼猜想证明**压缩到 **293 页**。两版使用相同的 11 pt 字号、Letter 纸张和 AMS 版式，全文减少 29 页，正文及附录 A–F 均保留。
 
-## Where a reviewer can start
+证明讨论所有狄利克雷特征：在开临界带内，狄利克雷 $L$ 函数的零点实部均为 $1/2$。取模数 1 时，$L$ 函数就是黎曼 $\zeta$ 函数，由此得到经典黎曼猜想。底层证明由 Levent Alpöge 与 Claude 完成，Kaiwen Jin 将其整理成英文，本压缩版使用 OpenAI Codex 协助改写。[322 页原稿](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/tree/163ad1f1289299b14dad7f48aa292cd5f85c69ca) · [底层 Lean 证明](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207)
 
-| Question | Material |
+## 压缩了什么
+
+| 从哪里读 | 可复核的问题 |
 |---|---|
-| When the covolume estimates concern a nearly spanning family, which sign of the common height can spoil cancellation? | [Direct calculation, example and substitution into the prime-power bound](covolume-bound.md) |
-| Does the signed average of reciprocal determinants give the reciprocal complete-flag count, with the correct powers and factorial? | [Independent derivation](flag-count.md) and [exact-arithmetic script](check_flag.py) |
-| Can the auxiliary-prime argument retain a unit coordinate after imposing specified zero values at the full prime-power modulus? | [Finite-module lemma and example at equality](primitive-coordinate.md) |
-| Which formal statements were actually checked? | [Pinned inputs, commands and five target names](replay.md) and [raw Windows checker output](con-ron.log) |
-| Where do the two manuscript versions differ? | [Index guide and PDF fingerprints](index-guide.md) and [file hashes and changed line intervals](review-index.tsv) |
+| [§3.2–3.3 协体积上下界相消](covolume-bound.md) | 向量族缺少若干维数时，怎样控制误差，并在素数幂余项估计中少损失一个对数因子？ |
+| [§8.4 有限域旗标计数](flag-count.md) | 怎样用置换的带符号求和得到完整旗标数的倒数？附 [32 组精确算术复算](check_flag.py)。 |
+| [附录 E.2 单位坐标的保留](primitive-coordinate.md) | 在完整素数幂模数上，增加指定点取零的条件后，何时仍能选到一个可逆坐标？ |
 
-Run the finite check with Python 3.8 or later:
+逐段对读时，可用[改动索引说明](index-guide.md)和[342 处变动的行号、文件哈希](review-index.tsv)定位原文与新文。底层紧凑版 Lean 证明已在本机全量重放，五个目标命题均匹配。293 页英文改写仍开放逐步审稿。欢迎用中文或英文提交节号、公式、推导或反例。[重放方法与固定输入](replay.md) · [校验器原始日志](con-ron.log) · [公众复核入口](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/issues)
 
-~~~sh
-python check_flag.py
-~~~
+**已知勘误 / Erratum（§11.11）**　[源码第 349 行](manuscript/sections/comparison-forms.tex#L349) 的 $\det(\delta_h^{-1}\delta_L)$ 把不同阶的矩阵写进了同一个乘积。此处应分别取行列式，再将两个标量相乘，即 $\det(\delta_h)^{-1}\det(\delta_L)$。该勘误针对文字稿的显示公式。[上游勘误与形式化核查](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/issues/4)
 
-**[Submit a mathematical review or counterexample](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/issues/new).** Identify the note or upstream section, quote the particular mathematical claim, and give your calculation. For a mismatch between two steps, name the object or hypothesis that changed. Please distinguish a hand calculation, a checker run you made, and a result you read in someone else's log. English and Chinese reports are welcome.
+## English edition
 
-## 中文入口
+The **293-page condensed proof of the Dirichlet generalized Riemann hypothesis** includes the classical Riemann hypothesis at modulus one. It reduces the 322-page exposition by 29 pages in the original layout. The release includes the PDF and all sources needed to rebuild it. For a correction, identify the section or equation, the inference at issue, and its effect on the conclusion. [PDF and source downloads](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/releases/tag/293p-v1) · [Build and attribution](manuscript/README.md)
 
-可以从三个问题开始复核：缺失维数会怎样影响协体积主项的相消、有限域旗标计数是否归一化正确、完整模数上的单位坐标能否在指定点取零后保留。欢迎在 [Issues](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/issues) 用中文给出推导或反例。上游原稿可从页首固定链接阅读。293 页修订正文尚待转载授权，本仓库的公式笔记、逐段索引和形式验证日志已公开。
-
-The [MIT license](LICENSE) applies to the original review materials in this repository. The upstream manuscript and Lean project retain their own terms.
+**许可 / License**　293 页 PDF 及其 TeX 和 BibTeX 源码按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布，可在署名并标明改动后分享和改编。仓库根目录的独立审稿笔记和复算程序适用 [MIT 许可证](LICENSE)。[全文署名与许可](manuscript/README.md#license-and-attribution)

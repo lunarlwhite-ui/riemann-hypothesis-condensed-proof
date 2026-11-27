@@ -1,0 +1,455 @@
+\section{Spanning at the principal level}\label{sec:spanning}
+
+Let \(G_\infty\) be the real group in the first Poincaré construction
+of Section~\ref{sec:data}. Its Hermitian space is the sum of
+\(\varrho\) hyperbolic planes and the middle space of Gram matrix
+\(\diag(1_k,-N)\). The lattice on \(Y_0\) in
+Section~\ref{sec:hermitian-spaces} defines the finite stabilizer \(K_f\) and the
+kernel \(K(g)\) of reduction at the marked places. Write
+\(\GG=\GG_0\times\GG_1=K_f/K(g)\), with \(\GG_i\) the factors above
+\(g_i\). There are \(f=[E:\Q]/2\) marked places over each \(g_i\),
+with residue field of size \(g_i\).
+
+At each \(v\) let \(e_v\) be the convolution idempotent given by
+the formal degree times the conjugate coefficient of a unit
+highest vector of the lowest compact type of \(\lambda_v\).
+The space \(V\) consists of cusp forms at \(K(g)\) in the image
+of the product of these idempotents. Schur orthogonality
+identifies this image with the multiplicity space of the
+specified real representation, because its projection on that
+representation has rank one. The same dimension is therefore
+counted by a trace-one pseudo-coefficient.
+
+The Bessel subgroup \(\mathsf S=\mathsf U H_0\) acts through its
+unipotent character and the unitary polynomial representation on the
+positive \(k\)-dimensional part \(H_0\) of the middle space.
+We verify the weight hypotheses for its real Bessel functions.
+In the order of Section~\ref{sec:hermitian-spaces}, the lowest
+compact weight is \(\Lambda=\lambda+\rho-2\rho_c\). On the
+first \(k-1\) entries, all of positive sign, it vanishes, since
+\(\lambda_i=k/2-1-i\), \(\rho_i=(r-1)/2-i\) and
+\((\rho_c)_i=(k+\varrho-1)/2-i\). The remaining entries have
+alternating signs, beginning with the positive sign, and
+\(\lambda_{k-1+j}=-w_0(v)-(2j+1)h_2\).
+The correction \(\rho-2\rho_c\) has absolute value at most
+\(2r\) in each entry. Hence the remaining lowest weights are
+strictly decreasing in \([-3w_0(v),-w_0(v)]\) for large \(x\).
+The compact companion on \(H_0\) is the one-row representation
+of degree \(a_{v,1}\). Take \(B=w_0(v)\) in
+Proposition~\ref{prop:real-peak-supplier}. The opposite-sign gap
+is at least \(h\), which exceeds the bound in \eqref{eq:real-gap},
+since \(h=2r^8\), \(f=O_{q_0}(x^{12})\), and \(r\ge x^5\).
+All the doubled parameters, including those on \(H_0\), are
+bounded by \(3a+4r\), and \(3w_0(v)+a_{v,1}\le2b^2\).
+
+Let \(h_c\) be representatives of the classes of \(H_0\) at the
+inverse image of \(K(g)\). Let \(W_a(y)\) be the corresponding
+archimedean product Bessel functions. By Lemma~\ref{lem:real-cutoff}
+they are orthonormal on \(\mathsf U(\R)\backslash G_\infty\) for
+the specified quotient measure. The column space \(C\) has
+an orthonormal basis indexed by
+\((c,a)\); write \(d_c=\dim C\). The Bessel functions use the real
+coordinates obtained by scaling the \(j\)-th vector of the
+isotropic frame by \(\kappa_v^{\varrho-j}/\sqrt N\) at \(v\), where
+\(\kappa_v=g\,v(\varpi)/(2\pi i)\) and \(\varpi\) generates the
+different. The dual vector is scaled by the inverse factor.
+In these coordinates let \(\nu\) be the covolume of the class
+unipotent lattice. The calculation in
+Appendix~\ref{app:unipotent-measure} gives its common value.
+
+\subsection{The two energy estimates}
+
+Use the cutoffs \(\beta_c\) of Section~\ref{app:real-cell},
+whose translates under the class unipotent lattice sum to one.
+For a subset \(T\) of rational
+elements stable under left and right multiplication by \(\mathsf U\),
+put
+\begin{align*}
+ A_T(c,s,c')_{a,a'}
+ &=\sum_{\gamma}\int_{G_\infty}\beta_c(y)
+       \beta_{c'}(\gamma^{-1}y)
+       W_a(y)\overline{W_{a'}(\gamma^{-1}y)}\,dy ,
+\end{align*}
+where the sum is over \(\gamma\in T\) such that \(h_c^{-1}\gamma h_{c'}\)
+lies in \(K_f\) and reduces to \(s\). In this formula the finite and
+real coordinates of \(\gamma\) use the specified lattice basis and
+rescaled real frame, respectively. Write \(A_T(s)\) for the full
+block matrix. Let \(A=A_{\mathsf S}+A_{\mathsf T}\), where
+\(\mathsf T\) is the complement of \(\mathsf S\). For
+\(\Omega\subset\GG\) define
+\[
+ \mathcal E(A_T,\Omega)=\nu^{-2}\sum_{s\in\Omega}\|A_T(s)\|_{\rm HS}^2.
+\]
+Let \(Q\colon C\to V\) be the Poincaré map at \(K(g)\), with right
+translation \(\rho\). In the row lattice basis conjugate by the
+finite frame \(x_f\) and then by the image of
+\(\eta^{-1}\), \(\eta=u_0^{-1}1_k\in H_0(\A_f)\). The column
+coordinates are the values after central right translation by
+\(u_0 1_k\), in the orthonormal Bessel coordinates. This permutes
+the classes and commutes with residue scalar translations at \(N\).
+The resulting change of frame is integral with identity reduction
+at the marked places, hence identifies both kernels of reduction
+and quotient actions. The real sign frame uses the specified Haar
+measure. Thus a summand has support \(h_c^{-1}\eta g_f^{\rm latt}
+\in K(g)\), with \(g_f^{\rm latt}\) in the transported frame.
+
+At a point meeting the support choose one rational translate.
+Every other term for that class differs by a point of relative
+finite component in \(K(g)\). The pointwise estimate in
+Corollary~\ref{cor:real-absolute-tail}, with residue identity and
+both classes \(c\), bounds the sum of absolute seed values
+uniformly. The class-unipotent partition sums to one, and the
+character is trivial on that lattice. The integrable real
+idempotent thus reproduces the series by Fubini, and the cusp
+and decay argument of Section~\ref{sec:seesaw-projections}
+places it in \(V\).
+
+Its matrix coefficients are
+\begin{equation}\label{eq:unfold}
+ Q^*\rho(s)Q=\vol(K(g))A(s).
+\end{equation}
+Unfold the two periodizations using the class cutoffs.
+The surviving relative rational element has finite support
+exactly when \(h_c^{-1}\gamma h_{c'}\) reduces to \(s\); the
+intersection is then one coset of \(K(g)\), giving its precise
+volume. The remaining integrals are the entries of \(A(s)\).
+Corollary~\ref{cor:real-absolute-tail} supplies absolute convergence.
+
+Denote the image of the integral points of \(\mathsf S\) by
+\(\overline{\mathsf S}\subset\GG\), and let \(\Omega_i\) be the
+set of \(s\) whose \(i\)-th component occurs in
+\(\overline{\mathsf S}\). Write \(d_\infty\) for the product of the
+Bessel degrees and \(M_r\) for the mass of the standard self-dual
+genus in rank \(r\). The two bounds on these matrices take the form
+\begin{align}
+ \mathcal E(A_{\mathsf T},\Omega_i)&\le
+           b^{-12}|\overline{\mathsf S}|d_c,\qquad i=0,1,
+           \label{eq:off-energy}\\
+ \mathcal E(A,\GG)&\le(1+9b^{-4})\frac{d_c^2}{d_\infty M_r}.
+           \label{eq:total-energy}
+\end{align}
+The first estimate is for a union of entire fibers of the other
+residue-group projection. This is what makes it useful after applying
+a central projector in that factor.
+
+Set
+\(\tau=b^{kf/4}\), \(c_{\mathrm{ind}}=2\tau^6/g^{kf}\),
+\(E_0=d_c^2/(d_\infty M_r)\), and \(E_1=|\overline{\mathsf S}|d_c\).
+The ratio of these two scales is
+\begin{equation}\label{eq:energy-scale-ratio}
+ \log(E_0/E_1)=fk(\log g-\tfrac{15}{2}\log b)
+             +\log B_\infty+f\log((k-1)!)+o(fk\log b),
+\end{equation}
+where \(B_\infty=d_c/\#\{c\}\). To see this, use the class count
+\(\#\{c\}=|\bar H_0|(N^k-1)^f M_k\) of
+Section~\ref{sec:finite-cell-energy} and
+\(|\overline{\mathsf S}|=|\bar H_0|g^{f\varrho(2k+2\varrho+1)}\).
+The latter exponent counts the free entries of the unipotent
+radical of the frame flag at each split residue field. In the
+degree formula of Section~\ref{sec:infinite-tests}, the differences
+within the first \(k-1\) entries contribute \(\prod_{j=0}^{k-2}j!\).
+Each of their differences with a remaining entry is
+\(w(v)+O(mh+k)\) in absolute value, and the differences among the
+remaining entries are positive and polynomially bounded in \(x\).
+Since \(mh+k=o(w(v))\) uniformly, this gives
+\[
+ \log d_\infty=m(k-1)f\overline w
+      -f\sum_{j=k-1}^{r-1}\log(j!)+o(fk\log b).
+\]
+The successive mass ratios of Section~\ref{sec:finite-cell-energy}
+give
+\[
+ \log(M_r/M_k)=f\sum_{j=k}^{r-1}\log(j!)
+   +fk(m-1)\log(\operatorname{rd}_E/(2\pi))+o(fk\log b).
+\]
+Substitute these expressions into \(E_0/E_1\). Replacing
+\(\log(N^k-1)\) by \(k\log N\) costs \(O(N^{-k})\), and
+\(\varrho(2k+2\varrho+1)=(m-2)k+O(m^2)\).
+The formula for \(\log N\) now gives \eqref{eq:energy-scale-ratio}.
+The polynomial-coordinate count at \(v\) is
+\(B_v=\binom{k-1+a_{v,1}}{k-1}\), where \(a_{v,1}=a\) at
+\(v\in A\) and is zero elsewhere. Since \(a\le 2xb\), the
+product expression for the binomial gives
+\[
+ 0\le\log B_\infty+f\log((k-1)!)\le(1+o(1))fk\log b.
+\]
+In particular, for large \(x\), \(B_\infty\le b^{2kf}\),
+\(\tau^{44}E_1\le E_0\), and
+\(\tau^{18}c_{\mathrm{ind}}E_0\le E_1\). The last inequality
+uses \(\tau^{18}c_{\mathrm{ind}}=2b^{6kf}/g^{kf}\).
+Also \(c_{\mathrm{ind}}\le1\) since \(g\ge b^{20}\).
+
+At a chosen \(w\mid g_i\), an element counted by \(\Omega_i\)
+fixes the first frame vector. At the conjugate place the action is
+inverse transpose in the dual frame; it fixes the corresponding
+first vector there as well. The product of the residue norms
+in these constraints is \(X=g_i^{2f}\). Since
+\(g\le b^{23}\) and \(g_i\ge b^{10}\),
+\[
+ \frac{\tau^{12}}{X^k}\le
+ \frac{b^{6kf}}{g^{kf}}\le \tau^{18}c_{\mathrm{ind}}.
+\]
+The exceptional flag position in the coarse energy bound would
+require, for every frame index \(a\), that the two flags agree
+through the \(a\)-th line with the same norm-one leading coefficient
+\(\zeta\). At \(a=0\), \(\zeta\) is integral and reduces to \(1\) at
+every chosen place over \(g_i\). If \(\zeta\ne1\), its nonzero
+algebraic norm \(N_{E/\Q}(\zeta-1)\) has absolute value at least
+\(g_i^f\). All complex conjugates of \(\zeta\) have absolute value
+one, so the same norm is at most \(2^{2f}\). Hence \(\zeta=1\).
+Expressing the successive frame vectors in the common flag now
+gives a unitriangular change of frame, which puts \(\gamma\) in
+\(\mathsf S\). There are consequently no terms of this exceptional
+position in \(A_{\mathsf T}\) over \(\Omega_i\). The coarse bound
+has no retained link terms in this application. With allowance
+\(C=E_1\), it gives \eqref{eq:off-energy}. The same summation
+with the retained single-link squares gives \eqref{eq:total-energy}
+in Appendix~\ref{app:local}.
+
+\subsection{Projection and the proportion spanned}
+
+For \(j=0,1\), let \(e^{(j)}\) be the sum of the tensor idempotents
+of the good tuples over \(g_j\). The projectors in this construction
+satisfy
+\begin{equation}\label{eq:small-share}
+ (1-e^{(j)})(1)\le \tfrac12 b^{-8}.
+\end{equation}
+The coefficient of the identity is taken in the group algebra.
+The full good projector is \(e_0=e^{(0)}e^{(1)}\).
+Write \(R=\rho(e_0)\) for the orthogonal projection onto \(W\)
+and put \(P=Q/\sqrt{\vol(K(g))\nu}\).
+
+For \(Q=g_j\), Green's degree formula \cite[Theorem~14]{Green}
+assigns each square-free label of factor degrees \(d_i\) the degree
+\(\prod_{h\le r,\,h\ge1}(Q^h-1)/\prod_i(Q^{d_i}-1)\).
+Its regular share (degree squared divided by group order) is
+\(\ge Q^{-r}\prod_{h=1}^r(1-Q^{-h})\ge Q^{-r}(1-r/Q)\).
+Of \(Q^r\) monic labels, forbidden linear roots, including zero,
+cost at most \((1+M_\omega)Q^{r-1}\); repeated factors cost at most
+\(\sum_{1\le j\le r/2}Q^jQ^{r-2j}\le rQ^{r-1}\).
+Thus the missing share per place is \(\le(1+M_\omega+2r)/Q\).
+
+There are \(\varphi(Q^r-1)/r\) primitive labels, the Frobenius orbits of primitive roots.
+For \(a>1\) with \(u\) distinct prime factors,
+\(a/\varphi(a)\le\prod_{i=1}^u(1+1/i)=u+1\le1+2\log a\).
+As \((1-r/Q)(1-Q^{-r})\ge1/2\), their share is
+\(\ge1/[2r(1+2r\log Q)]\). The \(f\) places have product regular
+measure. By a union bound and \(1-t\le e^{-t}\), total bad share is
+\[
+ \le f(1+M_\omega+2r)/Q+
+ \exp\{-f/[2r(1+2r\log Q)]\}\le2b^{-9}\le b^{-8}/2.
+\]
+Indeed \(b^{10}\le Q\le b^{11}\), the first numerator is
+polynomial in \(x\), and \(f\ge x^{11}, r\le3x^5\) make the
+second exponent at most \(-9\log b\) eventually.
+
+Two properties of the Bessel-subgroup contribution are useful. First,
+\(A_{\mathsf S}(1)=\nu I\). In fact, projecting to \(H_0\) in a
+term over \(1\) gives equality of the two column classes and the
+trivial class automorphism. Thus the terms are precisely the
+elements of the class unipotent lattice. Summing the second cutoff
+leaves \(\nu\) times the orthonormality integral on the unipotent
+quotient. Second, for each \(s\in\overline{\mathsf S}\) and \(c\)
+there is a rational \(\sigma_c\in\mathsf S\) over
+\((c,s,p_s(c))\). To construct it, factor \(h_c\) times an integral
+lift of \(s\) into unipotent and \(H_0\) parts. The \(H_0\) part
+selects \(p_s(c)\) by the double-coset decomposition, and additive
+approximation in the unipotent coordinates takes the remaining
+finite part into \(K(g)\). Composing two such terms with the same
+right class, one inverted, gives a term over the identity, so
+\(c\mapsto p_s(c)\) is a permutation. Changing variable by
+\(\sigma_c\) in the amplitude implements this permutation by unitary
+maps on the Bessel coordinates. The unipotent character contributes
+a scalar of modulus one. Transformed cutoffs give the same integrals,
+since the two-sided class-lattice action preserves the kernel and
+both products of cutoffs sum to one on its orbits.
+
+Let \(x\) be a self-adjoint central idempotent in \(\C[\GG_j]\) and
+set \(F_x=x*(A_{\mathsf T}/\nu)\), using left convolution. The
+preceding change of variable, and invariance of \(x\) under conjugation
+by the \(j\)-th component, give
+\(\|F_x(s)\|_{\rm HS}=\|F_x(1)\|_{\rm HS}\) for
+\(s\in\overline{\mathsf S}\). On the space of matrix-valued functions
+on \(\Omega_{1-j}\), convolution by \(x\) is an orthogonal
+projection. In particular, \eqref{eq:off-energy} gives
+\[
+ |\overline{\mathsf S}|\,\|F_x(1)\|_{\rm HS}^2
+ \le\sum_{s\in\Omega_{1-j}}\|F_x(s)\|_{\rm HS}^2
+ \le b^{-12}|\overline{\mathsf S}|d_c .
+\]
+Cauchy--Schwarz bounds the sum of the norms of the columns of
+\(F_x(1)\) by \(b^{-6}d_c\), which is at most \(b^{-4}d_c\).
+Taking \(x=1\) proves
+\begin{equation}\label{eq:near-isometry}
+ \sum_a\|(P^*P-I)u_a\|\le b^{-4}d_c
+\end{equation}
+for the column basis \((u_a)\).
+
+For \(x=1-e^{(j)}\), its coefficient norm is
+\(\sum_t|x(t)|^2=x(1)\). To compute the \(\mathsf S\) trace, take
+the finite Haar probability integral on the integral subgroup at
+the marked places. In the \(t\)-coset, the integrand is the phase of
+the unipotent character if the coset meets the unipotent subgroup,
+and zero otherwise. This formula follows by factoring any contributing
+rational term through \(\mathsf U H_0\). Its \(H_0\) component has
+trivial reduction above the other level prime and hence is trivial
+by freeness at that layer. Averaging over integral conjugations does
+not change the sum weighted by \(x(t)\). With
+\(\phi_t\) denoting these phases in the conjugated cosets, the
+finite-phase bound is \(\sum_{t\in\GG_j}|\phi_t|^2\le2\).
+It follows from the conjugacy-averaged phase estimate
+in Appendix~\ref{app:local}, with disjoint level cosets.
+Thus the absolute value of the
+\(\mathsf S\) trace is at most \(d_c\sqrt{2x(1)}\le b^{-4}d_c\).
+The trace from the complement is at most \(b^{-4}d_c\) by the
+column bound already proved. The two good projectors commute, so
+\(1-R\le\rho(1-e^{(0)})+\rho(1-e^{(1)})\) as positive operators.
+Consequently
+\begin{equation}\label{eq:lost-trace}
+ \tr(P^*(1-R)P)\le4b^{-4}d_c.
+\end{equation}
+In particular, \(\tr(P^*RP)\ge(1-5b^{-4})d_c>0\).
+
+Write \(D=\dim W\), let \(Y\subset W\), and put
+\(\phi=\dim Y/D\). The dimension estimate for the actual space
+\(W\) is
+\begin{equation}\label{eq:target-dimension}
+ D\le|\GG|d_\infty M_r .
+\end{equation}
+Its trace comparison is discussed below. For now take
+\(U_s=(R\rho(s)P)^{-1}Y\). On \(U_s\), the squared norm of
+\(\rho(s)P\) is the sum of the squares of its projections to \(Y\)
+and \(W^\perp\). Summing over an orthonormal basis of \(U_s\) gives
+\[
+ \dim U_s\le\tr(\operatorname{pr}_Y\rho(s)PP^*\rho(s)^*)+
+                      5b^{-4}d_c .
+\]
+Indeed, the \(W^\perp\) trace is bounded by
+\eqref{eq:lost-trace}, and the correction in replacing \(P^*P\)
+by the identity is bounded by \eqref{eq:near-isometry}: for the
+projection \(P_{U_s}\) each summand
+\(\langle P_{U_s}u_a,(P^*P-I)u_a\rangle\) has modulus at most
+\(\|(P^*P-I)u_a\|\).
+
+For \(T=\sum_s\rho(s)PP^*\rho(s)^*\), expanding the
+Hilbert--Schmidt square and grouping pairs by \(s^{-1}t\) gives
+\[
+ \|T\|_{\rm HS}^2=|\GG|\sum_s\|P^*\rho(s)P\|_{\rm HS}^2 .
+\]
+Cauchy--Schwarz, \eqref{eq:total-energy}, and
+\eqref{eq:target-dimension} bound the average of
+\(\tr(\operatorname{pr}_Y\rho(s)PP^*\rho(s)^*)\) by
+\[
+ d_c\sqrt{\phi(1+9b^{-4})}\le\tfrac12d_c(1+\phi+9b^{-4}).
+\]
+Hence some \(s\) has \(\dim U_s\le
+(1+\phi+19b^{-4})d_c/2\).
+
+The ramification operator on the columns is the product of
+\(1-z_w\) over the \(f\) chosen places above \(N\). Here \(z_w\)
+is translation by a generator of the residue scalar subgroup
+at \(w\). The fixed space of \(z_w\) has dimension at most
+\(d_c/(N-1)\): passing to the subgroup containing this scalar
+action has index a multiple of \(N-1\) over the original column
+level, by reduction at \(w\). Both levels still impose the
+congruence at the marked primes, so their class stabilizers are
+trivial. The number of column classes divides by the index,
+and the coefficient dimension is the same at both levels. For any linear
+map \(A\) and subspace \(Y\),
+\(\dim(A(1-z_w))^{-1}Y\le\dim A^{-1}Y+\dim\ker(1-z_w)\).
+Applying this in succession, the preimage bound for the ramified
+map becomes
+\[
+ \dim(\operatorname{pr}_W\rho(s)P R_N)^{-1}Y
+ \le d_c\left(\frac{1+\phi}{2}+\frac{19}{2b^4}+
+                         \frac f{N-1}\right),
+\]
+where \(R_N=\prod_{w\mid N}(1-z_w)\). The construction has
+\(N-1\ge b^9\), \(f\le b\), and \(b\ge1000\), so the last two
+terms together are at most \(\eta=b^{-2}\).
+
+Let \(t=1-\dim Y/D\) and \(\alpha=d_c/(2D)\). From \(Y=0\), adjoin the
+selected image while \(t>4\eta\). Since the next defect satisfies
+\(t'-2\eta\le(1-\alpha)(t-2\eta)\le e^{-\alpha}(t-2\eta)\),
+at most \(\lceil\alpha^{-1}\log(1/(2\eta))\rceil\) steps suffice.
+The first drop gives \(\alpha(1-2\eta)\le1\), hence \(d_c\le3D\).
+For the set \(T\) of selected translates this gives
+\(|T|d_c\le2D\log(1/(2\eta))+3D<3D\log(1+b^2)\),
+as required in Section~\ref{sec:assembly}.
+
+\subsection{The dimension comparison at the principal level}
+\label{sec:principal-traces}
+
+Use the rank-\(r\) definite space on the Hermitian lattice
+\(\OO_E^r\), with the same finite level and the same weight
+parameter as \(W\). We compare the traces on each summand of
+\(e_0\) separately. For a good family \(c=(c_w)_w\) of labels,
+write \(\tau_{c_w}\) for the finite irreducible representation at \(w\).
+Its convolution function is supported on the stabilizer \(K_w\)
+and is
+\[
+  F_{c,w}(u)=
+     \frac{\dim\tau_{c_w}}{\vol(K_w)}
+           \overline{\operatorname{tr}\tau_{c_w}(\bar u)}
+       \qquad(u\in K_w).
+\]
+At the other finite places use the normalized averages over
+the stabilizers. Convolution by the product has range in the
+principal-level invariants, and on that space it acts as the
+tensor idempotent for \(c\).
+
+For each of \(g_0,g_1\) there is a split place with cuspidal
+\(\tau_{c_w}\). Inflate its dual to \(\mathrm{GL}_r(\OO_w)\)
+and extend to \(E_w^\times\mathrm{GL}_r(\OO_w)\) by trivial action
+of the central uniformizer. In a noncentral Cartan double
+coset two blocks of exponents are strictly separated.
+The compact groups intersect in a subgroup reducing onto a
+proper parabolic's unipotent radical on one side and to \(1\)
+on the other. Cuspidality kills its intertwiners. Mackey
+decomposition therefore gives one copy of the inducing type
+in the compact induction. Every nonzero subrepresentation,
+after translation to nonzero evaluation at \(1\) and projection
+onto that copy, contains the copy, which generates. The
+induction is supercuspidal by compactness of its coefficients
+modulo the center. The coefficients of an orthonormal basis
+supported on the inducing group, truncated by
+\(\mathbf1_{|\det|=1}\), give \(F_{c,w}\) with the displayed
+factor. These are strongly cuspidal in the sense of
+\cite[\S1.9]{HarrisLabesse}.
+
+Finite isometries of the self-dual lattices identify the
+groups and all their tests. At nonsplit places the normalized
+spherical unit is the same on the common quasi-split group,
+hence gives the same transfer \cite[\S1.6]{HarrisLabesse}.
+At infinity the signed pseudo-coefficient of
+Appendix~\ref{sec:infinite-tests} matches the compact projector
+in stable orbital integrals. Its trace on the designated series
+is \((-1)^{p_+p_-}\); their product is one since \(f\) is even
+and the signature is constant.
+
+Apply \cite[Proposition~1.10.6]{HarrisLabesse} to each product
+of the truncated coefficients, using linearity for the sum of
+diagonal coefficients at the first split factor. This factor
+supplies (a.1) with identity transfer, the second supplies (b.1),
+and the real tests supply (c). The prescribed functions on the
+two forms have the same stable transfer. More explicitly,
+Proposition~1.10.5(i) of the same reference compares each
+cuspidal trace to the trace of that common function. At a place
+away from the marked places the finite identifications also
+identify the convolution of the level test with a Hecke
+function. The argument thus compares the trace of any such
+Hecke operator on each good summand. It applies with two
+noncompact forms by matching each of them to the same definite
+form. Summing over the good labels gives equality on the
+good spaces.
+
+The identity Hecke operator gives equality of dimensions.
+At the principal level \(K(g)\), the rank-\(r\) definite group
+has trivial class stabilizers by Section~\ref{sec:hermitian-spaces}.
+A maximal-level class with stabilizer of order \(a_c\) therefore
+has \(|\GG|/a_c\) lifts to \(K(g)\). The coefficient dimension at
+infinity is \(d_\infty\) by the
+compact-dual degree formula in Section~\ref{sec:infinite-tests}.
+The full definite dimension is
+\(|\GG|d_\infty\sum_c1/a_c=|\GG|d_\infty M_r\), bounding
+its good summand as in \eqref{eq:target-dimension}.

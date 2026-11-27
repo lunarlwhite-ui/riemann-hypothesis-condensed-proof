@@ -1,0 +1,962 @@
+\section{The open cell and its local estimates}
+\label{app:poisson}
+
+\subsection{Frame coordinates and local disintegration}
+\label{sec:open-cell-coordinates}
+
+Write \(n=\varrho+1\) and \(F=(e_0,\ldots,e_{\varrho-1},z)\), with
+\(h(z,z)=-N\) in the rational frame. Write \(J\) for the
+Hermitian matrix and \(D_j\) for the leading \(j\)-minor of
+\(Z=F^*J\gamma F\), with \(D_0=1\). On the open
+cell, elimination gives
+\[
+ Z=L_-^*\diag(p_0,\ldots,p_{\varrho-1},t)L_+,
+ \qquad p_a=D_{a+1}/D_a,\qquad t=D_n/D_\varrho,
+\]
+with unitriangular \(L_-,L_+\). Let \(w_a(c)\) exchange the \(a\)-th
+hyperbolic pair by \(e_a\mapsto ce_a^*\), \(e_a^*\mapsto e_a/\bar c\).
+For a head \(p\) of length \(j\) put \(w_p=\prod_{a<j}w_a(p_a)\).
+At each hyperbolic step the nonzero pivot fixes this exchange.
+Unipotent changes clear its row and column, leaving the orthogonal
+residual space. Thus the full head gives a relative element
+\(w_p\sigma\) modulo the two unipotent groups, where \(\sigma\) lies
+in the group fixing all the hyperbolic pairs. The residual element
+is unique since the opposite unipotent subgroup intersects
+\(\mathsf U G^{(\varrho)}\) trivially. The link is the image of \((X+\gamma X)^\perp\), for
+\(X=\langle e_0,\ldots,e_{\varrho-1}\rangle\), in
+\((X^\perp/X)^2\) under \(y\mapsto([y],[\gamma^{-1}y])\).
+For \(w_p\sigma\) the link is the graph of \(\sigma^{-1}\)
+on the residual space, since \(w_p X\) is the opposite
+isotropic span. The unipotent factors act trivially on
+\(X^\perp/X\). The last pairing is \(t=h(z,\sigma z)\).
+The norm equation in \(X_0\oplus Ez\) shows that \(t\bar t-N^2\) is positive at every infinite place
+when the positive component of \(\sigma z\) is nonzero.
+
+At infinity the frame is scaled by a diagonal matrix \(S_v\) with
+\(|(S_v)_{aa}|^2=l_{v,a}\), where
+\(l_{v,a}=|\kappa_v|^{2(\varrho-a)}/N\). Thus \(Z_v=S_v^*v(Z)S_v\)
+has pivots \(l_{v,a}v(p_a)\) and \(v(t)/N\), with
+\[
+ |\det Z_v|^2-|D_\varrho(Z_v)|^2
+   =\Bigl(\prod_a l_{v,a}^2\Bigr)v(D_n\bar D_n-N^2D_\varrho\bar D_\varrho).
+\]
+At the finite places use the transported integral frame. The
+class transports fix \(z\) and commute with the head, so the
+middle element in that frame has the same last pairing \(t\).
+
+We give the local disintegration in either frame. Write
+\(G^{(a)}\) for the group fixing the first \(a\) hyperbolic pairs,
+\(G^{(n)}=H_0\), and \(\mathsf Q_a=\mathsf U_{<a}G^{(a)}\), with
+\(\mathsf U_{<n}=\mathsf U_{<\varrho}=\mathsf U\). The residual
+space after pair \(a<\varrho\) has dimension
+\(d_a=k-1+2(\varrho-a)\). In the Heisenberg group for that pair
+the vector \(v\) in this space and the skew scalar \(\beta\) act by
+\begin{equation}\label{eq:real-heis}
+ n_a(v,\beta)w=w+c v+
+            ((\beta-h(v,v)/2)c-h(v,w))e_a,\qquad c=h(e_a,w).
+\end{equation}
+Its Haar measure \(\eta_a=dv\,d\beta\) uses Lebesgue measure at
+infinity and integer volume one at the finite places. The
+coordinates multiply triangularly with Jacobian one, so their
+ascending product \(\eta_{<a}\) is Haar measure on
+\(\mathsf U_{<a}\). For \(a\ge\varrho\) take \(\eta_a=\delta_1\).
+
+Let \(\operatorname{md}(c)\) denote the additive modulus, equal to
+\(|c|^2\) over \(\C\). Let \(\theta_a\), for \(a<\varrho\), be the law
+of \(w_a(c)^{-1}u\) under
+\(\operatorname{md}(c)^{d_a}\,dc\,d\eta_a(u)\). The orbit map
+\(s\mapsto s^{-1}e_a\) sends it to the isotropic quadric measure.
+In this chart the middle coordinates are \(cv\), and the trace
+derivative in the norm equation cancels the Jacobian of the
+opposite entry. This leaves exactly \(\operatorname{md}(c)^{d_a}\).
+The zero-pivot set has measure zero, also at split places.
+For \(a=\varrho\) let \(\theta_\varrho\) lift the norm fiber of
+\(z\) by the orbit map \(s\mapsto s^{-1}z\), and take
+\(\theta_n\) to be Haar measure on \(H_0\). The residual Haar
+measure is \(M^{\rm mid}=\theta_n*\theta_\varrho\).
+With descending convolutions \(\theta_{<j}\) and \(\theta_{\ge j}\)
+over the indicated indices, put \(M_j=\eta_{<j}*\theta_{<j}\)
+and \(M=M_{n+1}\). The residual isometries normalize the lower
+unipotent groups and preserve their coordinate measure, giving
+\(M_{j+1}=(\eta_j*\theta_j)*M_j\). At each step right translation
+preserves the orbit measure and changes the section by an element
+of the next stabilizer. Integrating over that stabilizer gives
+right invariance of \(M\). The real scalar relating this measure
+to compact-dual Haar is computed in \eqref{eq:real-haar-ratio}.
+
+For the change of variables in the diagonal terms, use a local
+Bessel vector \(V\), let \(K_l^d(y,y')\) be the
+\(\theta_{\ge l}\)-average of \(\langle V(\sigma y),V(d\sigma y')\rangle\),
+and write \(d=w_q^{-1}w_p\). The pairing is linear in its second
+argument. For \(j\le\varrho\) set
+\begin{equation}\label{eq:open-cell-floor-form}
+\begin{aligned}
+ \mathcal F_j^\phi(x,y)
+  &=\iint \phi(\sigma\tau^{-1})K_{j+1}^1(\sigma y,\sigma yx)\\
+ &\hspace{3em}\times
+ \overline{K_{j+1}^d(\tau w_p^{-1}y,\tau w_p^{-1}yx)}
+ \,d\theta_j(\sigma)d\theta_j(\tau),\\
+ \mathcal I_j^{\rm loc}(p,q;\phi)
+  &=\prod_{a<j}\operatorname{md}(p_aq_a)^{d_a/2}
+       \iint\mathcal F_j^\phi(x,y)\,dM_j(y)dM(x).
+\end{aligned}
+\end{equation}
+Use \(\phi(s)=\psi(\xi h(e_j,s e_j))\), with \(e_\varrho=z\).
+At a hyperbolic step the \(\tau\)-integrand is invariant under
+the left stabilizer of \(e_j\) in \(G^{(j)}\). Its orbit measure
+is right invariant, so write \(\tau=w_j(c)^{-1}u\sigma\). The
+phase becomes \(\psi(\xi c)\), as \(u\) fixes \(e_j\).
+Moving the first pair by \(u\) leaves its inner product unchanged
+by covariance. Then \(u\sigma y\) has law \(M_{j+1}\), the heads
+become \((p,c),(q,c)\) with the same ratio \(d\), and the quotient
+of their head factors is \(\operatorname{md}(c)^{d_j}\). This
+integrates the next form in the common pivot with character
+\(\psi(\xi c)\).
+
+For the last transition put
+\[
+ C_p(l)=\prod_{a<\varrho}\operatorname{md}(p_a)^{d_a/2}
+ \int V(y)\otimes\overline{V(lw_p^{-1}y)}\,dM(y).
+\]
+Expand \(\langle C_p(l),C_q(l)\rangle\), writing the two variables
+as \(h\sigma y,h\sigma yx\) with measures \(\theta_n,\theta_\varrho,M_\varrho,M\).
+In the integral over \(l\) use \(lh\sigma=h'\tau\), with
+\((h',\tau)\) measured by \(\theta_n,\theta_\varrho\). The middle
+group commutes with the heads, and \(h,h'\) fix \(z\), so the
+phase \(\psi(\xi h(z,l^{-1}z))\) becomes
+\(\psi(\xi h(z,\sigma\tau^{-1}z))\). The two stabilizer integrals
+give the two \(K_n\)'s in \eqref{eq:open-cell-floor-form}. Hence
+\(\mathcal I_\varrho^{\rm loc}\) is the correlation Gram integral against
+\(M^{\rm mid}\) with this phase. These substitutions apply to
+absolutely integrable forms. The finite and real bounds below
+give this integrability and specify the last-pivot measures.
+
+\subsection{Additive summation along the flag}
+
+Use Lebesgue measure on \(\C^\Phi\) and finite additive volume
+\(v_E=2^f/\sqrt{|D_E|}\) on \(\widehat{\OO}_E\). Approximation
+at finite places leaves the lattice \(\OO_E\) of covolume
+\(v_E^{-1}\) at infinity, so \(\A_E/E\) has volume one. Its
+character is
+\[
+ \psi_E(z)=e^{-4\pi i\sum_{v\in\Phi}\Re z_v}\,\psi_f(z_f),
+ \qquad \psi_f(a+\widehat{\OO}_E)=e^{2\pi i\operatorname{Tr}_{E/\Q} a}
+ \quad(a\in E).
+\]
+The finite definition uses the Chinese remainder theorem after
+clearing denominators, and is independent of \(a\) by trace
+integrality. The characters \(\psi_E(y\,\cdot)\), \(y\in E\),
+separate points. Indeed, subtract a rational point to make the
+finite component integral. If all pairings are trivial, testing
+with \(\OO_E\) puts the infinite component in the inverse
+different. Subtract it too. Density of \(E\) in the finite adeles
+and local trace duality then force the finite component to vanish.
+
+Suppose \(F\ge0\) is integrable on \(\A_E\), lower semicontinuous
+at a finite set \(V\subset E\), and
+\(\widehat F(y)=\int F(z)\psi_E(-yz)\,dz\) is summable in absolute
+value over \(E\). The periodization has these coefficients by
+unfolding. By separation and density of the character algebra
+it agrees almost everywhere with the continuous sum of its
+Fourier series. Near the identity the periodization is at
+least \(\sum_{t\in V}F(t)-\delta\) by lower semicontinuity.
+Let \(\delta\downarrow0\) to obtain
+\begin{equation}\label{eq:one-sided-poisson}
+ \sum_{t\in V}F(t)\le \sum_{y\in E}|\widehat F(y)|.
+\end{equation}
+
+Let \(S_f\) contain all finite places over \(g\) and put
+\(\mathcal P=\C^\Phi\times\prod_{w\in S_f}E_w\), with finite
+integer volume one. Write \(z_{S_f}\) extended by zero and use
+\(\eta(z)=\prod_v e^{z_v-\overline{z_v}}\psi_f(-z_{S_f}/\varpi)\).
+Let \(A_f\) be a finite set of nonzero \(S_f\)-units and
+\(h_i(p,t)\) denote a head \(p\in A_f^i\) followed by \(t\) and
+then ones, truncated at \(n+1\) entries. Multiply entry \(a\) at
+infinity by \(l_{v,a}>0\), retaining the finite coordinates.
+Write \(c_i=v_E/\prod_v l_{v,i}^2\).
+
+Let \(J_i\) be kernels obtained from \(J_{i+1}\) by integrating
+the common entry \(i\), with arbitrary values on the null
+sets where a coordinate is zero. Suppose the continuous top
+kernel \(J_{n+1}\) is positive semidefinite on each common last
+entry. Thus at step \(i\) the sum over pairs of heads on a
+common entry is nonnegative and, at unit sample points, lower
+semicontinuous by Fatou's lemma applied to the integrated top
+quadratic form. Assume \(|J_0|\le E_*\) and that for nonzero
+frequencies the integrals converge and satisfy
+\[
+ \left|\int_{\mathcal P}\eta(\xi z)
+ J_{i+1}\bigl(P[i\leftarrow z],Q[i\leftarrow z]\bigr)\,dz\right|
+ \le \beta(\xi)\Lambda_i(P)\Lambda_i(Q).
+\]
+Here \([i\leftarrow z]\) replaces entry \(i\) and the head weights
+\(\Lambda_i\) and majorant \(\beta\) are nonnegative. Also assume
+for distinct \(t,u\in A_f\) at \(i<n\) that
+\[
+ |J_{i+1}(h_i(p,t),h_i(q,u))|
+ \le \varepsilon_0\Lambda_{i+1}(h_i(p,t))\Lambda_{i+1}(h_i(q,u)).
+\]
+The local calculation for unequal pivots uses the same Fourier
+majorant at \(g^{-1}(t^{-1}-u^{-1})\) with infinite scale
+\(g/l_{v,i}\).
+
+To apply \eqref{eq:one-sided-poisson}, lift the function of the
+common entry by \(z_v\mapsto l_{v,i}z_v\) and set it to zero off
+the finite adeles integral outside \(S_f\). Its integral is
+multiplied by \(c_i\), since the restricted finite measure
+assigns \(v_E\) to the product of integer rings. In the Fourier
+sum index the characters by \(y/\varpi\), \(y\in E\). Invariance
+under integer translations outside \(S_f\) forces \(y\) to be
+integral there, as \(\varpi\) generates the different. The
+character at \(S_f\) is \(\psi_f(-y z_{S_f}/\varpi)\), and at
+infinity it is \(\exp(\xi_v z_v-\overline{\xi_v z_v})\), where
+\(\xi_v=2\pi i\,v(y)/(v(\varpi)l_{v,i})\). This follows from the
+complex trace \(2\Re\).
+
+Assume the sum of \(\beta\) at these nonzero frequencies is at
+most \(\varepsilon_0\) at each \(i\). If
+\[
+ H_i=\sum_{p\in A_f^i}\Lambda_i(h_i(p,1)),\qquad
+                  H_i^2\le\Gamma\prod_{a<i}c_a ,
+\]
+then for \(V\subset A_f\) the bound is
+\begin{equation}\label{eq:iterated-poisson}
+ \Re\sum_{t\in V}\sum_{p,q\in A_f^i}
+       J_{i+1}(h_i(p,t),h_i(q,t))
+ \le\left(\prod_{a\le i}c_a\right)
+          \bigl(E_*+(2i+1)\Gamma\varepsilon_0\bigr).
+\end{equation}
+Indeed, apply \eqref{eq:one-sided-poisson} to the head sum.
+The nonzero frequencies cost at most \(c_i\varepsilon_0 H_i^2\).
+The zero frequency is \(c_i\sum_{p,q}J_i(P,Q)\) with
+\(P=h_i(p,1)\) and \(Q=h_i(q,1)\). At \(i=0\) it is at most
+\(c_0 E_*\). For \(i>0\) the equal last entries give the sum at
+\(i-1\) on \(V=A_f\). The unequal terms cost at most
+\(c_i\varepsilon_0 H_i^2\), giving \(2(i-1)+1+2=2i+1\).
+
+\subsection{A weighted count of frequencies}
+
+For \(y\ne0\) integral outside \(S_f\) write
+\begin{align*}
+ I(y)&=\prod_{w\in S_f}|y|_w^{-1},&
+ D(y)&=N\bigl(\OO_E\cap y^{-1}\OO_E\bigr),\\
+ \mathcal H(y)&=D(y)\prod_{v\in\Phi}(1+|v(y)|^2).
+\end{align*}
+The finite absolute values use residue cardinalities and
+\(D(0)=1\). The integral vectors on \(E(1,y)\) have real covolume
+\(2^{-f}\sqrt{|D_E|}\mathcal H(y)\): the parameter ideal has
+index \(D(y)\), and the squared length scale is \(1+|v(y)|^2\) at \(v\).
+Minkowski's ball bound (unit volume \(\pi^f/f!\)) gives a nonzero vector
+\(X_y\) with \(\|X_y\|^{2f}\le(8f\operatorname{rd}_E)^f\mathcal H(y)\).
+The lines distinguish these vectors. More generally a real lattice of
+rank \(d\) and minimum at least one has at most \((5\cdot2^j)^d\)
+points of length \(<2^{j+1}\), \(j\ge0\), by disjoint half-balls.
+The product formula gives this minimum for \(\OO_E^2\); summing dyadic
+shells with \(d=4f\) yields
+\[
+ \sum_{y\in E}\mathcal H(y)^{-3}
+ \le(8f\operatorname{rd}_E)^{3f}\sum_{X\in\OO_E^2\setminus\{0\}}\|X\|^{-6f}
+ \le(200f\operatorname{rd}_E)^{3f}.
+\]
+
+Set \(\ell_K(u)=u^K\min(1,u)^6\) for \(u>0\), with
+\(K\ge0\). If \(B_0\ge1\) and \(|c_v|^{-1}\le|x_v|\le B_0\)
+for complex \(c_v\ne0\) and real \(x_v\), then
+\begin{equation}\label{eq:weighted-frequency}
+ \sum_{\substack{0\ne y\in E\\y\ {\rm integral\ off}\ S_f}}
+   \frac{I(y)^{K/2}}{D(y)^6}
+               \prod_{v\in\Phi}\ell_K\bigl(|c_v v(y)|^{-1}\bigr)
+ \le (b\operatorname{rd}_E)^{3f}
+            \prod_{v\in\Phi}|x_v|^K(bB_0^2)^3 .
+\end{equation}
+Indeed \(I(y)^{1/2}\le\prod_v |v(y)|\) since \(y\) is
+integral off \(S_f\). Also for \(u\ge0\),
+\(\min(1,B_0/u)^6\le(2B_0^2/(1+u^2))^3\), with the left
+side interpreted as \(1\) at \(u=0\). Hence each summand
+is at most \(\mathcal H(y)^{-3}(2B_0^2)^{3f}\prod_v|x_v|^K\).
+Use the height sum and \(b\ge\max(200f,2)\) to conclude.
+
+\subsection{The measure of the unipotent quotient}
+\label{app:unipotent-measure}
+
+Use \(l_{v,a}=|\kappa_v|^{2(\varrho-a)}/N\) for the squared
+frame scales and \(d_U=\varrho(k+\varrho)\). For the Haar
+measure given by the real and complex free coordinates, the
+covolume in the class of \(h_c\) is
+\begin{equation}\label{eq:unipotent-covolume}
+ \nu=\frac{(g^{2d_U+\varrho}/N^k)^f\,v_E^{-d_U}
+                |D_E|^{\varrho/4}}
+              {\displaystyle\prod_{v\in\Phi}\prod_{a=0}^{\varrho}
+                  l_{v,a}^{\,k+2(\varrho-a)}}.
+\end{equation}
+Remove the hyperbolic pairs in order. At pair \(a<\varrho\) the
+radical has a free middle row of length \(d_a=k+1+2(\varrho-a-1)\)
+and one free skew entry: the opposite entry has prescribed trace,
+solvable integrally since the local unramified trace is onto.
+Triangular translations have Jacobian one, so successive reduction
+gives product covolume. For finite middle basis \(B_c\) the row condition
+is \(xB_c\in g\widehat{\OO}_E^{d_a}\), by the integral Eichler
+transformations and that trace equation. The replacement by
+\(\bar\pi_N^{-1}e+N^{-1}u_0z\) gives \(B_c\) finite absolute
+determinant \(N^f\); the frame and class transports have determinant
+of modulus one. The row therefore contributes
+\[
+ N^f g^{2fd_a}v_E^{-d_a}\prod_v N^{-1}l_{v,a}^{-d_a}.
+\]
+Indeed the later hyperbolic scales cancel in pairs and the middle
+negative vector has scale \(N^{-1/2}\).
+
+The skew lattice is \(g\OO_E^{\tr=0}\). Writing
+\(\OO_E^{\tr=0}=u\mathfrak a\) for imaginary \(u\), one has
+\(\mathfrak a^2=(u^2)^{-1}\OO_{E^+}\), since locally there is a
+trace-zero unit even above two (at residue characteristic two take
+the difference of conjugates of an element of nonzero residue trace).
+Thus its unscaled covolume after multiplication by \(g\) is
+\(g^f|D_{E^+}|^{1/2}=g^f|D_E|^{1/4}\); scaling adds
+\(\prod_v l_{v,a}^{-1}\). Multiply over \(a\), using
+\(\sum_a d_a=d_U\), \(d_a+1=k+2(\varrho-a)\) and
+\(l_{v,\varrho}^k=N^{-k}\), to get \eqref{eq:unipotent-covolume}.
+
+\subsection{Subspace and congruence counts}
+
+In a totally definite Hermitian space of rank \(k\), let
+\(\Lambda\) be a self-dual \(\OO_E\)-lattice and use the
+Euclidean norm from the sum of its Hermitian squares at infinity.
+Every nonzero vector has norm at least one, by the product
+formula on its Hermitian square. For an \(E\)-subspace \(T\)
+put
+\[
+ d(T)=[(\Lambda\cap T)^\vee:\Lambda\cap T]^{1/2}.
+\]
+The dual here is for the restricted Hermitian form. If
+\(T\) has codimension \(s\), then
+\begin{equation}\label{eq:subspace-sum}
+ \sum_{\operatorname{codim}_E T=s}d(T)^{-k-1}
+ \le (200fk\operatorname{rd}_E)^{fs(k+1)} .
+\end{equation}
+
+Saturation makes \(\Lambda\cap T\) a direct summand locally; by
+self-duality its dual is the projection of \(\Lambda\). Hence
+\(\Lambda/((\Lambda\cap T)\oplus(\Lambda\cap T^\perp))\) gives both
+discriminant quotients and \(d(T)=d(T^\perp)\). For \(U=T^\perp\),
+the finite lattice determinants and complex Hermitian Gram determinants
+give \(\operatorname{covol}(\Lambda\cap U)=v_E^{-s}d(T)\) by the
+product formula. For \(s>0\) choose an \(E\)-basis \(v_i\) from its
+successive minima with \(\|v_i\|\le\lambda_{2f(i-1)+1}\):
+the preceding \(E\)-span has real dimension \(2f(i-1)\). Minkowski's
+second theorem \cite[Chapter~VIII, \S2, Theorem~I]{CasselsGeometry}
+then gives
+\[
+ \prod_i\|v_i\|^{2f}\le\prod_{j=1}^{2fs}\lambda_j
+ \le(8fs\operatorname{rd}_E)^{fs}d(T).
+\]
+The tuple determines \(T\). The half-ball count above with \(d=2fk\)
+gives \(\sum_{v\in\Lambda\setminus\{0\}}\|v\|^{-2f(k+1)}
+\le5^{2fk}/(1-2^{-2f})\le5^{2f(k+1)}\).
+Sum over all ordered \(s\)-tuples and use \(8\cdot5^2s\le200k\);
+for \(s=0\) the sum is one.
+
+For the congruence count, put \(O=\widehat{\OO}_E\) and
+let \(c\in O\cap\A_{E,f}^\times\).
+Suppose \(A_\gamma\) is a family of integral matrices
+of size \(u\times(v+s)\), and fix a primitive matrix
+\(m\) of size \((v+s)\times v\) over \(O\). Here primitive
+means that its columns extend to a basis over \(O\).
+Let \(K\supset cO^u\) be a submodule of \(O^u\) and
+\(M_\gamma=A_\gamma m O^v\). If
+\([M_\gamma:M_\gamma\cap K]\mid n_\gamma\) and
+each congruence class of the full matrices \(A_\gamma\)
+modulo \(K\) contains at most \(X\) indices \(\gamma\), then
+\begin{equation}\label{eq:matrix-count}
+ \sum_\gamma n_\gamma^{-l}\le[O:cO]^{u(u+s)}X
+ \qquad(l\ge v,\ n_\gamma\ge1).
+\end{equation}
+Complete \(m\) to a basis. For each \(\gamma\) record modulo \(cO^u\)
+the images of the \(s\) complementary columns and a list of \(u\)
+generators of \(M_\gamma\) (local Smith form, padded with zeros).
+There are at most \([O:cO]^{u(u+s)}\) records. Each fixes the image
+of \(M_\gamma\) modulo \(K\), of order \(d'\mid n_\gamma\).
+Its \(v\) columns have at most \((d')^v\) possible residues,
+determining the full matrix modulo \(K\) together with the record.
+The contribution per record is at most \(X(d')^{v-l}\le X\).
+
+\smallskip
+
+\subsection{Discriminants of pairs of links}
+\label{sec:link-discriminant}
+
+Let \(F=(f_0,\ldots,f_\varrho)\) and suppose the two unipotent
+characters agree on the intersection. If a vector common to the
+\(a\)-th flags has last coefficients \(c,c'\), these coefficients
+propagate one position: for \(a<\varrho\) use its Eichler
+transvection with \(v\) perpendicular to both flags. On a frame
+vector \(w\perp u\) the increment is \(u\langle v,w\rangle\),
+so the only simple-root contributions are
+\(c\langle v,f_{a+1}\rangle,c'\langle v,\gamma f_{a+1}\rangle\).
+Varying the additive parameter gives
+\(cf_{a+1}-c'\gamma f_{a+1}\in\operatorname{span}(F_{\le a},
+\gamma F_{\le a})\), the next common vector. At the last position
+only the negative coordinate contributes to the norm, hence
+\(c\bar c=c'\bar c'\).
+
+Choose the least \(j\le\varrho+1\) admitting common vectors with
+one norm-one ratio at all positions \(\ge j\). No nonzero common
+vector has second list supported below \(j\): a highest coefficient
+on only one side is excluded by propagation and the final norm
+identity; equal highest positions below \(j\) would give a common
+ratio from that earlier position on.
+
+For \(Z=F^*J\gamma F,\ Zy=De_\varrho\), \(v=\gamma Fy\) is
+orthogonal to the isotropic frame. Its negative coordinate is
+\(-D/N\), so its positive component \(v_0\) satisfies
+\[
+ N\|v_0\|^2=|D|^2-N^2|y_\varrho|^2 .
+\]
+The last adjugate column gives \(D=\det Z,\ y_\varrho=D_\varrho\),
+hence \(\Delta_\gamma\ge0\) at each place. If \(\Delta_\gamma=0\)
+and \(\det Z\ne0\), this column gives a nonzero common vector.
+If \(\det Z=0\), use \(0\ne y\in\ker Z\); then \(D=y_\varrho=0\)
+and \(v\) is in the isotropic frame. In either case \(j\le\varrho\).
+Singularity of the leading \(j\)-block would give \(0\ne y\)
+supported below \(j\) with \((Zy)_{<j}=0\). The common vectors at
+later positions are perpendicular to \(\gamma Fy\) (its negative
+coefficient is zero); their triangular first lists force \(Zy=0\).
+The norm identity gives a forbidden common vector. Thus the
+leading minor is nonzero. For \(\Delta_\gamma\ne0\), take
+\(j=\varrho+1\); then \(\det Z\ne0\) by the adjugate identity.
+
+Use the full self-dual class lattice \(\Lambda_c\) and its positive
+part \(L_c=\Lambda_c\cap X_0\). Put \(F=(F_X,z)\), with
+\(F_X\) the isotropic frame, and \(Z=F^*J\gamma F\).
+Write \(D_j\) for the leading minor at level \(j\),
+\(j_0=\min(j,\varrho)\), and
+\begin{align*}
+ d_\gamma&=\frac{|N_{E/\Q}D_j|}{N^{2f(j-\varrho)_+}},
+ &
+ B_\gamma&=\max\left(\prod_v |v(\Delta_\gamma)|,\ N^f d_\gamma\right),\\
+ \Delta_\gamma&=D_{\varrho+1}\bar D_{\varrho+1}-N^2D_\varrho\bar D_\varrho .
+\end{align*}
+Let \(R_\gamma\) denote the span of the columns of
+\((\gamma F)^*JF_X\) in finite integral coordinates, and
+\(i_\gamma\) the index of its first \(j_0\) generators in
+\(R_\gamma\). Thus \(F_\gamma=B_\gamma/(i_\gamma i_{\gamma^{-1}})\)
+is the gauge of Appendix~\ref{app:local}, with the classes
+reversed for \(i_{\gamma^{-1}}\).
+
+Let \(\mathcal L_\gamma\) be the image of
+\(\Lambda_c\cap(X+\gamma X)^\perp\) in the link.
+The kernel is \(X\cap\gamma X\), since a lift whose two
+middle coordinates vanish lies in both isotropic spaces.
+On the two middle spaces take the positive form
+\(Q=\tfrac12\diag(1_k,N,1_k,N)\). Denote the square root
+of the determinant index of a lattice with form \(Q\)
+by \(\delta_Q\), using the ratio of finite covolumes for
+a nonintegral Gram matrix. We first show
+\begin{equation}\label{eq:link-disc}
+ \delta_Q(\mathcal L_\gamma)\,i_\gamma i_{\gamma^{-1}}s_\gamma
+ \le d_\gamma .
+\end{equation}
+Put \(d'=\varrho-j_0\). Use as columns \(U\) the original
+isotropic frame followed by the first \(j_0\) transported
+isotropic columns. The shared flag gives a basis of
+\(X\cap\gamma X\) whose last \(d'\) isotropic coordinates
+are the identity, by eliminating earlier shared columns.
+The nonzero leading block at \(j\le\varrho\) ensures that
+these are all the common isotropic directions. At the full
+level, invertibility of \(Z\) gives \(X\cap\gamma X=0\).
+Thus \(U\) spans \(X+\gamma X\). Let \(p\) be the list of
+the last \(d'\) dual isotropic columns followed by \(z,\gamma z\).
+
+Choose lifts of a rational link basis, with the last
+\(d'\) isotropic coordinates zero, by subtracting kernel
+vectors. The finite basis of the orthogonal lattice
+in this rational frame is block triangular with diagonal
+blocks \(a\) on the kernel and \(e\) on the link.
+Write \(I\) for the index of \(U\) in its saturation.
+Pairing the integral span of the two frames with \(F\)
+maps it onto the reversed row module, and maps \(U\) onto
+the first \(j_0\) generators. Hence \(s_\gamma i_{\gamma^{-1}}\)
+divides \(I\). Pairing the integral kernel lattice with
+\(\gamma F\) gives zero. Since its last \(d'\) coordinates
+range over \(a\widehat{\OO}_E^{d'}\), and its earlier
+coordinates are integral in the class basis, the index
+\(i_\gamma\) of the leading generators divides the index
+\([a]\) of these last coordinates.
+
+Border the \(p\)-block of \(\operatorname{Gram}(U,p)\) by adding
+\(N1_{d'+2}\). Putting the original isotropic columns and \(z\) first
+gives a zero leading block, so the determinant up to sign is
+\(\det B\,\overline{\det B}\), with \(B\) obtained from \(Z\) by
+replacing omitted isotropic columns by unit columns. For
+\(j\le\varrho\), take the final common vector with transported and
+original leading coefficients \(1,c\) (\(c\bar c=1\)). Eliminate
+the omitted transported coordinates using common isotropic vectors;
+this column combination reduces the last column of \(B\) to
+\(-Nc e_\varrho\), hence \(\det B=-NcD_j\). At full level \(B=Z\).
+In both cases the determinant index is \((N^{2f}d_\gamma)^2\).
+
+For the same determinant use a finite basis \(U_0\) of the
+saturation of \(U\) and a basis \(m_0\) of its orthogonal lattice.
+Unimodularity gives columns \(a_0\) with \(U_0^*Ja_0=1\),
+so \(C_0'=(a_0,m_0)\) is an integral basis.
+Put \(A_0'=(C_0')^*JC_0'\) and \(p_0=(C_0')^{-1}p\).
+The block matrix
+\[
+ \begin{pmatrix}
+ (A_0')^{-1}&p_0\\ p_0^*&p_0^*A_0'p_0+N1
+ \end{pmatrix}
+\]
+has determinant \(N^{d'+2}/\det A_0'\), and the upper-left
+block of its inverse is \(A_0'+N^{-1}A_0'p_0p_0^*A_0'\).
+The complementary-minor identity gives the bordered
+determinant for \(U_0,p\) as \(N^{d'+2}/\det A_0'\)
+times the determinant of \(m_0^*(J+N^{-1}Jpp^*J)m_0\).
+On the rational kernel and the chosen lifts the new
+form is \(N^{-1}1_{d'}\oplus Q\): the duals evaluate
+the last \(d'\) kernel coordinates, and the pairings with
+\(z,\gamma z\) reverse the two negative squares in the
+mean of the original middle forms. Its determinant
+index on \(m_0\) is \(N^{-2fd'}[a]^2\delta_Q(\mathcal L_\gamma)^2\).
+Returning from \(U_0\) to \(U\) introduces \(I^2\), while
+\(\det A_0'\) is a unit. Equating the indices gives
+\[
+ (N^{2f}d_\gamma)^2
+     =N^{4f}I^2[a]^2\delta_Q(\mathcal L_\gamma)^2 ,
+\]
+which proves \eqref{eq:link-disc}.
+
+For a second term \(\gamma'\) let \(H\) be the intersection of
+the two links, and \(H_0\subset H\) the subspace on which both
+negative coordinates vanish. The first projection
+identifies \(H_0\) isometrically with \(T^\circ\) for \(Q\),
+since the two positive squares agree on a link.
+Use \(Q\)-orthogonal complements \(A_1\) of \(H_0\) in
+\(H\), and \(B_1\) of \(H\) in the first link. Bases
+adapted to the lattice filtration give discriminants
+\(\delta_0,\delta_A,\delta_B\) with product
+\(\delta_Q(\mathcal L_\gamma)\), the last two on the projected
+lattices. An integral lift of an element of
+\(\mathcal L_\gamma\cap H_0\) has the form \(F_X\beta+x\),
+with \(x\in L_c\cap T^\circ\) and \(\beta\) integral in
+the isotropic coordinates. Since it is orthogonal to
+\(\gamma X\) and has zero second negative coordinate,
+\((\gamma F)^*Jx\in R_\gamma\). This gives
+\(\delta_0\ge D_T o_\gamma\).
+
+The link contains two vectors
+\(\epsilon_1=(u,-1;0,a)\), \(\epsilon_2=(0,\bar a;u',-1)\),
+where \(\Delta_\gamma=D_j\bar D_j(1-a\bar a)\).
+For the degenerate flag use the common last vector, with
+\(u=0\) and \(a\bar a=1\); for the full level use the lift
+\(\gamma F(NZ^{-1}e_\varrho)\), taking \(a=ND_\varrho/D_j\).
+Interchanging the two projections gives the second vector.
+Isotropy for the difference of the two forms gives
+\(\epsilon_i^*Qw=-N z_i(w)\), with \(z_i(w)\) the two
+negative coordinates. In particular the Gram matrix of
+\(\epsilon_1,\epsilon_2\) has diagonal \(N\) and off-diagonal
+entries \(-N\bar a,-Na\). The rank of the negative-coordinate
+map is one at \(j\le\varrho\) and two at \(j=\varrho+1\).
+Its restriction to \(H\) has kernel \(H_0\).
+With \(i\) denoting the codimension of \(H\) in the link of \(\gamma\),
+this proves \(k-\dim T^\circ\le i+(j-\varrho)_+\).
+
+On the projected lattice of \(A_1\), the pairings
+with \(\epsilon_1,\epsilon_2\) are \(-N\) times the negative
+coordinates of integral lifts. They are integral, being
+the pairings with \(z,\gamma z\) before projection.
+If \(A_1\) has rank zero then \(\delta_A=1\); in rank one,
+a nonzero pairing and Cauchy--Schwarz give
+\(\delta_A\ge N^{-f}\). In rank two, the discriminant
+of the two comparison vectors is
+\(\prod_v|v(\Delta_\gamma)|/d_\gamma\).
+Determinant Cauchy--Schwarz yields
+\(\delta_A\ge d_\gamma/\prod_v|v(\Delta_\gamma)|\).
+When \(i=0,\ j=\varrho+1\), this bound gains the marked
+norm product \(X_0\), as follows.
+
+At a marked residue factor \(w\), denote the reduction
+of the finite position by \(k_w\). The two covectors
+from integral lifts annihilate the isotropic columns
+of both frames. If their \(2\times2\) determinant on
+\(z,k_wz\) is invertible, every common relation
+\(Fx=k_wFy\) has zero last coordinate on both sides.
+Descend in the frame index \(a\), supposing all \(x_b=0\)
+for \(b>a\) in every relation. Let \(m\) be any row
+annihilating the original columns through \(a\) and
+the transported isotropic columns. Lift the rows and
+coefficients to the integral adeles with residues supported
+at \(w\). The Eichler transformations associated to
+\((rFx,m)\) and \((rFy,mk_w)\) reduce to
+\(1+rFx\,m\) and \(1+rFy\,mk_w\), for any scalar \(r\)
+at \(w\). In the Eichler formula the terms with
+conjugate frame coefficients vanish at \(w\) and give
+the inverse adjoint at its conjugate factor. The prefix
+annihilations put both transformations in the unipotent.
+They intertwine \(k_w\) because \(Fx=k_wFy\).
+The simple-root sums of the two transformations
+are the evaluations at the vectors with their frame
+coefficients shifted one step towards the last coordinate.
+Thus agreement of the characters for all \(r\) gives
+\(m(Fx^+-k_wFy^+)=0\), by the perfect additive pairing
+on the residue field. The shifted difference lies
+in the two annihilated prefixes. Subtracting prefix
+terms gives a new relation whose coordinate \(a+1\)
+on the left is \(x_a\). It too must vanish by induction.
+There can therefore be no common nonzero frame vector.
+This contradicts the marking. The argument at a
+conjugate factor uses the inverse adjoint and proves
+the determinant divisibility at each marked factor.
+Their product gives the gain \(X_0\), as claimed.
+
+In all cases, therefore, \(\delta_A\ge X'd_\gamma/B_\gamma\),
+where \(X'=X_0\) at the full level with \(i=0\), and is one
+otherwise. By \eqref{eq:link-disc} this gives
+\(P_\gamma X'\delta_B\le F_\gamma\).
+The indefinite difference of the two middle forms
+pairs the complementary spaces \(B_1,B_1'\)
+nondegenerately, by maximal isotropy of each link.
+On integral lifts \(t,t'\) this pairing is
+\(t^*J(1-\gamma(\gamma')^{-1})t'\), divisible by \(g\)
+as the two terms have equal reduction. Projection away
+from \(H\) leaves the pairing unchanged. Its operator norm
+relative to \(Q\) is at most two. The determinant of the
+pairing divided by \(g\) is integral and nonzero, so
+\[
+       1\le (2/g)^{2if}\delta_B\delta'_B .
+\]
+Multiplying the two bounds proves \eqref{eq:pair-input}.
+It also proves \(F_\gamma F_{\gamma'}\ge D_T^2\), since
+the two frame indices and \(X'\) are at least one and \(g\ge2\).
+
+\subsection{The class lattices in the two-link sum}
+\label{sec:link-count}
+
+The positive lattice used for the pair weights of
+Appendix~\ref{app:local} is the intersection with the
+Eichler lattice on the middle space, so its discriminants
+need not be those of the self-dual class lattices alone.
+Let \(K_X\) be the full stabilizer on \(X_0\),
+\(K_\pi\subset K_X\) the last-row stabilizer modulo
+\(\pi_N\), and \(K_g\) its intersection with the
+marked level. The basis \(e'\) of
+Section~\ref{sec:hermitian-spaces} shows that before
+transport the positive part of the middle lattice is
+\[
+ \{x\in\widehat{\OO}_E^{\,k}:x_k\in
+          \pi_N\widehat{\OO}_E\}.
+\]
+At a coarse class represented by \(u\) of level \(K_X\),
+the fine class represented by \(ua\), \(a\in K_X\), has
+the transport of this lattice by \(ua\). For a subspace
+\(T\subset X_0\), its fine discriminant is the coarse
+\(d(T)\) times the cardinality of the image of
+\(e_k^{\mathsf t}a^{-1}u^{-1}\) on the saturated
+coarse lattice in \(T\), modulo \(\pi_N\).
+This is because passing to the kernel of that row
+map multiplies the real covolume by the image order.
+
+The rows \(e_k^{\mathsf t}a^{-1}\bmod\pi_N\) identify
+the cosets \(aK_\pi\) injectively. They run through all
+tuples of nonzero rows over the \(f\) residue fields at
+\(\pi_N\), since reduction is onto at these split places.
+In particular \([K_X:K_\pi]=(N^k-1)^f\).
+In \eqref{eq:matrix-count} take one row, the primitive
+lattice basis of \(T\) in the coarse lattice, \(s\)
+complementary directions for \(\operatorname{codim}T=s\),
+and \(K=\pi_N O\). The row count gives an upper bound
+\(N^{f(s+1)}d(T)^{-k-1}\) for the sum of the inverse
+powers of the fine discriminants over \(K_X/K_\pi\).
+The rational stabilizer of the coarse class acts freely
+on \(K_X/K_g\) by the marked-level freeness. The
+discriminant sum over its fine classes is therefore
+\([K_\pi:K_g]\) times the row sum divided by the order
+of the stabilizer. In reindexing \(T\) one uses the
+rational isometry identifying the chosen representatives
+within a coarse class. Counting all fine classes in
+this way and applying \eqref{eq:subspace-sum} gives
+\begin{align*}
+ \sum_c\sum_{\operatorname{codim}T=s} d_c(T)^{-k-1}
+ &\le \frac{\#\{c\}}{(N^k-1)^f}
+              N^{f(s+1)}(200fk\operatorname{rd}_E)^{fs(k+1)}
+ \\
+ &\le \#\{c\}N^{-kf}\tau^{s+1}.
+\end{align*}
+For the last inequality, \(\tau=b^{kf/4}\),
+\(\log N\le30m\log b\), and
+\(\log(200fk\operatorname{rd}_E)=O(\log x)\).
+The factor \((1-N^{-k})^{-f}\) is absorbed in
+\(\tau^{s+1}\) since its logarithm is \(O(f/N^k)\).
+
+The two matrix indices in the pair sum are related
+as follows. Let \(X\) be the span of the isotropic
+frame \(F_X\), write \(F=(F_X,z)\), and
+\(F_\gamma=\gamma F\). Work in the common class
+lattice \(\Lambda_c\) in the full space, and keep
+its intersection with \(X_0\) for \(d_c(T)\).
+The lattice \(R_\gamma=F_\gamma^*J F_X O^\varrho\)
+of frame-pairing values has rank \(\min(j,\varrho)\)
+at level \(j\). If \(M=F_\gamma^*J(T\cap\Lambda_c)\)
+in finite coordinates, then
+\[
+ [M:M\cap gR_\gamma]\ \mid\
+    [M:M\cap R_\gamma]\,g^{2f\min(j,\varrho)}.
+\]
+Indeed \((M\cap R_\gamma)/(M\cap gR_\gamma)\)
+injects into \(R_\gamma/gR_\gamma\).
+
+For a second term \(\gamma'\) with the same residue
+data let \(T\) be the positive projection of their
+common link, as in Appendix~\ref{app:local}, and
+\(T_0=\{x\in T:F_\gamma^*Jx=0\}\).
+This has codimension at most \(s+n\), where \(n=\varrho+1\).
+A link pair with both entries in \(X_0\) has equal
+Hermitian lengths, by the defining isometry of the two
+middle quotients. In particular the right coordinate of
+such a pair is unique given its left coordinate.
+For \(x\in T_0\) this right coordinate is the middle
+projection of \(\gamma^{-1}x\): the conditions
+\(F_\gamma^*Jx=0\) give zero \(z\)-coordinate and
+orthogonality to \(X\) after applying \(\gamma^{-1}\).
+Its occurrence for \(\gamma'\) means
+\(\delta=\gamma'\gamma^{-1}x-x\in X+\gamma'X\).
+Indeed there are \(a,a'\in X\) such that
+\((\gamma')^{-1}(x+a)\) is the right coordinate plus
+\(a'\), while \(\gamma^{-1}x\) differs from the same
+coordinate by a vector of \(X\).
+For \(x\in\Lambda_c\), congruence at level \(g\) gives
+\(\delta/g\in\Lambda_c\). Also
+\(F_{\gamma'}^*J\gamma'\gamma^{-1}x=0\), so
+\[
+ F_{\gamma'}^*Jx=-g F_{\gamma'}^*J(\delta/g).
+\]
+On the integral span of the two isotropic frames
+\(F_X,\gamma'F_X\) the pairing on the right takes
+values in \(gR_{\gamma'}\), since
+\(F_{\gamma'}^*J\gamma'F_X=F^*JF_X=0\).
+Consequently the index of the image of
+\(F_{\gamma'}^*J(T_0\cap\Lambda_c)\) modulo
+\(gR_{\gamma'}\) divides the saturation index
+\(s_{\gamma'}\) of the integral span.
+
+
+For the single sum, fix \(c\), the reduced Bessel-subgroup
+component, and a subspace \(U\) of codimension at most \(l\).
+The following count is over the near representatives
+modulo the subgroups of the two class unipotents that fix
+the frame pointwise. Put \(Z=F^*J\gamma F\). Its entries
+are integral, as is seen from the integral term matrix
+in the two class frames and the fact that the frame
+columns are integral in those frames. Write \(P\) for the
+first \(\varrho\) rows of \(Z\), and let \(Y\) consist of
+its first \(j\) rows followed by the remaining rows
+of \(1_n\). In a term of level \(j\), \(D'=\det Y\ne0\)
+and \(\gamma F Y^{-1}e_b\) lies in the span of \(F\)
+for \(b\ge j\). For \(j=n\) there is no shared-column
+condition. Fix \(Z\) and put
+\[
+ M'=g_0^{n^4},\qquad d'=M'gD'\overline{D'}.
+\]
+
+We count the adjoints of the middle-coordinate matrices
+of \(\gamma F\) in the original middle lattice of the
+left class. For \eqref{eq:matrix-count}, the output rank
+is \(n\), and the primitive columns are a basis of the
+intersection of \(U\) with that lattice. The number
+of remaining columns is at most \(l+1\), including
+the middle negative direction. Take the congruence
+submodule \(g(P^*O^\varrho+Y^*O^n)\), which contains
+\(d'O^n\) by the adjugate identity.
+The image index for this congruence divides the
+frame-value index at \(gR_\gamma\).
+
+To bound a fiber of the middle congruence, fix one representative. For any
+other representative, equality of the adjoints modulo
+this submodule says that the difference of their middle
+matrices, divided by \(g\), can be written as \(B'P+C'Y\)
+with \(B',C'\) integral in the middle lattice.
+The \(z\)-coordinates are already equal since \(Z\)
+is fixed. Its intersection with \(X_0\) is saturated,
+so local integral projections to this intersection allow
+\(B',C'\) to be taken in the positive lattice. Approximate
+\(B'\) by a rational matrix \(B''\), keeping \(B''\) and
+\(L'=(\Delta_{X_0}/g-B''P)Y^{-1}\) in the positive
+lattice at all finite places. This is possible by
+additive approximation in the open finite-adelic
+integrality conditions. For \(b\ge j\),
+\(PY^{-1}e_b=0\) and the two shared columns have zero
+positive part. Hence \(L'e_b=0\).
+The only other column of \(L'\) outside the first
+\(\varrho\) could occur at \(b=\varrho<j=n\).
+For this column \(ZY^{-1}e_\varrho=e_\varrho\),
+so the vector \(\gamma FY^{-1}e_\varrho\) has no
+opposite-isotropic part and has \(z\)-coordinate
+\(-1/N\). Its Hermitian square equals that of
+\(FY^{-1}e_\varrho\), which is nonpositive. The
+squared length of its positive part is at most
+\(1/N\) at each real place. The same holds for the
+other term. Thus \(L'e_\varrho\), the difference
+of their positive parts divided by \(g\), has a
+totally real integral Hermitian square bounded
+above by \(4/(Ng^2)<1\) at each real place. It
+vanishes by the product formula. We conclude
+that \(\Delta_{X_0}=gU'P\) with \(U'\) in the original
+positive lattice. In fact \(L'Y\) is a combination of
+the first \(\min(j,\varrho)\) rows of \(Z\).
+
+An integral Eichler transformation removes this
+difference. Write \(F_X\) for the isotropic columns
+and \(S'=(U')^*JU'\), and choose an integral
+\(\eta\) with \(\eta+\bar\eta=1\). The transformation
+with matrix
+\[
+ 1+g(F_X(U')^*J-U'F_X^*J)-g^2\eta F_XS'F_X^*J
+\]
+preserves \(J\), by expansion and the orthogonality
+of \(F_X\) to \(U'\) and itself. It fixes \(F\),
+is the identity modulo \(g\) on the class lattice,
+and subtracts \(gU'P\) from the positive part of
+the transported frame without changing its \(z\)
+or opposite-isotropic coordinates. Apply such a
+transformation so that all middle parts in the fiber
+agree. These transformations lie in the left class
+unipotent fixing \(F\).
+
+Color the remaining integral top blocks modulo \(d'\). For a same-color
+difference \(d'B\), equality of Grams gives \(B^*P=-P^*B\).
+For the original near frame at \(v\), put
+\(\Lambda=\diag(\kappa_v^{\varrho-a}/\sqrt N)_a\).
+Both \(y\) and \(y'=\gamma_v^{-1}y\) have inverse frame norms
+\(\le b^{2n^2}\); choose \(u\) with \(\|uy\|\le b^{6n+2}\).
+For \(x=y,y'\), the matrices
+\(\Lambda F^{\mathsf t}uyx^{-1}F\Lambda^{-1}\) have entries
+\(\le b^{5n^2}\), since the scale ratio is \(\le b^{23\varrho}\);
+the first is unitriangular. When \(b'\ge j\) and
+\(\gamma FY^{-1}e_{b'}=Fw\), these matrices send \(w,Y^{-1}e_{b'}\)
+respectively to the same vector. Cramer's rule in the \(2n\) equations
+bounds \(\|D'w\|_\infty\le(\sqrt{2n}b^{5n^2})^{2n}<g_0^{n^4}/2\).
+The left adjustments fix \(Fw\). The difference of the corresponding
+columns multiplied by \(\operatorname{adj}Y/M'\) is integral since
+\(d'/M'=gD'\overline{D'}\), and all conjugates have modulus \(<1\).
+Thus \(B\operatorname{adj}Y\) vanishes in columns \(b'\ge j\).
+
+Let \(\alpha'\) be the first \(\varrho\) columns of
+\(\operatorname{adj}Y\) and put \(Q'=B\alpha'\).
+The matrix
+\[
+ S''=M'\bigl(\overline{D'}Q'-D'(Q')^*
+                      -(P\alpha')^*Q'\bigr)
+\]
+is integral and skew-Hermitian by \(B^*P=-P^*B\).
+Also \(gS''P=d'B\). If \(j\le\varrho\),
+then \(Q'P=D'B\) by the zero columns just proved.
+If \(j=n\), then \(P\alpha'=D'1_\varrho\).
+In either case substitution gives the equality.
+The principal-level unipotent with skew block \(gS''\) aligns
+the top blocks. The right ratio now fixes \(F\), hence lies in the
+Bessel subgroup. The fixed subgroup component in the residue-coset
+decomposition forces equal reductions; the marked-level stabilizer
+argument then kills the definite component at principal level and
+identifies the right classes. The ratio lies in the right class
+unipotent fixing \(F\), so the representatives coincide.
+
+It follows that the fiber has at most
+\(|N_{E/\Q}(d')|^{\varrho n}\) elements, one for
+each top-block color. Equation~\eqref{eq:matrix-count}
+adds at most the factor \(|N_{E/\Q}(d')|^{n(n+l+1)}\).
+The entries of \(Z\) have absolute value at most
+\(N b^{4n^2}\le b^{5n^2}\) at each real place, by
+pairing the two inverse frame columns and undoing
+the positive scales. Thus the number of possible
+integral \(Z\)'s is at most \(b^{12fn^4}\) by ball
+packing. Hadamard's bound gives
+\(|v(D')|^2\le b^{11n^3}\). Together with
+\(g_0\le b^{11}\) and \(g\le b^{23}\), this gives
+\[
+ |N_{E/\Q}(d')|\le b^{2f(11n^4+23+11n^3)} .
+\]
+The logarithm to base \(b\) of the total bound is
+at most
+\(12fn^4+2f(11n^4+23+11n^3)n(2n+l)\),
+which is at most \(2000n^6(l+1)f\).
+
+These divisibilities specify which moduli to use in the
+two separate sums over \(\gamma\) and \(\gamma'\).
+For a fixed \(c\) and component in \(\overline{\mathsf S}\),
+the estimate needed for a single sum on a subspace of
+codimension at most \(l\) is \(b^{2000 n^6(l+1)f}\),
+with the weight the inverse \(k\)-th power of any
+multiple of the corresponding frame-value index at
+\(gR_\gamma\). Applying it first at \(l=s\) and then
+at \(l=s+n\) costs at most \(\tau^{s+1}\), since
+\(2000n^6(2s+n+2)\le k(s+1)/4\) for large \(x\).
+The class discriminant sum supplies the second
+\(\tau^{s+1}\); the \(\#\{c\}N^{-kf}\) and the
+cardinality of \(\overline{\mathsf S}\) cancel the
+normalization \(M_0\) of the pair weights. Thus with
+the single-sum bound, the pair sum at codimension
+\(s\) is at most \(2^{-s}\tau^2\), giving the bound
+\(2\tau^2\) used in Appendix~\ref{app:local}.
+
+
+\subsection{The scale of the open-cell estimate}
+
+Use the frame scales \(l_{v,i}=|\kappa_v|^{2(\varrho-i)}/N\),
+\(0\le i\le\varrho\), and put \(n=\varrho+1=m/2\),
+\(K_*=k-n^7\), and \(K_h=n^6\). Write
+\[
+ c_{\rm b}=\frac{\prod_{a=1}^k(2\pi^a/(a-1)!)}
+                 {\prod_{a=1}^r(2\pi^a/(a-1)!)}\pi^{(r-k)k}.
+\]
+In \eqref{eq:iterated-poisson} use the real majorant
+\(c_{\rm b} b^{2000 n^9}\ell_{K_*}(|\xi_v|^{-1})\).
+The finite majorant is \(b^{n^9f}I(\xi_f)^{K_*/2}/D(\xi_f)^6\).
+Here \(I\) is the inverse product of local absolute values
+and \(D\) is the index of the ideal clearing the finite
+denominators. For \(p=(p_a)_{a<i}\) the head weights in use
+are the product over \(j<i\) of the real weights
+\(\prod_v\ell_{K_h}(|L_{v,j}v(P_j)|^{-1})\) and the finite
+weights \(I(P_j)^{K_h/2}\mathbf 1_{P_j\in\OO_E}\), where
+\(P_j=\prod_{a\le j}p_a\) and \(L_{v,j}=\prod_{a\le j}l_{v,a}\).
+
+For fixed \(R_0=\operatorname{rad}(N_1)\), differentiate
+\(\Phi_{N_1}(z)=\Phi_{R_0}(z^{N_1/R_0})\) at its roots to get
+\(\log|v(\varpi)|=O(\log x)\) uniformly. Thus
+\(\log|\kappa_v|=G+O(\log x)\); the choice of \(N\) and
+\(\overline w=(1+o(1))\log b\) give
+\(N^{-1}\le l_{v,i}\le b^{-m/2}\), so \(c_i\ge1\).
+The inverse real frequency coefficients are
+\(|\kappa_v|l_{v,i}/g\) (Fourier) or \(l_{v,i}/g\) (unequal pivot),
+both \(\le X_v=|\kappa_v|^{m-1}/(gN)\le1\). Since
+\(\prod_v|v(\varpi)|=\operatorname{rd}_E^f,\ g\ge b^{20}\),
+\[
+ \sum_v\log X_v=f((m-1)G-\log N-\log g)
+ \le-mf\overline w-\tfrac{25}2 f\log b.
+\]
+Moreover \(|\log X_v|=O(m\log b)\). Equation~\eqref{eq:weighted-frequency} with \(B_0=1,x_v=X_v\)
+gives \(c_{\rm b}^f b^{O(fn^9)}\prod_vX_v^{K_*}\) for both the
+frequency sum and the individual unequal-pivot majorants.
+For heads the partial products \(P_j\) determine \(p\); summing them
+independently uses the same bound at exponent \(K_h\),
+\(x_v=L_{v,j}^{-1}, B_0=\max_v x_v\le N^i\le b^{30mi}\),
+and \(D(P_j)=1\). Hence \(H_i^2\le b^{O(fn^9)}\), admissible as
+a common \(\Gamma\) in \eqref{eq:iterated-poisson}.
+
+In the compact-dual degree
+\(d_v=\prod_{a<b}|\lambda_v(a)-\lambda_v(b)|/\prod_{a=0}^{r-1}a!\),
+the first \(k-1\) entries supply \(\prod_{a=0}^{k-2}a!\).
+After multiplication by \(c_{\rm b}\) only \(1/(k-1)!\) and a
+nonpositive power of \(\pi\) remain from these factors. Within the
+last block the differences are \(\le mh\), and the \(m(k-1)\)
+cross differences are \(\le w(v)+O(mh+N_1+k)\). Since \(w(v)\)
+dominates all powers of \(x\) and the last block costs
+\(O(fm^2\log x)\),
+\[
+ \log(c_{\rm b}^fd_\infty)\le m(k-1)f\overline w+o(fk\log b),
+ \qquad d_\infty=\prod_v d_v .
+\]
+For \(K_*\) in place of \(k\) the logarithmic loss is
+\(O(fmn^7\log b)\). The other errors cost \(O(fn^9\log b)\).
+Both are \(o(fk\log b)\). Combining with the bound for \(\sum_v\log X_v\)
+gives the error of \eqref{eq:iterated-poisson}, normalized by
+\(d_\infty/\prod_{a\le i}c_a\), at most
+\(b^{-(25/2-o(1))fk}\le b^{-6kf-10}\) for large \(x\).

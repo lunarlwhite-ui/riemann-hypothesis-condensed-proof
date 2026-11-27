@@ -1,0 +1,2444 @@
+\section{Crystalline cocycles on the row lattices}
+\label{app:crystalline-defect}
+
+Fix a place \(v\mid\ell\) of \(E\), put \(F_v=E_v\), and
+write \(D_v=[F_v:\Q_\ell]=e_v f_v\). Choose the coefficient
+ring \(O\) of Section~\ref{sec:denominators} large enough to
+contain the local coefficient fields, the Teichmüller roots
+of order \(\ell^{f_v}-1\) for all these places, and the roots
+required by the odd Selmer estimate. We use the same integral block lattices in
+the local calculation and in the relations on the row. Write
+\(T_b\) for a block lattice, \(P=T_b^\dagger\) for its Tate dual,
+and \(n_b=\rank_O T_b\). A Hodge--Tate jump is a filtration
+index, so \(O(1)\) has jump \(-1\), and duality with
+values in \(O(1)\) replaces \(u\) by \(-u-1\).
+
+Let \(U_\sigma\) contain precisely the row and string jumps at the
+embedding \(\sigma\) over \(v\). In \(\mathcal C_v\) take crystalline
+lattices with jumps in \(U_\sigma\) for \(\ell\nmid g\); for \(\ell\mid g\)
+take potentially crystalline ones and at each inertia element impose
+the common finite label's annihilating polynomials on periods.
+The selected column is the direct sum of the chosen block lattices;
+the labelled columns have its jump multiset and their left matrix
+representations repeat its multiplicities. Rational periods, allowed
+jump sets and polynomial annihilators restrict to stable sublattices
+and pass to finite sums. Hence the class contains all these matrix
+lattices and each selected block with the same tests.
+
+For a lattice \(P\), write \(H_v(P)\subset Z_f(P)\) for
+the submodule whose cups against \(Z_f(Y)\), for
+\(Y\in\mathcal C_v\), vanish in every pairing specified
+before \eqref{eq:local-loss}. More precisely one uses every
+\(O\)-bilinear form into \(O(1)\) for which the coboundary
+divided by \(\ell^a\) is a crystalline cocycle, and every
+\(\Z_\ell\)-linear functional \(O\to\Z_\ell\) to read the
+cup modulo \(\ell^a\). The conditions hold for every
+\(a\ge0\). Define
+\(\operatorname{len}_\ell=e(O/\Z_\ell)^{-1}\length_O\),
+where \(e(O/\Z_\ell)\) is the ramification index of the
+coefficient ring. In particular
+\(\operatorname{len}_\ell(O/\ell O)=1\).
+
+For any potentially crystalline \(O\)-lattice \(P\),
+the finite-condition dimension formula
+\cite[Corollary~3.8.4]{BlochKato} gives
+\begin{equation}\label{eq:crys-defect-rank}
+ \rank_O Z_f(P)=\rank_O P+
+          \sum_{\sigma\text{ over }v}\#\{\text{negative jumps of }P
+                                             \text{ at }\sigma\}.
+\end{equation}
+In fact in rational cohomology the dimension of the finite
+subspace is the dimension of the negative part of the de
+Rham filtration plus that of the invariants. Passing to
+cocycles adds the dimension of the representation minus
+that of the invariants. There are \(D_v\) embeddings of
+\(F_v\) into the coefficient field. The integral finite
+cocycles are finite free and have this rank, as in the
+finite-condition calculation in Section~\ref{sec:denominators}.
+Consequently, for an integer \(A\ge0\),
+\begin{equation}\label{eq:crys-defect-power}
+ \ell^A Z_f(P)\subset H_v(P)
+ \quad\Longrightarrow\quad
+ \operatorname{len}_\ell\bigl(Z_f(P)/H_v(P)\bigr)
+       \le 2D_v\,\rank_O(P) A.
+\end{equation}
+The quotient is a quotient of \(Z_f(P)/\ell^A Z_f(P)\),
+and \(1+D_v\le2D_v\).
+
+\subsection{Jump windows and Frobenius on the residue field}
+
+Use \(t_{\max}=5r\) as in Section~\ref{sec:denominators},
+and let \(t\le t_{\max}\) be the length of the actual
+string. Put
+\[
+ Q_*=kt_{\max},\qquad \eta=h_2^2+1,\qquad
+ W=4t_{\max},\qquad
+ \delta_j=(2j+1)h_2-2t_{\max}.
+\]
+Write \(b_2\) for the least multiple of \(N_1\) at least
+\(a/x_1\). At step \(1\le j\le m\) the two centers
+are \(B_j=b_1+\delta_j\) and \(G_j=b_2+\delta_j\).
+Let \(\varepsilon(\sigma)=1\) on the chosen CM type
+and \(-1\) on its conjugate. If \(\tau\) is the place
+of \(\sigma\), write \(b_\tau=B_j\) for \(\tau\in B\)
+and \(b_\tau=G_j\) otherwise. Then the jump sets of the
+test class and the dual block are contained, respectively, in
+\begin{equation}\label{eq:crys-defect-windows}
+ [-\eta,\eta]\ \cup\ (-\varepsilon(\sigma))[b_\tau,b_\tau+W],
+ \qquad
+ [-\eta,\eta]\ \cup\ \varepsilon(\sigma)[b_\tau,b_\tau+W].
+\end{equation}
+
+For the rank-\(r\) row the jumps, with multiplicity, are
+\[
+ u_q(\sigma)=\lfloor t_{\max}/2\rfloor
+    -\varepsilon(\sigma)(\varsigma_q(\tau)+w_j(\tau)),
+ \qquad 0\le q<r,
+\]
+where \(\varsigma_q(\tau)=k/2-1-q\) for \(q<k-1\) and
+\(h_2-w_{q+2-k}(\tau)\) otherwise. These are the row
+parameters of Section~\ref{sec:hermitian-spaces} after the
+shift to the block occurring in the receiving representation.
+For \(q<k-1\) they differ from
+\(-\varepsilon(\sigma)w_j(\tau)\) by at most \(t_{\max}\).
+For \(q\ge k-1\), the quantity \(\varsigma_q+w_j\)
+is an odd multiple of \(h_2\) with absolute value at most
+\((2m-1)h_2\). There are \(m\) such entries, and their
+shifted absolute values lie in \([h_2/2,h_2^2]\).
+The two entries at \(\sigma,\bar\sigma\) have sum
+\(2\lfloor t_{\max}/2\rfloor\), so together they give
+at most one negative jump per index. On a rank-one
+comparison line the row instead has jump
+\(z-1-\varepsilon(\sigma)c(\tau)\), where \(2z\) is
+the receiving rank and
+\(c(\tau)\le w_j(\tau)\le c(\tau)+t_{\max}-r\),
+with \(z\le r\). It satisfies the same large-jump
+inequality and has no small jump. This row is the
+rank-one member of the row family. A string block has
+jump \(c\in\{0,\ldots,t-1\}\), and its dual has
+jump \(-c-1\).
+
+The large-jump inequality gives the interval
+\([w_j-t_{\max},w_j+t_{\max}]\) for the signed
+absolute positions. The lower endpoint in
+\eqref{eq:crys-defect-windows} is \(w_j-2t_{\max}\),
+so this interval and its shifts by one both fit.
+The low jumps and their shifts fit in \([-\eta,\eta]\).
+For the test class and the dual of a row block, every
+negative jump is
+at most \(-h_2/2\). The number of jumps of the dual row
+in the low window, counted with multiplicity at each
+embedding, is at most \(\lfloor n_bm/k\rfloor\).
+The string case uses the stronger condition that all
+its dual jumps lie in \([-\eta,0]\). These weight
+assertions use the row weight formulas and the common
+jump prescription of the labelled columns.
+
+The Kummer chart has unramified ring \(W(\F_{\ell^{f_v}})\),
+ramification \(e_v\), and \(d_v=0\) for \(e_v=1\), otherwise
+\(d_v=1+v_\ell(e_v)\). It is unramified for unramified \(F_v\).
+Fix a primitive \((\ell^{f_v}-1)\)-st root \(\zeta\in O\).
+At each Teichm\"uller unit \(z_0\) collect the jumps of coefficient
+embeddings sending \(\zeta\) to \(z_0\), together with zero for the
+trivial quotient. Frobenius sends \(z_0\) to \(z_0^\ell\).
+Relative to the fixed \(E\hookrightarrow\overline{\Q}_\ell\), a lift
+\(\gamma\) reads its inverse translate transported to \(\C\).
+For \(\ell\nmid N_1d\), \(F_v\) is generated by \(\zeta\), so a
+nonempty label fixes the sign and center. At \(\ell\mid N_1\)
+splitting of \(K\) fixes the sign, and at \(\ell=d\) two thick
+places of opposite signs would require \(d^a=-1\bmod q_0\)
+for some \(a\), impossible since \(d^2=1\bmod q_0\) and
+\(1,d\ne-1\bmod q_0\).
+
+All ramified primes divide \(q_0d\), hence are \(\le Q_*\) for large
+\(x\). For \(\ell\le Q_*\) mark every label reading a place of \(B\)
+and use its thick sign, constant across labels in the ramified case
+(arbitrary constant if none is marked). Enlarging the low window
+to \([-2b_2,2b_2]\) absorbs every thin jump. For \(\ell>Q_*\)
+the chart is unramified, \(\ell\ge7\), and the original low window works.
+
+For \(\ell\le Q_*\), put \(J=\lfloor\log_\ell h_2^3\rfloor\le12s\)
+for large \(x\), since \(h_2=r^8,\ s=22\log_2m\).
+Suppose three thick positions have consecutive gaps \(d_1,d_2\in[1,J]\).
+On the prime-to-\(\ell\) roots in \(\mu_{N_1}\), which are unramified,
+the corresponding forward Frobenius action through \(a\) positions
+is the \(\ell^a\)-power map. Reading inverse Galois elements in
+the CM type, the earlier/later place ratio is \(\pm\ell^a\), the sign
+being the product of the two CM signs. For odd \(\ell\) take the last
+place as reference. Squaring the two ratios gives \(\ell^{2d_2}\)
+and \(\ell^{2(d_1+d_2)}\bmod 2^s\). Their relation with indices
+\(2d_2<2(d_1+d_2)\le324s\) in \eqref{eq:three-place} forces
+the middle ratio to be one. But
+\[
+ 2^{v_2(\ell^{2d_2}-1)}
+ =2^{v_2(\ell-1)+v_2(\ell+1)+v_2(d_2)}
+ \le 2(\ell+1)d_2<2^s
+\]
+by \(\ell\le kt_{\max}=O(x^{10})\), \(J=O(\log x)\), \(2^s\ge x^{11}\).
+For \(\ell=2\) the last two places alone, both \(-1\bmod 3^c\), would
+give \(4^{d_2}=1\bmod 3^c\); its order \(3^{c-1}>27s\) follows by
+taking \(v_3(4^{3^u}-1)=u+1\). Neither case permits the three labels.
+
+\subsection{Integral local period estimates}
+
+The estimates below bound the integral cups defining
+\(H_v(P)\) at all moduli at once. Write
+\(B_*>G_*\) for the two centers, \(V_*\) for
+the width of a large window, and \(\eta_*\) for the
+low radius. The two sides have opposite signs at each
+label. The chart includes its group embedding into
+\(G_{\Q_\ell}\), with open image.
+
+\begin{enumerate}
+\item \emph{Separated thick labels.}
+  In the crystalline case, suppose the thick labels
+  have no three positions with successive gaps in
+  \([1,J]\). Suppose the signs are constant or the
+  chart is unramified with \(\ell\ge7\).
+  Let \(W_*\ge V_*+4\eta_*\) and \(\eta_*\ge1\).
+  If
+  \[
+   \begin{gathered}
+     G_*+V_*\le\eta_*,\qquad
+     11(\ell^J+1)W_*\le B_*,\\
+     2e_vB_*\le \ell^{J+1}X,\qquad
+     8e_v\le\ell^{J+1},\\
+     4(J+1+d_v+\lfloor\log_\ell(2B_*)\rfloor)W_*\le X,
+   \end{gathered}
+  \]
+  then \(\ell^{10^4X(J+1)}Z_f(P)\subset H_v(P)\).
+\item \emph{Two window sizes.}
+  In the crystalline unramified case with \(\ell\ge7\),
+  suppose \(\eta_*\ge1\) and
+  \[
+     W_*\ge V_*+4\eta_*,\quad 5W_*\le G_*\le B_*,
+     \quad B_*<X\ell^2,\quad 2G_*<X\ell,\quad W_*\le X.
+  \]
+  Then \(\ell^{10^4X(\lfloor\log_\ell(2B_*)\rfloor+1)}
+  Z_f(P)\subset H_v(P)\).
+\item \emph{Few low jumps.}
+  In the crystalline unramified case with \(\ell\ge5\)
+  let \(A\ge0\) be an integer. For each center \(C\)
+  assume
+  \[
+    C+V_*+\eta_*\le(\ell-3)A,\qquad
+    6(A+\eta_*+V_*)<C,\qquad \eta_*\ge1 ,
+  \]
+  and assume there is no nonzero multiple of \(\ell\)
+  within \(6(A+\eta_*+V_*)\) of \(0,C,-C\).
+  If each embedding of \(P\) has at most \(\mu\)
+  jumps in the low window, then the normalized
+  length is at most
+  \[
+    11f_v\bigl(\mu(A+1)+\rank_O(P)(V_*+1)\bigr).
+  \]
+  It is zero if the jumps of both sides avoid
+  \([-A,0)\), or if all dual jump sets are contained
+  in \([-\eta_*,0]\).
+\item \emph{Tame inertia at a level prime.}
+  Over \(\Q_\ell\), suppose the signs are constant
+  and there is one center \(C\). Suppose for each
+  inertial element the permitted annihilators include
+  \(X^{E_0}-1\), with
+  \(E_0=\operatorname{lcm}_{1\le i\le r}(\ell^i-1)\),
+  and a monic polynomial over \(\Z_\ell\) of degree
+  at most \(N_0'\). For the dual lattice use the
+  polynomials prescribed at the inverse inertial
+  element. Put \(\kappa=r^2(N_0'+1)^2\).
+  If \(C+6(V_*+\eta_*)+\kappa+2<\ell\), then
+  \[
+    \ell^{3\kappa+150(\eta_*+V_*+1)}Z_f(P)\subset H_v(P).
+  \]
+\end{enumerate}
+
+\subsubsection*{Lifting constants in a period lattice}
+
+Write \(p=\ell\). Let \(e,f_0\) be the ramification
+and residue degrees of the local field \(K'\) of the
+chart subgroup \(\Gamma'\), and put \(\mathfrak d=0\)
+if \(e=1\) and \(\mathfrak d=v_p(e)+1\) otherwise.
+For the chart of \(F_v\) these are \(e_v,f_v,d_v\),
+respectively. The tame chart below is formed over
+the common tame extension. Let
+\(\mathfrak S=W(\F_{p^{f_0}})[[z]]\subset A_{\inf}\)
+and let \(\mathcal E\) be its Eisenstein element.
+Its image generates the filtration ideal in
+\(B_{\rm dR}^+\). A crystalline cocycle in a lattice
+\(D\) defines an extension of a trivial lattice by \(D\).
+One can take a single constant in the quotient, or the
+trivial lattice of all cocycles as the quotient. Below a
+constant at label \(i\) is the projection of \(1\otimes c\)
+to that label, with \(c\) in this trivial quotient.
+
+We recall the period-lattice operations used in the
+proof. At label \(i\) write \(i-a\) for the label
+\(a\) steps backwards under Frobenius. A lift has
+exponents \(o_a(u)\) when every invariant period
+functional of type \(u\) at \(i-a\), evaluated on the
+inverse \(a\)-fold Frobenius translate of the lift,
+belongs to \(\operatorname{Fil}^{o_a(u)}B_{\rm dR}\).
+Here a functional of type \(u\) takes the original
+integral lattice at that label into
+\(\operatorname{Fil}^{-u}B_{\rm dR}\).
+The depth of a lift gives the same bounds on all
+its Galois differences for the subgroup of the chart.
+Level \(j\) means the standard exponents \(0\) for
+\(a<j\) and \(-u\) for \(a\ge j\).
+
+\paragraph{Scalar operations on the chart.}
+Use \(\tau=[\epsilon^{1/p}]-1\) and
+\(\mu_\epsilon=[\epsilon]-1=\varphi(\tau)\) for a
+compatible system of \(p\)-power roots of unity.
+For a uniformizer \(\pi\) of \(K'\), use compatible
+\(p\)-power roots of \(\pi\) to form \(z\), with
+\(\theta(z)=\pi\). The Eisenstein polynomial of \(\pi\)
+over \(\Lambda=W(\F_{p^{f_0}})\) is \(X^e+pG(X)\)
+with \(G(0)\) a unit. Thus
+\(\mathcal E=p+z^e a(z)\) with \(a(z)=G(z)^{-1}\)
+belongs to \(\ker\theta\).
+Its reduction has the same tilt valuation as the
+reduction of \(\xi=\mu_\epsilon/\tau\), so the two
+generate the same ideal. For every \(m\ge0\) there
+is a chart element taking \(z\) to \([\epsilon]^m z\).
+At each finite level the two choices of root of
+\(X^{p^n}-\pi\) are conjugate by Eisenstein
+irreducibility, and compactness gives a single
+element on the compatible system. Put
+\(\mathcal E_m=\varphi^m(\mathcal E)\).
+Write \(A_{\max}\) for the \(p\)-adic
+completion of \(A_{\inf}[\xi/p]\),
+\(B^+=A_{\max}[1/p]\), and \(B=B^+[1/\mu_\epsilon]\).
+We use their usual embeddings in \(B_{\rm dR}\).
+
+We record three elementary facts about these rings. Put
+\(\Xi=\xi/p\). The relation \(p\Xi=\xi\) gives
+\(A_{\max}/p=(A_{\inf}/(p,\xi))[\bar\Xi]\).
+Indeed the polynomial quotient by \(pX-\xi\) is
+\(p\)-torsion free, as is seen by reducing a relation
+modulo \(p\) and using \(\bar\xi\ne0\). Consequently
+one can cancel a monic polynomial in \(\Xi\) from a
+test of divisibility by \(p^n\) in \(A_{\max}\), by
+induction on \(n\). The inclusion \(z^e\in pA_{\max}\)
+gives \(\varphi(\mathcal E)/p\in1+pA_{\max}\).
+Thus Frobenius extends continuously to \(A_{\max}\).
+Also
+\[
+ p^n A_{\max}\cap A_{\inf}=(p,\xi)^n A_{\inf}.
+\]
+For the reverse inclusion in this equality, take
+\(b\in p^nA_{\max}\cap A_{\inf}\) and choose \(c\in A_{\inf}\)
+with \(\theta(c)=p^{-n}\theta(b)\) in \(\OO_{\C_p}\).
+Then \(b-p^n c=\xi d=p\Xi d\). Cancel \(\Xi\)
+from the \(p^{n-1}\)-divisibility test and apply induction
+to \(d\). Finally, if \(\xi=pb+\nu c\) in \(A_{\inf}\),
+then
+\[
+ p^n A_{\max}\subset A_{\inf}+\nu^n A_{\max}.
+\]
+For \(n=1\) express an element of \(A_{\max}\) as a
+\(p\)-adic sum of polynomials in \(\Xi\) over \(A_{\inf}\).
+Subtract their values at \(b\) and use
+\(p(\Xi-b)=\nu c\). Iterating this decomposition gives
+the assertion for general \(n\).
+
+Since \(\theta(\varphi^m\xi)=p\) for \(m>0\), one has
+\[
+ \bigcap_{m\ge0}\ker(\theta\varphi^m)=\mu_\epsilon A_{\inf},
+ \qquad
+ \bigcap_{m\ge1}\ker(\theta\varphi^m)=\tau A_{\inf}.
+\]
+For the first equality the tests force successive
+divisibility by \(\xi,\varphi^{-1}\xi,\ldots\).
+The valuations modulo \(p\) of the partial products
+tend to that of \(\mu_\epsilon\bmod p\), because
+\(\bar\xi=\bar\tau^{p-1}\) and
+\(\overline{\mu_\epsilon}=\bar\tau^p\).
+The intersection is \(p\)-saturated, so lifting
+the divisibility modulo \(p\) repeatedly proves the
+equality. Apply it to \(\varphi(b)\) for the second
+equality. In particular \(\xi-p\in\tau A_{\inf}\).
+The tests extend to \(B^+\): by the preceding decomposition
+with \(\nu=\tau,\xi\) and the \(p\)-adic density of
+\(A_{\inf}[1/p]\), for any \(j,n\ge0\),
+\[
+ B^+=A_{\inf}[1/p]+p^j\mu_\epsilon^n A_{\max}.
+\]
+Indeed first approximate to order \(j+2n\) and then
+apply the two decompositions to the error. Taking
+\(n=1\) transfers the kernel tests to \(B^+\), since
+\(\mu_\epsilon\) vanishes at every positive or zero
+Frobenius test. The same argument with the single
+test \(\theta\) gives \(\ker(\theta|_{B^+})=\xi B^+\).
+Repeated cancellation transfers powers of these
+divisibilities. In particular
+\(\varphi(w)\in\mu_\epsilon^h B^+\) implies
+\(w\in\tau^h B^+\).
+One also has the pole criterion for \(b\in B\):
+if \(\varphi^m(b)\in t^{-H}B_{\rm dR}^+\) for every
+\(m\ge0\), then \(\mu_\epsilon^H b\in B^+\). Write
+\(\mu_\epsilon^H b=\mu_\epsilon^{-n}c\) with \(c\in B^+\).
+If \(n>0\), all the tests on \(c\) vanish, so one
+cancels a factor \(\mu_\epsilon\) and repeats.
+
+An \(\mathfrak S\)-linear map \(f\colon A_{\inf}\to A_{\inf}\)
+extends to \(B^+\), preserving \(A_{\max}\). On
+\(A_{\inf}[\mathcal E/p]\) apply \(f\) to the coefficients.
+Clearing a common power of \(p\) and using
+\(\mathcal E\)-linearity proves this is well defined.
+Then complete and invert \(p\). Let \(\mathfrak S_B\)
+consist of those elements whose multiplication commutes
+with all \(\mathfrak S\)-linear operators on \(B^+\)
+preserving \(A_{\max}\). It contains \(\mathfrak S[1/p]\)
+and is closed under \(p\)-adic limits in \(B^+\), as
+these operators are continuous for the \(p\)-adic
+lattices \(p^j A_{\max}\).
+
+Use a \((p,z)\)-adic basis \((b_\alpha)\) of
+\(A_{\inf}\) over \(\mathfrak S\), with coordinates
+\(\lambda_\alpha\) and \(b_0=1\).
+Here the basis is obtained by lifting a basis modulo
+\((p,z)\) and taking successive homogeneous expansions.
+The regular sequence \(p,z\) makes the coefficients
+of degree \(n\) unique modulo \((p,z)\). Indeed
+reduce a relation of degree \(n\) modulo \(p\), cancel
+\(z^n\), then factor out \(p\) and use induction.
+For this induction \(px\in(p,z)^{n+1}M\) implies
+\(x\in(p,z)^nM\) for any module \(M\) with that regular
+sequence, by writing \(px=py+z^{n+1}w\) and first
+reducing \(w\) modulo \(p\).
+The Witt ring is complete for \((p,z)\), since this
+filtration is cofinal with the \((p,\xi)\) filtration.
+Thus the finite coordinate sums converge in the adic
+topology. The extensions \(\widehat\lambda_\alpha\)
+have image in the \(p\)-adic closure of
+\(\mathfrak S[1/p]\), by the coefficient construction.
+Their images lie in \(\mathfrak S_B\), and
+\(\widehat\lambda_0\) fixes \(\mathfrak S_B\) by
+commutation and \(\widehat\lambda_0(1)=1\).
+This identifies \(\mathfrak S_B\) with that closure,
+which is Frobenius stable.
+
+For \(\nu=\mathcal E\) or \(z\) the decomposition
+above gives
+\begin{equation}\label{eq:crys-scalar-reduction}
+ p^n\widehat\lambda_0(A_{\max})\subset
+ \mathfrak S+\nu^n\mathfrak S_B .
+\end{equation}
+In particular any \(b\in\mathfrak S_B\) is a constant
+from \(\Lambda[1/p]\) modulo \(z\mathfrak S_B\).
+Its \(\theta\)-value belongs to \(\theta(\mathfrak S)[1/p]\).
+For a chart element \(g\) fixing \(\Lambda\) and
+\(\theta(z)\), the constant description gives
+\((g-1)b\in zB^+\), since \(g(z)/z\) is a
+Teichm\"uller unit. As \(\varphi^m b\in\mathfrak S_B\),
+the \(\theta\)-values of \(\varphi^m b\) are fixed by
+\(g\). The positive Frobenius tests thus vanish on
+\((g-1)b/z\) and give
+\[
+ (g-1)\mathfrak S_B\subset z\tau B^+ .
+\]
+
+The ring \(B^+\) is separated for the powers of \(z\).
+In fact \(z^{e}\) is a unit multiple of
+\(p(\Xi-\xi/\mathcal E)\). If \(y\in B^+\) is
+divisible by all \(z^n\), normalize by a power of \(p\)
+to an element of \(A_{\max}\) with nonzero reduction.
+Cancel \(p\) from each quotient using the monic
+polynomial \((\Xi-\xi/\mathcal E)^m\). The reduction
+would be divisible by polynomials of arbitrarily
+large degree, which is impossible.
+It follows that \(A_{\inf}\cap zB^+=zA_{\inf}\).
+Indeed all the \(\lambda_\alpha(r)\) of an element of
+this intersection lie in \(zB^+\cap\mathfrak S\) and
+hence in the maximal ideal \((p,z)\) of \(\mathfrak S\).
+The adic expansion gives \(r\in(p,z)A_{\inf}\).
+Subtract a multiple of \(z\), divide by \(p\), and
+iterate in the \(p\)-saturated intersection.
+Since \(\mathcal E\equiv p\bmod z\) in \(B^+\), this
+proves the chart descent tests
+\begin{equation}\label{eq:crys-chart-descent}
+ \begin{split}
+ z^n\mid\mathcal E^h r\ \text{in }B^+
+       &\ \Longrightarrow\ z^n\mid r\ \text{in }A_{\inf},\\
+ \tau z^n\mid\mathcal E^h r\ \text{in }B^+
+       &\ \Longrightarrow\ \tau z^n\mid r\ \text{in }A_{\inf}
+       \qquad(r\in A_{\inf}).
+ \end{split}
+\end{equation}
+For the second implication first apply the positive
+Frobenius tests to \(r\), using the nonzero residues
+of \(\varphi^m(\mathcal E)\) for \(m>0\), and cancel
+\(\tau\). The powers of \(z\) then descend by induction.
+
+\paragraph{Scalar filtration and fixed periods.}
+Write \(K'=\theta(\mathfrak S)[1/p]\) for the field
+of the chart subgroup. If all Galois differences of a
+period lie in \(\operatorname{Fil}^n\), it is congruent
+to an element of \(K'\) modulo \(\operatorname{Fil}^n\).
+Indeed any leading term below that order is fixed in
+a graded part \(\C_p(j)\). By Tate--Sen this can only
+occur at \(j=0\), where the fixed scalars belong to
+\(K'\). Subtracting that scalar proves the claim.
+The same argument for an exactly invariant period
+gives \(B_{\rm dR}^{\Gamma'}=K'\).
+
+For \(c_j\in K'\) and
+\(y_j\in B^+\), an \(\mathfrak S\)-linear operator on
+\(B^+\) preserving \(A_{\max}\) cannot lower the order
+of \(\sum_j c_j y_j\) when applied to the \(y_j\).
+To prove this, lift the residue of each \(c_j\) to
+\(\mathfrak S[1/p]\). If \(m_j\) is its minimal
+polynomial, choose \(q_j\in\Q_p[X]\) with
+\(q_jm_j'\equiv 1\bmod m_j\).
+Iterating \(X-q_j(X)m_j(X)\) on the lift gives
+approximations modulo every power of \(t\), since the
+polynomial fixes \(c_j\) and has derivative zero there.
+The approximations are in \(\mathfrak S_B\).
+Divisibility of the resulting sum by \(t^n\) in
+\(B_{\rm dR}^+\) is divisibility by \(\mathcal E^n\)
+in \(B^+\), by the kernel test for \(\theta\) and
+cancellation. The operator commutes with the scalars
+in the approximating sum and with \(\mathcal E\).
+
+In particular \(B^{\Gamma'}=\Lambda[1/p]\).
+If \(b\in B^{\Gamma'}\), all its Frobenius iterates
+are fixed in \(B_{\rm dR}\), hence lie in \(K'\).
+The pole test with \(H=0\) gives \(b\in B^+\).
+Applying scalar filtration preservation to \(by-by=0\),
+with the second \(b\) regarded as a fixed coefficient,
+shows that every such operator commutes with \(b\).
+Thus \(b\in\mathfrak S_B\), so \(b=b_0\bmod z B^+\)
+for \(b_0\in\Lambda[1/p]\).
+A nonzero \(b-b_0\) is algebraic over \(\Q_p\)
+and its inverse is a polynomial in it. This would
+make \(z\) a unit in \(B^+\). Hence \(b=b_0\).
+
+Write \(\iota_a\) for \(\varphi^{-a}\) followed by
+\(A_{\inf}\to B_{\rm dR}\) and
+\(\mathcal K_a=K'(\iota_a(\mathfrak S),\mathfrak S_B)\).
+For \(v_j\in\mathcal K_a\), replacing \(r_j\) by
+\(\lambda_\alpha(r_j)\) in \(\sum_j\iota_a(r_j)v_j\)
+cannot decrease its de Rham order.
+Clear a common denominator of the \(v_j\) inside
+\(\mathcal K_a\) and expand the numerators into
+products from \(K'\), \(\mathfrak S_B\), and
+\(\iota_a(\mathfrak S)\).
+The conjugated coordinate
+\(\varphi^{-a}\lambda_\alpha\varphi^a\) commutes
+with \(\varphi^{-a}(\mathfrak S)\) on \(A_{\inf}\);
+its extension commutes with \(\mathfrak S_B\).
+Apply the preceding scalar filtration argument
+and cancel the common denominator. At \(a=0\)
+this proves that all these coordinates preserve
+relations among value-field points, since the
+crystalline functionals separate the fractional
+span of the lattice.
+
+\paragraph{Period generators.}
+Let \(T\) be either the extension lattice or the trivial
+quotient, and let \(H\) bound its jumps in absolute
+value. Use an invariant crystalline period matrix \(P\)
+over \(B\) in a fixed basis of \(T\). At each Frobenius
+index \(m\), its Hodge form is
+\(P_m C_m=W_m\operatorname{diag}(t^{k_{m,s}})\),
+where \(P_m=\varphi^m(P)\), \(C_m\) is invertible
+over \(K'\), \(W_m\) is invertible over \(B_{\rm dR}^+\),
+and \(|k_{m,s}|\le H\). Indeed, take \(C_m\) and the
+integers \(k_{m,s}\) with \(W_m\) integral and its
+determinant of least order. If \(\theta(W_m)\)
+has a kernel, normalize a minimal-support vector
+\((a_s)\) by \(a_j=1\).
+The Galois equation for the columns of \(W_m\)
+implies that \((\chi(g)^{k_{m,j}-k_{m,s}}g(a_s))_s\)
+is again in the kernel with the same support and the
+same \(j\)-th coordinate. Minimality makes it equal
+to \((a_s)_s\). The Tate--Sen vanishing of
+nonzero twists of \(\C_p\) implies \(a_s=0\) unless
+\(k_{m,s}=k_{m,j}\), and the other \(a_s\) lie in \(K'\).
+Replace the \(j\)-th column by this combination and
+divide it by \(t\), increasing \(k_{m,j}\).
+This contradicts the least determinant order.
+The resulting reduction of the frame reads off
+the Hodge--Tate jumps, which gives the bound by \(H\).
+The pole bounds for \(P_m\) and \(P_m^{-1}\) at
+all these indices put
+\[
+ U=(\mathcal E\tau)^H P,\qquad U_*=(\mathcal E\tau)^H P^{-1}
+\]
+in the matrix ring over \(B^+\). In particular
+\(UU_*=(\mathcal E\tau)^{2H}I\).
+With \(\mu_\epsilon=u_0\mathcal E\tau\) for a unit
+\(u_0\), the Frobenius relation is
+\(\varphi(U)=u_0^H U F\), where
+\(F=\varphi(\mathcal E)^H P^{-1}\varphi(P)\).
+The quotient \(P^{-1}\varphi(P)\) is fixed entrywise
+by the chart subgroup, since the two bases satisfy
+the same Galois equation. Thus it is invertible over
+\(\Lambda[1/p]\), and \(\varphi(\mathcal E)\) is a
+unit of \(\mathfrak S_B\) by the \(p\)-adic geometric
+series for \(p/\varphi(\mathcal E)\).
+The integral Galois relation for \(U\) follows from
+invariance of \(P\) and association of
+\(g(\mathcal E\tau)\) and \(\mathcal E\tau\).
+The condition \(Uy\in\mathcal E^{2H}(B^+)^d\),
+where \(d=\rank_{\Z_p}T\), is preserved by extending
+an \(\mathfrak S\)-linear scalar operator on the
+coefficients of \(y\). Indeed the Hodge form at
+\(m=0\) expresses it as filtration conditions on the
+rows of \(C_0^{-1}y\), and the coefficients of those
+rows lie in the fixed field. The scalar filtration
+argument therefore applies to these rows.
+
+Put \(h=2H\) and \(v=u_0^H\). Define
+\(P_U=\{x\in A_{\inf}^d:\mathcal E^h x\in U\mathfrak S_B^d\}\)
+and \(P_U^+=\{x\in A_{\inf}^d:\mathcal E^h x\in U(B^+)^d\}\).
+The module \(P_U\) is \(p\)-saturated in \(A_{\inf}^d\),
+since \(p^{-1}\in\mathfrak S_B\). It is separated for
+\((p,z)\), and \(z\) is injective modulo \(p P_U\)
+by \(p\)-saturation and the corresponding property
+of \(A_{\inf}\). An \(\mathfrak S\)-independent
+family \(x_j\in P_U\) with representatives
+\(Uy_j=\mathcal E^h x_j\) is \(A_{\inf}\)-independent.
+Indeed a relation among the \(x_j\) gives the same
+relation among the \(y_j\), as \(U\) is injective.
+Applying each extended coordinate
+\(\widehat\lambda_\alpha\) to it gives relations with
+coefficients in \(\mathfrak S\), since \(y_j\) has entries
+in \(\mathfrak S_B\). Thus all coordinates of the
+original coefficients vanish. The rank of \(P_U\)
+is therefore at most \(d\). The homogeneous expansion
+argument for the regular sequence \(p,z\) shows that
+lifts of a basis of \(P_U/(p,z)P_U\) are independent.
+This gives a finite basis modulo \((p,z)\). Expanding
+successively and taking limits of the coefficients
+in \(\mathfrak S\) gives a basis of \(P_U\), by
+separation. Denote its columns by \(Q\), and their
+representatives by \(Z\), adding zero columns if
+the rank is below \(d\). Thus \(UZ=\mathcal E^h Q\).
+
+We next compare \(P_U^+\) with this same basis. There
+are integers \(k_1,k_2\) such that \(Uy=\mathcal E^h x\),
+\(x\in A_{\inf}^d\), implies \(p^{k_1}y\in A_{\max}^d\),
+and \(Uw=\mathcal E^h b\), \(w\in A_{\max}^d\), implies
+\(p^{k_2}b\in A_{\max}^d\). For the first bound use
+\(\tau^h y=U_*x\), and for the second clear the
+denominators of \(U\). In both cases a factor
+\(a^h\), \(a\mid\mu_\epsilon\), is cleared at
+cost \(p^{2h}\). Indeed
+\(\xi(\xi-p)=p^2\Xi(\Xi-1)\) is a multiple of
+\(\mu_\epsilon\), as \(\xi-p\in\tau A_{\inf}\).
+The monic polynomial \(\Xi^h(\Xi-1)^h\) can be
+cancelled from the test of \(p\)-integrality.
+
+For such \(x,y\) and an \(\mathfrak S\)-linear \(f\), let
+\(w_f=\mathcal E^{-h}U\widehat f(y)\in(B^+)^d\).
+Take \(w=U_*\varphi^{-1}(v\mathcal E^h x)\).
+The relations for \(U,U_*\) give
+\(F\varphi(w)=\varphi(\mathcal E\tau)^h y\).
+As \(F\) is invertible over \(B^+\), the positive
+Frobenius tests give \(w=\tau^h y'\) in \((B^+)^d\).
+Consequently
+\[
+ Uy'=\mathcal E^h\varphi^{-1}(v\mathcal E^h x),
+ \qquad F\varphi(y')=\varphi(\mathcal E)^h y .
+\]
+The map \(f'=\varphi^{-1}f\varphi\) on \(A_{\inf}\)
+is \(\mathfrak S\)-linear. Its extension satisfies
+\(\varphi\widehat f'=\widehat f\varphi\) by continuity
+and agreement on \(A_{\inf}[1/p]\). Applying the
+extensions and using that \(F\) and \(\varphi(\mathcal E)\)
+have entries in \(\mathfrak S_B\) gives
+\(\varphi(w'_{f'})=v\mathcal E^h w_f\), where
+\(w'_{f'}=\mathcal E^{-h}U\widehat f'(y')\).
+
+The entries of all \(p^{k_1+k_2}w_f\) thus lie
+in \(A_{\max}\) and satisfy a recurrence
+\(\xi^h b=\alpha\varphi(b')\) within that set,
+with \(\alpha=(\xi/\mathcal E)^h v^{-1}\).
+For any such set in \(A_{\max}\),
+\(p^{h+1}b\in A_{\inf}\).
+To prove this, start with
+\(p^{h+1}b\in A_{\inf}+\tau^{h+1}A_{\max}\).
+If \(p^{h+1}b'=c+p^n\tau^{h+1}d\), apply
+\(\alpha\varphi\) and divide by \(\xi^h\).
+The term \(\alpha\varphi(c)\) has \(\xi^h\)-divisibility
+in \(B^+\), hence in \(A_{\inf}\) by the \(\theta\)
+test and cancellation. The other term after division
+is in \(p^{n+1}\tau^{h+1}A_{\max}\), because
+\(\varphi(\tau)=\xi\tau\) and \(\xi\in pA_{\max}\).
+The approximants converge in \(A_{\inf}\) by
+\(p^n A_{\max}\cap A_{\inf}=(p,\xi)^n A_{\inf}\).
+This proves the claim. With \(J=k_1+k_2+h+1\),
+we obtain \(p^J w_f\in A_{\inf}^d\) uniformly.
+
+For each coordinate map \(f=\lambda_\alpha\)
+we therefore have \(p^J w_f=Q s_\alpha\), with
+\(s_\alpha\in\mathfrak S^d\). Here the representative
+\(p^J\widehat\lambda_\alpha(y)\) has entries in
+\(\mathfrak S_B\). The finite sums
+\(\sum_\alpha b_\alpha\widehat\lambda_\alpha(y)\)
+approximate \(y\) modulo any \(p^n A_{\max}^d\).
+This follows first for \(y\) over \(A_{\inf}[1/p]\)
+by adic expansion, then for general \(y\) by
+\(p\)-adic approximation, since the operators in the
+finite sums preserve \(A_{\max}\). Using the bound
+\(k_2\) on the error, we obtain approximations of
+\(p^J x\) by \(\sum_\alpha b_\alpha Qs_\alpha\) modulo
+every \((p,\xi)^n A_{\inf}^d\).
+If a row \(L\) satisfies \(\Delta\mid LQ\) and
+\(p\nmid\Delta\), these approximations give
+\(\Delta\mid p^J Lx\). Indeed \((\Delta,p^m)\) contains
+a power of \((p,\xi)\) for every \(m\), as one sees
+using the rank-one valuation modulo \(p\). The ideal
+\((\Delta)\) is \(p\)-adically closed, since it is
+\(p\)-saturated and \(A_{\inf}\) is \(p\)-adically
+complete. Cancelling \(p^J\) gives
+\begin{equation}\label{eq:crys-row-descent}
+ x\in P_U^+,\quad \Delta\mid LQ,\quad p\nmid\Delta
+ \quad\Longrightarrow\quad \Delta\mid Lx.
+\end{equation}
+The matrix \(Q\) has full rank. Otherwise choose
+a nonzero row \(L\) annihilating its columns, and
+apply \eqref{eq:crys-row-descent} with \(\Delta=z^n\)
+to each \(\tau^h e_s\in P_U^+\), represented by
+the corresponding column of \(U_*\).
+Separation for powers of \(z\) gives \(L=0\).
+
+We show that \(p\nmid\det Q\) on this basis.
+The equation for \(\varphi(U)\) gives
+\[
+ \varphi(Q)=vQ B_\varphi,\qquad
+ B_\varphi\in M_d(\mathfrak S).
+\]
+Indeed \((\mathcal E/\varphi(\mathcal E))^h
+F\varphi(Z)\) represents \(v^{-1}\varphi(Q)\) in \(P_U\).
+Here \(\varphi(\mathcal E)/p\) lies in \(1+pA_{\max}\)
+by \(\mathcal E=p+z^{e}a(z)\) and \(z^{e}\in pA_{\max}\).
+Its inverse is in \(\mathfrak S_B\) by \(p\)-adic
+expansion. Taking determinants and comparing the
+largest powers of \(p\) dividing the two sides gives
+\(p\nmid\det B_\varphi\).
+The rows of the matrices \(\lambda_\alpha(Q)\)
+reduced modulo \(p\) span the full row space over
+\(\operatorname{Frac}(\mathfrak S/p\mathfrak S)\).
+In fact a common kernel vector modulo \(p\), lifted to
+\(t\in\mathfrak S^d\), would give \(Qt\in p A_{\inf}^d\)
+by adic expansion, and therefore \(t\in p\mathfrak S^d\)
+by saturation and the basis property.
+Choose \(d\) of these rows forming a matrix \(D\)
+with nonzero determinant modulo \(p\).
+
+Suppose \(\bar Q\) were singular over the tilt.
+Choose a kernel vector \(a\) of minimal support in
+\((A_{\inf}/p)^d\), normalizing a coordinate of largest
+absolute value to \(1\). The Galois group fixing
+\(\mathfrak S\) pointwise fixes every element of
+\(\mathfrak S_B\) by commutation. The integral
+Galois relation for \(U\) then shows that \(ga\)
+is again in the kernel for every such \(g\).
+Minimal support applied to \(ga-a\) proves \(ga=a\).
+Let \(\theta_j=\theta\varphi^{-j}\). The group
+fixing \(\mathfrak S\) is the fixer of the union of
+the fields \(\operatorname{Frac}\theta_j(\mathfrak S)\)
+generated by \(\theta_j(z)\) and the unramified
+coefficients.
+the maps \(\theta_j\) together separate \(A_{\inf}\),
+by reduction to the components of the tilt modulo
+\(p\) and successive division by \(p\). These fields
+increase with \(j\), and their valuation rings
+are \(\theta_j(\mathfrak S)\). For this last assertion,
+an integral quotient \(\theta_j(s)/\theta_j(r)\)
+has an \(A_{\inf}\)-lift \(w\) under \(\theta_j\).
+Apply \(\lambda_0\) to \(s-rw\in\mathcal E_j A_{\inf}\)
+to obtain a lift of that quotient in \(\mathfrak S\).
+By the Ax--Sen--Tate fixed-field theorem
+\cite[main theorem]{AxZeros}, for each
+component \(m\) of the tilt and all sufficiently
+large \(n\) there is a column \(s\in\mathfrak S^d\)
+whose reduction has component \(m+n\) equal to
+the component \(m\) of \(a\). Indeed approximate
+\(\theta_m([a_j])\) for every coordinate by elements
+of this increasing union to precision \(p\).
+
+Set \(B_n=\prod_{j=0}^{n-1}\varphi^j(B_\varphi)\),
+with factors in increasing order.
+The Frobenius equation gives
+\(\bar Q\bar B_n a^{p^n}=0\). At component \(m+n\)
+the preceding choice gives
+\(\theta_{m+n}(QB_n s)=0\bmod p\).
+Each scalar coordinate preserves the ideal
+\((p,\mathcal E_{m+n})\), so
+\(\theta_{m+n}(DB_n s)=0\bmod p\) as well.
+The chosen component of \(s\) has a coordinate \(1\).
+The adjugate identity gives
+\(\det(\bar D\bar B_n)_{m+n}=0\).
+The nonzero element \(K=\overline{\det D\,\det B_\varphi}\)
+satisfies \(\det(\bar D\bar B_n)\mid K^{p^n}\),
+since \(1+p+\cdots+p^{n-1}\le p^n\).
+Hence \(K_m=(K^{p^n})_{m+n}=0\) for every \(m\),
+a contradiction.
+
+Applying \eqref{eq:crys-row-descent} to the rows of
+\(\operatorname{adj}Q\) now gives \(P_U^+=QA_{\inf}^d\).
+The columns of \(U_*\) give \(QQ'=\tau^h I\).
+Write \(U=p^{-n}R+\mu_\epsilon^h V\) by approximation,
+with \(R\) over \(A_{\inf}\) and \(V\) over \(B^+\).
+Since \(\mu_\epsilon^h I=u_0^h UU_*\), the columns
+of \(R\) belong to \(P_U^+\). Using \(QQ'=\tau^h I\)
+in the error term now gives \(U=QY\) over \(B^+\)
+and \(YZ=\mathcal E^h I\).
+Also if \(g\) fixes \(\Lambda\) and \(\theta(z)\),
+the Galois equation for \(U\) and association of
+\(g(\mathcal E)\) with \(\mathcal E\) put the columns
+of \(\mathcal E^{-h}U g(Z)\) in \(P_U^+\).
+Writing them in the basis \(Q\) and cancelling \(U\)
+gives \(g(Z)=ZG_g\) with \(G_g\) over \(A_{\inf}\).
+
+For a coefficient column \(b\) write \([b]_T\) for
+the vector in the fixed basis and set
+\[
+ \nu_m(b)=\varphi^m(\tau)^{-H}[\varphi^m(Q)b]_T,
+ \qquad n_s=\nu_0(e_s).
+\]
+Here \(e_s\) is the \(s\)-th coordinate column. For
+an invariant period functional \(\lambda\), the
+matrix identity gives
+\[
+ \mathcal E_m^H\lambda(\nu_m(b))
+     =(\lambda|_T P_m)\,\varphi^m(Z)b.
+\]
+The row \(\lambda|_T P_m\) is fixed by the chart
+subgroup. The ring \(\mathfrak S_B\) is Frobenius
+stable, so each \(\varphi^m(n_s)\) has values in
+the chart value field at index zero. At every \(m>0\),
+\(\mathcal E_m\) is a de Rham unit. The frame vectors
+thus belong to the level-zero lattice, defined
+inside \((A_{\inf}\otimes T)[1/\tau]\) by
+\(\lambda(\varphi^m x)\in B_{\rm dR}^+\) at all \(m>0\).
+
+Taking the rows of \(P_m^{-1}\) as functionals
+\(\lambda_{m,s}\) and multiplying by \(\varphi^m(Y)\)
+recovers the coefficient column:
+\[
+ \varphi^m(Y)\bigl(\lambda_{m,s}(\nu_m(b))\bigr)_{s}
+      =\mathcal E_m^H b .
+\]
+If \(x\) is in the level-zero lattice, choose \(N_0\)
+with \(\tau^{N_0}x=[a]_T\). The identity for \(QQ'\)
+gives \(\tau^{N_0+H}x=\nu_0(Q'a)\). Whenever
+\(\tau^k x=\nu_0(b)\) with \(k>0\), apply positive
+Frobenius powers and the coefficient identity.
+The defining tests put the evaluations of
+\(\varphi^m x\) in \(B_{\rm dR}^+\), and
+\(\theta(\varphi^m\tau)=0\) for \(m>0\).
+Consequently \(\theta(\varphi^m b_s)=0\) for every
+positive \(m\). The kernel test above gives
+\(\tau\mid b_s\) for each \(s\). We can thus cancel
+one \(\tau\) at a time and obtain
+\(x\in\sum_s A_{\inf}n_s\). Localizing at the
+\(\mathcal E_m\) keeps these generators in the
+value-field points after dividing by any localization
+denominator. Hence the localized lattice is generated
+over \(A_{\inf}\) by those points.
+Moreover the equation for \(\varphi(Q)\) gives
+\[
+ \varphi(n_s)=\mathcal E^{-H}
+                  \sum_r(B_\varphi)_{rs}n_r .
+\]
+Thus the positive Frobenius translates of the
+level-zero lattice lie in the localized lattice.
+
+\paragraph{Level and Frobenius.}
+On the localized lattice the standard bounds of
+level \(l\) at label \(i\) characterize the
+label-\(i\) part of the \(\varphi^l\)-translate of the
+level-zero lattice. For this equivalence one may take
+a Hodge frame on the label in question. The projectors
+to the Teichm\"uller eigenspaces are integral over
+\(B_{\rm dR}^+\) and commute with the chart subgroup.
+On each summand an invariant Hodge frame is
+\(W\operatorname{diag}(t^{k_s})\) in an integral
+basis, as above. Its dual rows have types \(k_s\).
+Any invariant functional is a combination of these
+rows with coefficients in \(K'\). Ordinary integral
+coordinate functionals are combinations with the
+coefficient on the row of type \(k_s\) in
+\(\operatorname{Fil}^{k_s}\). Thus standard bounds
+\(-u\) at a specified place make the ordinary
+coordinates integral there, while bounds \(0\)
+make all invariant evaluations integral there.
+
+If \(x=\varphi^l y\) with \(y\) at level zero, the
+positive Frobenius tests on \(y\) apply at \(a<l\).
+At \(a\ge l\) the denominator \(\tau^n\) of \(y\)
+evaluates to a unit, giving the bounds \(-u\).
+Conversely write a localized \(x\) with standard
+level-\(l\) bounds using denominators \(\tau^n\)
+and a finite product of the \(\mathcal E_a\).
+The factors with \(a<l\) and \(\tau\) divide a power
+of \(\varphi^l(\tau)\). At \(a\ge l\) the standard bounds
+make each ordinary coordinate integral at the test
+\(\theta_a\). All the other \(\mathcal E_b\) and
+\(\varphi^l(\tau)\) are units at that test, and
+\(\ker\theta_a=(\mathcal E_a)\). Repeated cancellation
+in \(A_{\inf}\) therefore removes \(\mathcal E_a\)
+from the denominators at every \(a\ge l\).
+It follows that \(\varphi^{-l}x\) is in
+\((A_{\inf}\otimes T)[1/\tau]\).
+The required positive Frobenius tests through \(l\)
+are precisely the bounds \(0\) at \(a<l\).
+The later ones follow from those on the localized
+lattice, since all \(\mathcal E_b\) remain de Rham
+units after positive Frobenius. This proves the
+characterization.
+
+\paragraph{Filtered spanning.}
+For \(3e\le p^l\) and \(e A\le p^l\delta\) we show
+that \(p^{4\delta}\) times each value-field point of
+the level-\(l\) lattice belongs to the \(\mathfrak S\)-span
+of points whose Galois differences have order at
+least \(A\) under all invariant functionals at
+\(\mathcal E\).
+
+Choose \(\gamma\) in the chart subgroup with
+\(\gamma z=q z\), \(q=[\epsilon]\), and write
+\(\gamma Z=ZG\). Applying \(\widehat\lambda_0\) to
+\(YZ=\mathcal E^hI\) and cancelling \(Z\) shows
+that \(Y\) has entries in \(\mathfrak S_B\).
+Reduce \(p^{-h}Y\) modulo \(z\mathfrak S_B\) to a
+matrix \(B_0\) over \(\Lambda[1/p]\) by
+\eqref{eq:crys-scalar-reduction}. Then
+\(D=B_0Z=I+zW_1\) with \(W_1\) over \(\mathfrak S_B\).
+Since
+\(\mathcal E^h(G-I)=Y(\gamma Z-Z)\), the chart
+congruence and \eqref{eq:crys-chart-descent} imply
+\(G-I\in z\tau M_d(A_{\inf})\).
+
+We construct
+\(p^{c_n}D=A_n+z^nW_n\), where
+\(c_n=n-1+v_p((n-1)!)\), \(A_n\) is integral over
+\(A_{\inf}\), and \(W_n\) is over \(\mathfrak S_B\).
+The initial matrix is \(A_1=I\). The equality
+\(\gamma D=DG\) gives
+\[
+ A_n G-\gamma A_n
+   =z^n(q^n\gamma W_n-W_nG)
+   =z^n\bigl((q^n-1)W_n+z\tau R_n\bigr),
+\]
+where \(R_n\) is over \(B^+\) by the chart congruence.
+Choose \(\alpha,\beta\) from the scalar identity
+\eqref{eq:crys-z-step}. Multiplication by \(\alpha\)
+turns the right side into
+\(z^n\tau(p^{1+v_p(n)}W_n+zR_n')\) with
+\(R_n'\) over \(B^+\), since \(\mathcal E=p\bmod z\).
+The left side lies in \(A_{\inf}\), so divide it by
+\(z^n\tau\) there by \eqref{eq:crys-chart-descent}.
+Apply \(\widehat\lambda_0\) to the resulting equality.
+It gives \(p^{1+v_p(n)}W_n=s_n+zW_{n+1}\) with
+\(s_n\) over \(\mathfrak S\) and \(W_{n+1}\) over
+\(\mathfrak S_B\). This gives the next approximation
+with \(A_{n+1}=p^{1+v_p(n)}A_n+z^n s_n\).
+
+Put \(M=p^l\) and \(x_l=z^M/p^2\). Since
+\(z^{e}\in p A_{\max}\), the condition \(M\ge3e\)
+gives \(x_l\in p A_{\max}\). Applying \(\varphi^l\)
+to the approximations yields
+\[
+ \varphi^l(D)=V_0(x_l),\qquad
+ V_0(X)=I+\sum_{n\ge1}p^{n-v_p(n!)}\varphi^l(s_n)X^n .
+\]
+These coefficients are integral. The series converges
+at \(x_l\), and the error of its \(n\)-term comparison
+lies in \(x_l^n B^+\) by the recurrence.
+Separation for the powers of \(z\) identifies the sum.
+The series \(V_0\) has constant term \(I\), so
+\(\varphi^l(D)\) is invertible in \(A_{\max}\) and
+\(B_0\) is invertible over \(\Lambda[1/p]\).
+Writing \(\mathcal E=p+z L(z)\) gives
+\(\mathcal E_l=p(1+p\varphi^l(L)x_l)\). Hence
+\[
+ \begin{gathered}
+ \varphi^l(Z)=\mathcal E_l^H C\,V(x_l),\qquad
+ C=p^{-H}\varphi^l(B_0)^{-1},\\
+ V=(1+p\varphi^l(L)X)^{-H}V_0\in
+       \mathrm{GL}_d(\mathfrak S[[X]]) .
+ \end{gathered}
+\]
+The chart subgroup fixes \(C\).
+
+For \(F\in\mathfrak S[[X]]\), truncation at degree
+\(\delta\) gives \(p^{2\delta}F(x_l)=s+z^{M\delta}w\)
+with \(s\in\mathfrak S\), \(w\in A_{\max}\).
+Here \(F(x_l)\in\mathfrak S_B\), as its partial
+sums lie in \(\mathfrak S[1/p]\).
+Since \(M\delta\ge e A\), the second term is in
+\(p^A A_{\max}\). Applying
+\(\widehat\lambda_0\) and \eqref{eq:crys-scalar-reduction}
+therefore gives
+\(p^{2\delta}F(x_l)\in\mathfrak S+\mathcal E^A\mathfrak S_B\).
+Apply this to \(V\) and \(V^{-1}\) to get matrices
+\(N_+\) and \(N_-\) over \(\mathfrak S\) congruent to
+\(p^{2\delta}V(x_l)\) and \(p^{2\delta}V(x_l)^{-1}\)
+modulo \(\mathcal E^A\) in \(B^+\).
+The columns of \(N_-\) and \(p^{4\delta}I-N_-N_+\)
+are carried by \(V(x_l)\) to constant columns
+modulo \(\mathcal E^A\), respectively the columns
+of \(p^{2\delta}I\) and zero. They generate a
+module containing \(p^{4\delta}\mathfrak S^d\), by
+\(p^{4\delta}I=(p^{4\delta}I-N_-N_+)+N_-N_+\).
+
+In the evaluation formula for \(\nu_l\),
+\(\lambda(\nu_l(b))=(\lambda|_T P_l)C V(x_l)b\).
+For the preceding columns the right side is fixed by
+the chart subgroup modulo \(t^A B_{\rm dR}^+\).
+The vectors \(\nu_l(e_s)\) are level-\(l\) value-field
+points and generate that lattice over \(A_{\inf}\).
+Given any other value-field point \(x=\nu_l(b)\),
+apply the coordinate \(\lambda_0\) to the coefficients
+in this relation. Relation preservation and
+\(\lambda_0(1)=1\) give \(x=\nu_l(\lambda_0(b))\),
+with coefficients in \(\mathfrak S\).
+This proves the filtered spanning assertion with the
+two \(2\delta\) losses.
+
+\paragraph{The common correction.}
+Write \(\mathcal M^{(j)}\) for the \(A_{\inf}\)-extended
+Breuil--Kisin lattice at level \(j\). Let
+\(I_{j,i}\subset A_{\inf}\) be the ideal of
+multipliers that take the \(A_{\inf}\)-span of the
+constants into the image of the \(A_{\inf}\)-extended
+Breuil--Kisin lattice at level \(j\) and label \(i\).
+Write \(I_{j,i}^{[q]}=I_{j,i}+p^qA_{\inf}\).
+
+Let \(N\) denote the \(\mathfrak S\)-module of
+value-field points in the localized period lattice.
+Each point of \(N\) is a linear combination of
+the level-zero generators
+over \(\mathfrak S[\mathcal E_j^{-1}:j\ge0]\), by
+applying \(\lambda_0\) to a relation obtained from
+localized generation. In particular \(\varphi(N)\subset N\).
+If \(x\in N\), clear a denominator to write
+\(r\varphi^{-a}x=\sum_s t_s x_s\) with
+\(0\ne r\in A_{\inf}\), \(x_s\in N\). Such a denominator
+exists since \(\tau^H(A_{\inf}\otimes T)\) lies in the
+level-zero lattice by \(QQ'=\tau^{2H}I\). Applying
+\(\varphi^a\) gives a relation among points of \(N\).
+Use a coordinate \(\lambda_\alpha\) nonzero on
+\(\varphi^a(r)\) and apply it to the coefficients of
+that relation. Apply \(\varphi^{-a}\) and evaluate by
+\(\mu\). All the coefficients are now in
+\(\iota_a(\mathfrak S)\), the right-side values are in
+\(\mathcal K_0\subset\mathcal K_a\), and the coefficient
+of \(\mu(\varphi^{-a}x)\) is nonzero. Thus this value
+lies in \(\mathcal K_a\). Consequently
+\[
+ R\Bigl(\sum_s a_s n_s\Bigr)=\sum_s\lambda_0(a_s)n_s
+\]
+is a retraction and preserves every standard exponent.
+The formula commutes with the quotient map and
+the action of the coefficient ring. In particular it
+preserves label \(i\), whose defining Teichm\"uller
+eigenvalue belongs to \(\mathfrak S\).
+
+Now let \(f\in\mathfrak S\cap I_{j,i}^{[q]}\). Choose a
+single \(u\in A_{\inf}\) with \(f-p^q u\in I_{j,i}\).
+For each \(c_i\), take a lift of \((f-p^q u)c_i\) at
+level \(j\) and project by \(R\). The element \(c_i\)
+belongs to the quotient's module of value-field
+points. Thus the image of the projected lift is
+\((f-p^q\lambda_0(u))c_i\). This gives the same correction
+\(v=\lambda_0(u)\) for all constants, including the
+zero correction when \(f\) belongs to the exact ideal.
+The same argument applies to any value-field point
+of the quotient at level \(j\). The quotient lattice
+is trivial, so the bound \(H=0\) in its frame
+identifies every level with \(A_{\inf}\otimes C\),
+where \(C\) denotes the trivial quotient.
+Multiplication by \(\mathcal E^H\) passes from
+level zero to level one when the jumps are at most
+\(H\). In the other direction Frobenius transports
+level zero at \(i\) to level one at \(i+1\),
+sending \(z^a\) to \(z^{pa}\).
+
+\paragraph{The integral divided difference.}
+Let \(g\) belong to the chart subgroup and write
+\(\delta=z\tau\). The Teichm\"uller ratio \(g(z)/z\)
+has untilt \(1\), so \(g(z)/z-1\) is divisible by
+\(\mu_\epsilon\). Since \(g\) fixes the coefficient
+Witt vectors, passing from \(z\) to power series gives
+\(\delta\mathcal E\mid (g-1)v\) for
+\(v\in\mathfrak S\).
+
+For a value-field point \(x\) of the unlocalized
+lattice, the crystalline functionals have
+\(\mathcal E^H\lambda(x)\in\mathfrak S_B\).
+Use the chart congruence
+\((g-1)\mathfrak S_B\subset\delta B^+\).
+As \(g\mathcal E-\mathcal E\) is divisible by
+\(\delta\mathcal E\), this implies
+\[
+ \mathcal E^{2H}\lambda((g-1)x)\in\delta B^+ .
+\]
+The coefficient identity with the rows of \(P^{-1}\)
+implies the same divisibility for a power of
+\(\mathcal E\) times each frame coordinate. The
+chart divisibility test
+\(\delta\mid\mathcal E^k r\) in \(B^+\Rightarrow
+\delta\mid r\) in \(A_{\inf}\), for \(r\in A_{\inf}\),
+then gives divisibility by \(\delta\) in the
+unlocalized lattice. For the saturation, if
+\(y=\mathcal E_a x\),
+then
+\[
+ \frac{(g-1)y}{\delta}
+  =\mathcal E_a\frac{(g-1)x}{\delta}
+     +\frac{g\mathcal E_a-\mathcal E_a}{\delta}\,gx.
+\]
+The last scalar is integral, since
+\(\delta\mid\varphi^a(\delta)\), and the saturated
+module is stable under \(g\). This propagates the
+divisibility to localized value-field points.
+
+The above division preserves Hodge exponents since
+\(\varphi^{-a}(\delta)\) is a de Rham unit at each
+index \(a\). For a value-field lift at level one,
+all the tests at \(a=0\) have nonnegative order.
+For such a value \(v\in\mathcal K_0\), approximate
+\(p^k v\bmod\operatorname{Fil}^1\) by an
+\(r\in A_{\inf}\) for some \(k\ge0\). Scalar
+filtration preservation for \(\lambda_0\) gives
+the same approximation with \(r\) replaced by
+\(\lambda_0(r)\in\mathfrak S\). The scalar
+congruence shows \(gv-v\in\operatorname{Fil}^1\).
+Division by \(\mathcal E\) lowers this exponent at
+index zero by one and keeps every other exponent.
+Thus \((g-1)/(\delta\mathcal E)\) maps the
+value-field lifts at level one to the extended
+level-one lattice, preserving the label.
+It follows that if \(f\in I_{1,i}^{[q]}\) and
+\[
+ z\tau\mathcal E(s+\beta f)=\alpha(gf-f),
+\]
+then \(s\in I_{1,i}^{[q]}\). Apply
+\(\alpha(g-1)/(z\tau\mathcal E)-\beta\) to a lift
+of \((f-p^q v)c_i\). Its projection is
+\(\bigl(s-p^q(\alpha(gv-v)/(\delta\mathcal E)-\beta v)\bigr)c_i\),
+with the same correction for every constant.
+
+\paragraph{Two scalar steps.}
+Choose \(g\) acting by \(g(z)=[\epsilon]z\).
+For \(n>0\) the first relation is
+\begin{equation}\label{eq:crys-z-step}
+ \tau\mathcal E(p^{v_p(n)}+\beta z)
+       =\alpha([\epsilon]^n-1)
+\end{equation}
+for suitable \(\alpha,\beta\in A_{\inf}\).
+Work modulo \(z\mu_\epsilon\).
+Since \(\xi\in(p,z)\) and \(\mu_\epsilon=\tau\xi\),
+the element \(p\mu_\epsilon\tau\) divides
+\(\mu_\epsilon^2\) there. Starting with
+\(b=\mu_\epsilon\), the binomial expansion of
+\((1+b)^p-1\) successively gives
+\((1+\mu_\epsilon)^{p^j}-1=p^j\mu_\epsilon V_j\)
+with \(V_j\equiv1\bmod\tau\). Indeed for
+\(b=p^j\mu_\epsilon V_j\) each term after \(pb\)
+is a multiple of \(pb\tau\), including \(b^p\).
+Taking the remaining prime-to-\(p\) power of \(n\)
+contributes another unit since its geometric sum is
+congruent to that exponent modulo \(\tau\).
+Lifting the units and using the association of
+\(\mu_\epsilon\) and \(\tau\mathcal E\) gives the
+displayed relation. Applied to \(z^n\), it gives
+the step \(z^n\mapsto p^{v_p(n)}z^{n-1}\) in the
+level-one ideal. Thus lowering an exponent \(n\) to
+\(pa\) costs \(v_p(n!)-v_p((pa)!)\), and Frobenius
+then gives \(z^a\) at level zero one label earlier.
+For the other step use \(\mathcal E_b=\varphi^b(\mathcal E)\)
+and choose \(g(z)=[\epsilon]^{p^b}z\). Write
+\(\omega=g(\mathcal E)/\mathcal E\),
+\(\omega_b=\varphi^b(\omega)\), and
+\(\theta_b=\theta\varphi^{-b}\).
+Then \(g(\mathcal E_b)=\omega_b\mathcal E_b\) and
+\((g-1)\mathfrak S\subset\mathcal E_b A_{\inf}\),
+since \(\theta_b(g(z))=\theta_b(z)\).
+The divided difference of the series \(\mathcal E\)
+at \(z\) and \(g(z)\) has \(\theta\)-value
+\(\theta(\mathcal E'(z))\). Thus
+\[
+ \theta(\omega-1)
+ =\theta(z\tau)\theta(u_0)\,p^b\,\theta(\mathcal E'(z)).
+\]
+The geometric sum
+\(([\epsilon]^{p^b}-1)/\mu_\epsilon\) has residue \(p^b\).
+The derivative has valuation at most \(\mathfrak d\).
+Indeed \(\mathcal E\) is a unit times the Eisenstein
+polynomial \(F\) of \(\theta(z)\). In \(F'(\theta(z))\)
+the valuations of its nonzero terms are distinct modulo
+\(\Z\), so the minimum is at most
+\(v_p(e)+(e-1)/e\), and it is zero when \(e=1\).
+The valuation of \(\theta(\omega-1)\) is therefore
+strictly greater than \(1/(p-1)\).
+For every nonzero integer \(n\), the binomial formula
+adds \(v_p(n)\) to this valuation in \(\theta(\omega^n-1)\).
+Put \(X=(\omega_b^n-1)/(z\tau)\), an integral element
+because \(z\tau\mid\varphi^b(z\tau)\).
+Since
+\(v_p(\theta_b(z\tau))=p^{-b}(1/e+1/(p-1))\),
+we have
+\[
+ v_p(\theta_b(X))
+ \le v_p(n)+\mathfrak d+b+(1-p^{-b})(1/e+1/(p-1))
+ \le v_p(n)+\mathfrak d+3b .
+\]
+Lifting the residue quotient under \(\theta_b\) gives
+\(\upsilon X\equiv p^{v_p(n)+\mathfrak d+3b}\bmod\mathcal E_b\).
+In particular, for \(b=0\) it gives
+\(\upsilon X=p^C+\mathcal E B\), \(C=\mathfrak d+v_p(n)\).
+Write \(g(z)/z=1+\tau\mathcal E v_1\) and
+\((g(z)/z)^a-1=\tau\mathcal E v_1T_1\).
+For \(f=z^a\mathcal E^n\), the divided difference with
+\(\alpha=z\upsilon\) and
+\(\beta=zB+\upsilon v_1T_1\omega^n\) gives exactly
+\(p^C z^{a+1}\mathcal E^{n-1}\).
+Iterating replaces \(\mathcal E^n\) by \(z^n\) at cost
+\(\mathfrak d n+v_p(n!)\).
+
+These operations give a starting multiplier at every
+label. The inclusion \(\tau^H(A_{\inf}\otimes T)\)
+in the level-zero lattice, followed by the label
+projector, lifts all constants multiplied by \(\tau^H\).
+In the rank-one valuation ring of the tilt,
+some power of \(z\bmod p\) is divisible by
+\(\tau\bmod p\). Thus \(z\) is in the radical of every
+\(I_{0,i}^{[q]}\). Let \(\nu\) be the least integer
+such that \(z^\nu\) lies in all these ideals.
+Since \(z^{e}\in(\mathcal E,p)\), the containment
+\((\mathcal E,p)^{H+q}\subset(\mathcal E^H,p^q)\)
+gives \(z^{\nu+e(H+q)}\in I_{1,i}^{[q]}\) at
+every label. Lowering this last exponent to the
+preceding multiple of \(p\) costs zero. Transporting
+it back by Frobenius and using the minimality of
+\(\nu\) yields
+\begin{equation}\label{eq:crys-defect-seed}
+ (p-1)\nu\le e(H+q).
+\end{equation}
+
+\paragraph{The unramified cokernel.}
+Here \(e=1\) and \(\mathcal E=z+p\).
+If the jumps are at most \((p-3)(s+t)\), where
+\(p\ge5\), then \(p^s\mathcal E^t\in I_{0,i}\) for
+every \(i\). Put \(K=s+t\), take modulus \(p^{K+1}\),
+and use \eqref{eq:crys-defect-seed} with
+\(H=(p-3)K\). It gives \(\nu+v_p(\nu!)\le K\):
+for \(\nu>0\) use \(v_p(\nu!)\le(\nu-1)/(p-1)\)
+and \((p-1)\nu\le(p-2)K+1\). For
+\(0\le a\le t\), start at level one with
+\(z^{p\max(\nu,a)}\). The cost to reach \(z^a\)
+at level zero is
+\[
+ v_p\big((p\max(\nu,a))!\big)-v_p((pa)!)\le K-a.
+\]
+Thus \(p^{K-a}z^a\in I_{0,i}^{[K+1]}\).
+Summing with the binomial coefficients yields
+\(p^s(z+p)^t\) in that ideal. The term \(a=0\)
+also gives \(p^K\) in the same ideal.
+If \(p^K\in I_{0,i}+(p^{K+1})\), then a unit
+\(1-pv\) times \(p^K\) belongs to \(I_{0,i}\).
+Therefore \(p^{K+1}\) belongs to the exact ideal
+and the modulus can be removed.
+
+\paragraph{The tame cokernel.}
+The common tame extension contains an \(E_0\)-th
+root of \(p\) over the unramified extension of degree
+\(r!\). Its degree is prime to \(p\), since
+\(p>r\) and \(E_0\mid p^{r!}-1\).
+The ramification parameter of this chart is \(E_0\).
+Inertia in this extension acts trivially on the
+potentially crystalline periods, because the
+prescribed inertial eigenvalues are killed by
+\(X^{E_0}-1\). Thus the three lattices are
+crystalline over it. The pairing itself defines
+the third cocycle with coefficients in the dual
+of the tensor product and with the Tate factor.
+Its jumps are \(-u-u'-1\), together with \(0\)
+on the trivial quotient of its extension.
+An annihilator for the tensor product is obtained
+by multiplying by the product of the universal
+roots in the tensor product of the two monic
+polynomial algebras, and taking the characteristic
+polynomial of this multiplication. Taking the
+dual uses inverse inertia. This gives degree at
+most \((N_0')^2\) on the third side.
+
+For one of the three sides let \(q\) be the monic
+polynomial of its inertial action and set
+\(Q(X)=(X-1)q(X)\). The extra factor kills the
+trivial quotient of the cocycle extension.
+Choose a primitive \(E_0\)-th root of unity in
+\(\Lambda\). With compatible \(p\)-power roots of
+the tame uniformizer, inertia sends the \(n\)-th
+root to its product with the \(p^n\)-th root of
+that unity in \(\mu_{E_0}\). Indeed both roots are
+conjugate over the maximal unramified extension by
+the Eisenstein polynomial \(X^{E_0p^n}-p\), and
+the conditions on different \(n\) are compatible.
+Compactness gives an inertia element \(s\) with
+\(s(z)=\zeta z\), where the reduction of \(\zeta\)
+has order \(E_0\). For a level-zero value-field lift
+\(y\), we verify \(Q(s)y\in z\mathcal M^{(0)}\).
+The generator normalizes the chart subgroup and
+fixes \(\Lambda\), so it preserves the forward
+Frobenius tests and the label.
+Let \(\lambda\) be a crystalline functional and
+\(\lambda_k=s^{-k}\lambda s^k\).
+On the invariant \(B\)-basis for the chart subgroup,
+\(\lambda(s^k\,\cdot)\) has values in the unramified
+fixed field of crystalline periods. Inertia acts
+trivially on that field. The annihilator relation
+therefore gives \(\sum_k Q_k\lambda_k=0\), where
+\(Q_k\) are the coefficients of \(Q\).
+As the invariant vectors span over \(B\), the relation
+holds on the fractional span of the integral lattice.
+Thus
+\[
+ \lambda(Q(s)y)=\sum_k Q_k(s^k-1)\lambda_k(y).
+\]
+The level-zero frame and coefficient projection
+express \(y\) with coefficients in \(\mathfrak S\).
+The evaluation formula therefore gives
+\(\mathcal E^H\lambda_k(y)\in\mathfrak S_B\),
+using the unramified fixed field for the invariant row.
+Each \(s^k\) fixes \(b\bmod zB^+\) for \(b\in\mathfrak S_B\)
+by the constant-term description. Applying this to
+\(\mathcal E^H\lambda_k(y)\) and \(\mathcal E^H\), and
+using association of \(s^k\mathcal E\) with \(\mathcal E\),
+gives \(\mathcal E^{2H}\lambda(Q(s)y)\in z B^+\).
+The coefficient test and \eqref{eq:crys-chart-descent}
+put each frame coefficient of \(Q(s)y\) in \(z A_{\inf}\).
+
+Use modulus \(p^{\kappa+1}\) and take
+\(H=C+6(V_*+\eta_*)\) in
+\eqref{eq:crys-defect-seed}. All jumps of the
+three sides lie below \(H\), and
+\(H+\kappa+2<p\) gives \(\nu<E_0\).
+Suppose \(p^c z^a\) is a multiplier at one step
+of the descent, with \(1\le a\le\nu\).
+Write its lift as \(y\), with projection
+\((p^c z^a-p^{\kappa+1}v)c_i\), and write
+\(v=v_0+zv_1\), \(v_0\) in the unramified
+coefficient ring. Applying \(Q(s)\) and dividing
+by \(z\) gives a lift of
+\[
+ p^c Q(\zeta^a)z^{a-1}c_i
+ \quad\bmod p^{\kappa+1}\ \text{times the constants}.
+\]
+The constant coefficient \(Q(1)v_0\) cancels.
+If \(Q(\zeta^a)\) is a unit this drops one power of
+\(z\) at no cost. Otherwise use Frobenius, followed
+by the level-one lowering operation, to drop one
+power at cost
+\[
+ v_p((pa)!)-v_p((p(a-1))!)=1+v_p(a)\le r^2.
+\]
+There are at most \(\deg Q\) such steps, since the
+reductions of the \(\zeta^a\) are distinct and
+\(Q\) is monic. The total is at most
+\(r^2\deg Q\le\kappa\). This proves
+\(p^\kappa\in I_{0,i}^{[\kappa+1]}\), and the
+unit argument in the unramified proof removes
+the modulus.
+
+The remaining depth steps in the tame estimate
+occur near \(0,C,-C\) and contain no nonzero
+multiple of \(p\). The chart has \(\mathfrak d\le1\).
+The local cup criterion for three cokernel
+multipliers \(p^\kappa\), stated below, then gives
+the exponent \(3(\kappa+48(\eta_*+V_*)+4)\),
+which is at most the exponent claimed in the tame
+estimate.
+
+\paragraph{Raising depth on the integral lattice.}
+At position \(b\), raising depth from \(n\) to \(n+1\)
+costs \(c=v_p(n)+\mathfrak d+3b\), with \(v_p(0)=0\).
+We use the following consequence of scalar filtration
+preservation. For \(v\in\mathcal K_b\cap B_{\rm dR}^+\),
+its residue after a power of \(p\) equals the residue
+of an element of \(\iota_b(\mathfrak S)\).
+Indeed, lift the integral residue of \(p^jv\) to
+\(A_{\inf}\) under \(\theta_b\) and apply the scalar
+filtration argument with \(\lambda_0\).
+Thus residue identities for \(\iota_b(\mathfrak S)\)
+under additive sums of Galois operators also hold
+for these values, after cancelling \(p^j\).
+
+Suppose \(n\ne0\) and a tested value of a lift \(x\)
+at \(b\) is \(v_0+\iota_b(\mathcal E_b)^n v_1\),
+with \(v_0\in K'\) and
+\(v_1\in\mathcal K_b\cap B_{\rm dR}^+\).
+Such a \(v_0\) exists when the differences have
+order at least \(n\), by the fixed-field representative
+property of \(B_{\rm dR}/\operatorname{Fil}^n\).
+Take \(g,\upsilon,X\) from the preceding calculation.
+This \(g\) fixes the residues of
+\(\iota_b(\mathfrak S)\). Hence
+\((g-1)v_1\in\operatorname{Fil}^1\).
+After applying
+\[
+ p^c x-\upsilon\,(g-1)x/(z\tau),
+\]
+the value is \(p^c v_0\) modulo
+\(\operatorname{Fil}^{n+1}\). In the coefficient
+of \(\iota_b(\mathcal E_b)^n v_1\), the correction
+is \(-\iota_b(\upsilon X)\), which cancels
+\(p^c\) modulo \(\operatorname{Fil}^1\).
+
+For \(n=0\), take \(p^{\mathfrak d+3b}\) chart elements
+\(g_m\) with \(g_m(z)=[\epsilon]^m z\), with \(m\)
+starting at zero. Under \(\theta_b\) this sum of
+translates kills the monomials whose degree is not
+divisible by \(p^b\), by the sum of powers of a
+primitive \(p^b\)-th root of unity. The remaining
+monomials have fixed residue since
+\(\theta_b(z)^{p^b}=\theta(z)\).
+Weierstrass division modulo \(\mathcal E_b\) gives
+the same residue statement on all of \(\mathfrak S\).
+Thus \(\sum_m g_m x\) has the required values modulo
+\(\operatorname{Fil}^1\).
+
+In both cases apply the coordinate retraction \(R\).
+It preserves the congruence to a fixed scalar
+by the scalar filtration argument applied with an
+additional term of coefficient \(1\).
+The new lift is \(p^c x\) plus a vector in the
+kernel of the projection with the previous depth
+bounds as intrinsic bounds. Indeed its correction
+is an integral combination of divided differences
+\((g-1)x/(z\tau)\), and \(z\tau\) is a de Rham
+unit at each tested place. The quotient constants
+are fixed by the chart group. Thus earlier bounds
+are preserved, and composing in order of increasing
+depth threshold gives the sum of the costs, using
+each pair \((b,n)\) once.
+
+\subsubsection*{Descent of the cup at finite modulus}
+
+For a pairing at modulus \(p^m\), extend the
+pairing over \(W(\C_p^\flat)\), with values in
+\(M=W(\C_p^\flat)\otimes_{\Z_p}\Z/p^m(1)\).
+Write \(B\) for this pairing, incorporating any
+scalar allocated to the third lift. Let
+\(M_{\mathfrak m}\subset M\) be the image of the
+Witt vectors of the tilted maximal ideal.
+On \(M\) the operator \(\varphi-1\) is surjective,
+and its fixed classes modulo \(M_{\mathfrak m}\)
+are the images of the constants \(\Z/p^m(1)\).
+These assertions follow by Artin--Schreier--Witt
+recursion in the \(m\) coordinates. If
+\((\varphi-1)v\) is small, integrality of the
+coordinates follows in order, since \(x^p-x\)
+has negative valuation when \(x\) does. The
+residual coordinates are then fixed by Frobenius.
+The inclusion of the constants into
+\(M/M_{\mathfrak m}\) is injective.
+
+Write \(r(g),s(g)\) for the two integral cocycles,
+with the powers of \(p\) allocated to their lifts
+included. Let \(x,y\) be the kernel components
+of lifts of the constants of the two extensions
+and take a second lift of the first constant
+with kernel component \(w\). Thus the Galois
+differences in the extensions have components
+\[
+  X(g)=gx-x+r(g),\quad
+  X_w(g)=gw-w+r(g),\quad
+  Y(g)=gy-y+s(g).
+\]
+Frobenius fixes the constants of the cocycles.
+Suppose the following four values belong to
+\(M_{\mathfrak m}\) on the chart subgroup,
+for all \(g,h\):
+\[
+ \begin{gathered}
+   B(X(g),gY(h)),\qquad B(w-x,Y(g)),\\
+   B(X_w(g),g(\varphi y-y)),\qquad
+   B(\varphi x-w,(\varphi Y)(g)).
+ \end{gathered}
+\]
+Choose \(U\in M\) with
+\((\varphi-1)U=B(w,\varphi y-y)\) and define
+\[
+  F(g)=B(r(g),gy)-B(x,Y(g))+gU-U.
+\]
+To compute \((\varphi-1)F(g)\), the terms
+in \(g(\varphi y-y)\) combine into
+\(B(X_w(g),g(\varphi y-y))\). The remaining terms are
+\(-B(w-x,Y(g))-B(\varphi x-w,(\varphi Y)(g))\).
+Thus \(F(g)\) is fixed modulo \(M_{\mathfrak m}\)
+and has a unique representative \(F_0(g)\) there
+in \(\Z/p^m(1)\). The cocycle equations for \(r\)
+and \(Y\) give
+\[
+   dF(g,h)=B(r(g),g s(h))-B(X(g),gY(h)).
+\]
+Reduction and the first smallness condition show
+that \(dF_0\) is the scaled cup. The cochain is
+continuous since the finite-length Witt operations
+are continuous and the small ideal is open in
+those coordinates. Restriction and corestriction
+give the same vanishing on the original group
+when the chart subgroup has index prime to
+\(p\).
+
+The filtration on the kernel of the quotient is
+the one on the original kernel lattice. To prove strictness,
+consider an invariant functional
+on the kernel lattice with values in a specified
+filtration on the relevant label. First precompose it with
+the projector to that label. In the crystalline
+extension choose invariant \(B\)-lifts \((v_j,c_j)\)
+of a \(\Z_p\)-basis of the trivial quotient. If the
+functional is \(\lambda\), the differences of
+\(\lambda(v_j)\) lie in the specified filtration:
+they are the values of the cocycle on \(c_j\).
+Choose \(b_j\in K'\) with
+\(\lambda(v_j)-b_j\) in that filtration, and extend
+\(\lambda\) by giving it value \(b_j-\lambda(v_j)\)
+on \((0,c_j)\). This is an invariant extension with
+the same bound on the original integral lattice.
+Applying this to each test, including the tests
+without a filtration constraint, proves strictness
+for the localized lattice, its value-field points
+and its prescribed exponents.
+
+For the four smallness tests, write \(b_0\) for the
+original integral pairing and let the third extension
+be given by the cocycle \((g b_0-b_0)/p^m\) on its
+lattice of bilinear forms. The map
+\[
+ ((b,c),x,y)\longmapsto p^m b(x,y)+c b_0(x,y)
+\]
+from that extension and the two original kernel
+lattices into the Tate lattice is equivariant.
+Modulo \(p^m\), evaluation at a point lying over
+\(p^\kappa\) on the third side gives the pairing
+scaled by \(p^\kappa\). At a fixed label use
+invariant Hodge frames for the three inputs and
+the Tate target. A coefficient of this map on
+three frame columns of jumps \(u,v,w\) belongs to
+\(K'\) in the invariant Tate frame. Integrality
+of the trilinear map gives order at least \(u+v+w+1\) for
+the coefficient, since the Tate jump is \(-1\).
+Thus a nonzero coefficient requires \(w\le-u-v-1\).
+If the third exponent \(z_a(w)\) is nonincreasing
+in \(w\), all nonzero terms have order at least
+\(o_a(u)+o'_a(v)+z_a(-u-v-1)\).
+Consequently the Tate output has the standard
+exponents whenever
+\[
+  o_a(u)+o'_a(v)+z_a(-u-v-1)>0
+\]
+at every label and filtration position. The output
+is in the localized period lattice. Its finite
+denominators follow from those of the inputs, and
+its positive Frobenius tests follow by expanding the
+equivariant map in invariant frames, whose scalar
+coefficients are in \(K'\). Clearing the Eisenstein
+denominators preserves those tests because they are
+de Rham units after positive Frobenius.
+The standard exponents thus put the output in
+the level-zero Tate lattice. Since the Tate jump
+has absolute value \(1\), multiplication by
+\(\tau\) puts it in the original \(A_{\inf}\)-lattice.
+One factor \(z\tau\) in a Galois difference therefore
+puts the pairing in the small Witt ideal, after
+reduction modulo \(p^m\). The three multipliers
+contribute additively to the cup exponent.
+
+A one-step Frobenius transport gives intrinsic
+order \(0\) at \(a=0\) and shifts the remaining
+intrinsic bounds by one. For depth the new bound
+at \(a=0\) is \(1\): divide the old Galois
+difference by \(z\tau\), transport that quotient
+with intrinsic bound \(0\) at the new place, and
+multiply by \(\varphi(z\tau)\), which is divisible
+by \(\mathcal E\). At \(a\ge1\) the old bounds
+shift by one. For the third lift only its intrinsic
+exponents enter the test.
+
+The local cup criterion with a gap in the
+exponents takes the following form. Suppose all
+three cokernel multipliers are \(p^\kappa\mathcal E^A\)
+and \(p\) divides no nonzero integer within
+\(n=6(A+\eta_*+V_*)\) of \(0\) and the two signed
+centers at each label. Suppose the jumps of both sides avoid
+\([-A,0)\). One may instead use the unramified
+chart at \(p\ge5\) and all dual jumps in
+\([-\eta_*,0]\), with \(\eta_*\ge1\).
+Set \(D=2A+\eta_*\) and deepen each ordinary lift
+from \(-u-A\) to \(D-u\) at \(\mathcal E\).
+All other positions retain their standard bounds.
+Every step is at \(\mathcal E\) with threshold
+\(-u+j\) for \(-A\le j<D\). For a low jump this
+has absolute value at most \(2A+2\eta_*\).
+For a large jump its distance from the opposite
+signed center is at most \(2A+\eta_*+V_*\).
+Thus the steps lie in the union of the two sets
+of intervals of radius \(n\) about \(0\) and a
+signed center. Counting the four intervals gives
+at most \(8n+4\) integer thresholds. Each has cost
+at most the chart's \(\mathfrak d\), including
+threshold zero. The exponent of an ordinary lift
+is at most \(\kappa+(8n+4)\mathfrak d\).
+The resulting intrinsic bound \(I_a(u)\) and
+depth \(d_a(u)\) are
+\[
+ \begin{gathered}
+ I_0(u)=
+ \begin{cases}
+   D-u,&u<-A,\\
+   \min(D-u,0),&u\ge-A,
+ \end{cases}
+ \qquad d_0(u)=D-u,\\
+ I_a(u)=d_a(u)=-u\quad(a\ge1).
+ \end{gathered}
+\]
+Indeed a period of positive intrinsic order
+inherits the deeper bound from its differences.
+The third lift is used directly over \(p^\kappa\);
+its intrinsic exponent is
+\(z_a(w)=-w-A\mathbf1_{\{a=0\}}\).
+
+For the four cup tests, at each label \(i\) write \(x_i,y_i\) for the lifts
+on the first and second sides, and put
+\(\bar x_i=\varphi x_{i-1}\), \(\bar y_i=\varphi y_{i-1}\).
+The barred points are at the same label and lie
+over the same constants as the unbarred ones.
+A designated side will have at least the standard
+intrinsic exponents of level one. If this is the
+first side take \(w_i=x_i\), otherwise take
+\(w_i=\bar x_i\). Sum these choices over labels.
+Pairings between different labels vanish: the
+Teichm\"uller eigenvalues on the two factors must
+agree by \(O\)-bilinearity, and distinct eigenvalues
+differ by a unit.
+
+For the first cup test, use the unshifted third
+lift, the depth of \(x_i\), and the intrinsic
+bound of \(y_i\) for its Galois differences.
+For the second test the contribution is zero
+when \(w_i=x_i\). Otherwise use the depth of
+\(y_i\) and the minimum of the intrinsic bounds of
+\(x_i,\bar x_i\), with the third lift transported
+from \(i-r\) for the \(r\) specified below.
+For the third test when \(w_i=x_i\), use the
+depth of \(x_i\) and the minimum of the
+intrinsic bounds of \(y_i,\bar y_i\), with the
+unshifted third lift. When \(w_i=\bar x_i\), this
+test uses the transported depth of \(x_{i-1}\) and
+the difference \(\bar y_i-y_i\). At \(a\ge1\)
+its bound follows from the unshifted inequality
+at \(i-1\) with intrinsic bound
+\(\min(-v,o'_{i-1,a-1}(v))\) on the second side,
+where \(o'_{j,b}\) is the intrinsic bound of \(y_j\)
+at position \(b\).
+This is a bound on \(\bar y_i-y_i\) because the
+designated side \(y_i\) has standard level-one
+exponents. Use the third lift from \(i-1\), also
+transported. At \(a=0\) the new transport depth
+is \(1\), and the other two bounds are \(0\).
+The fourth test vanishes when \(w_i=\bar x_i\).
+Otherwise the same transport calculation with the
+sides exchanged applies to \(\bar x_i-x_i\) and
+the transported Galois difference of \(y_{i-1}\).
+It follows that the unshifted comparisons need only
+test the minimum of the second side's intrinsic
+bound and its standard level-zero bound, in either
+order, and the additional comparison is the depth
+of the designated side against the minimum of the
+two intrinsic bounds of the other side.
+
+When both sets of jumps avoid \([-A,0)\), use
+ordinary lifts on both sides. Here \(I_0(u)\ge-u\):
+for \(u<-A\) use \(D-u\), and for \(u\ge0\) both
+terms in \(\min(D-u,0)\) are at least \(-u\).
+The unshifted comparisons therefore give \(D-A+1\)
+at \(a=0\) and \(1\) at \(a\ge1\).
+Designate the side with the negative large window.
+Its jumps at \(a=0\) are at most \(\eta_*\), so its
+bound \(I_0\) is nonnegative. A jump \(v_0\) on
+the other side at that place satisfies \(v_0\ge-\eta_*\).
+For the additional
+comparison use \(r=0\). At \(a=0\) its lower bound is
+\[
+ D-A+1+v_0+\min(I_0(v_0),0)\ \ge\ A+1 ,
+\]
+since \(I_0(v_0)\ge-v_0\).
+At \(a=1\) the intrinsic minimum on the other side
+is at least the standard bound, since the transported
+bound is \(I_0\). At \(a\ge2\) both bounds are standard.
+The additional comparison is thus at least \(1\)
+at every \(a\ge1\).
+
+In the all-low dual case keep the ordinary first
+lift. The unramified cokernel estimate with zero
+exponents gives a second lift at \(i-1\) with
+standard intrinsic and depth bounds, since all its
+jumps are nonpositive. Deepen its Eisenstein
+bound to \(D-v\) and transport one step, then
+deepen the new Eisenstein bound to \(D-v\).
+The two sets of thresholds lie in \([0,2A+2\eta_*]\),
+and the cost is zero by the gap and
+\(\mathfrak d=0\). Scale the lift over the
+required power of \(p\).
+Its intrinsic bound at \(a=0\) is \(0\), its bound
+at \(a=1\) is \(D-v\) for \(v<0\) and \(0\) for
+\(v=0\), and thereafter it is \(-v\).
+Its depth is \(D-v\) at \(0,1\) and \(-v\)
+thereafter. In particular this is the designated
+side at every label.
+
+For the first unshifted comparison at \(a=0\)
+the intrinsic minimum on the second side is \(0\),
+so the sum is \(D-A+1+v\ge A+1\).
+For the reverse comparison use \(I_0(u)\ge-u-A\),
+which follows from the displayed formula also for
+\(-A\le u<0\). Thus its sum is at least
+\(D-2A+1=\eta_*+1\). At \(a\ge1\) the intrinsic
+minima are the standard bounds and the sums are
+at least \(1\).
+Let \(\epsilon_i\) be the sign of the second side's
+prescribed window at label \(i\). For the additional
+comparison take \(r=0\) if \(\epsilon_i=-1\) and
+\(r=1\) if \(\epsilon_i=1\).
+With \(r=0\) the first side has \(u\ge-\eta_*\)
+at \(a=0\). For \(u<0\), \(I_0(u)\ge0\),
+and for \(u\ge0\), \(I_0(u)\ge-u\).
+Thus \(D-A+1+u+\min(I_0(u),0)\ge A+1\).
+With \(r=1\) the first side has \(u\le\eta_*\)
+at \(a=0\), so \(I_0(u)\ge0\). The third
+bound is then \(0\) and the sum is \(D-v\ge1\).
+At \(a=1\) the intrinsic minimum on the first
+side is at least \(-u-A\), while the depth is
+\(D-v\). The sum is at least
+\(D+1-A-A\mathbf1_{\{r=1\}}\ge\eta_*+1\).
+At \(a\ge2\) it is \(1\).
+
+All four tests now give the scaled coboundary
+with exponent at most
+\(3(\kappa+(48(A+\eta_*+V_*)+4)\mathfrak d)\).
+
+\subsubsection*{The colength for few low jumps}
+
+Use an unramified chart and write \(W_*=V_*\)
+within this calculation. A single step at
+\(\mathcal E_a\), from depth \(n\) to \(n+1\), costs
+\(v_p(n)+3a\) by the preceding construction.
+
+The colength of a depth increment at one jump
+of multiplicity \(m_{i-a}(u)\) is at most its cost
+times \(f_v m_{i-a}(u)\). Fix a depth system \(c\ge -u\)
+at the starting label and let \(c'\) raise one
+entry at \((a,u)\), where \(u\) is read at \(i-a\).
+Choose the least jump whose bound still needs
+to be raised. The desired bounds are nonincreasing
+in the jump, so \(c_a(v)>c_a(u)\) for each jump \(v<u\).
+
+Write \(K_c\) and \(K_{c'}\) for the kernel points
+with intrinsic bounds \(c\) and \(c'\), respectively.
+The residue of \(t^u\) times an invariant functional
+of type \(u\) is a Hodge--Tate functional at that
+label. Modulo functionals of lower type their
+residues have span of dimension at most \(m_{i-a}(u)\),
+by the Hodge--Tate decomposition. In a basis of
+these residues the coefficients of another such
+residue are fixed by the chart group, because
+the functionals transform by the same twist.
+At a type absent from the jump set this residue
+space vanishes. Thus the lower-type error can be
+tested at an allowed lower jump, or vanishes on the
+label. In either case it has strictly higher order
+in the exponent test.
+
+Take \(f_vm_{i-a}(u)+1\) elements of \(K_c\).
+Read their leading values at \((a,u)\) on the
+chosen residue basis. A minor of maximal absolute
+value among those of full rank expresses the
+rows as integral combinations of the selected
+rows by Cramer's rule. Lift the coefficients at
+\(\theta_a\) and apply \(R\) to the resulting
+linear combinations in \(K_{c'}\). This writes
+each point modulo \(K_{c'}\) as a combination
+of the selected points with coefficients in
+\(\mathfrak S\). Reduce the coefficients modulo
+\(\mathcal E\). They now lie in a free \(\Z_p\)-module
+of rank at most \(f_vm_{i-a}(u)\), so there is a
+relation with one coefficient equal to \(1\).
+The resulting combination of the original points
+belongs to \(\mathcal E K_c+K_{c'}\).
+
+Let \(L_c\) be the module of lifts over constants
+with standard intrinsic bounds and depth \(c\),
+and define \(L_{c'}\) in the same way. The quotient
+\(L_c/(L_{c'}+K_c)\) surjects onto the quotient
+of the two modules of lifted constants.
+The depth-step operator kills the former by \(p\)
+to the power of its cost, since its correction
+belongs to \(K_c\). For classes killed by \(p\)
+in \(L_c/(L_{c'}+K_c)\), choose representatives
+\(x_j\) and write \(p x_j=x_j'+r_j\), with
+\(x_j'\in L_{c'}\) and \(r_j\in K_c\).
+Choose the primitive relation on the \(r_j\).
+For the corresponding combination \(x\) one has
+\(p x-\mathcal E y\) of depth \(c'\) for some
+\(y\in K_c\).
+
+Assume no multiple of \(p\) lies strictly between
+\(c_0(v)\) and \(c_0(v)+p^a\) for any jump \(v\).
+Compose the zero-cost steps at \(\mathcal E\)
+in those open intervals, and denote the operator
+by \(D_0\). It preserves prior bounds and acts
+as the identity on quotient constants.
+Since \(\mathcal E y\) has one additional order
+at \(\mathcal E\), \(D_0(\mathcal E y)\) has depth
+at least \(c_0(v)+p^a\) there. This is also an
+intrinsic bound. Where the initial order is
+positive, apply the fixed-field representative
+argument. Otherwise the target order is
+nonpositive, since the open interval avoids \(0\).
+Thus \(D_0(\mathcal E y)=\mathcal E^{p^a}y'\)
+with \(y'\in K_c\). Write
+\(\mathcal E^{p^a}=\mathcal E_a+p r\) in the
+unramified chart. Then
+\[
+ p(D_0(x)-r y')=D_0(p x-\mathcal E y)+\mathcal E_a y'
+\]
+has depth \(c'\). Cancelling \(p\) at the period
+tests shows that the combination lifts at depth
+\(c'\), since its corrections lie in \(K_c\).
+This bounds the dimension of the \(p\)-torsion by
+\(f_v m_{i-a}(u)\), since \(D_0(x)-x\in K_c\).
+The filtration by the successive kernels of powers
+of \(p\) gives length at most the cost times
+\(f_v m_{i-a}(u)\).
+The bounds sum over the successive changes of
+jump and depth.
+
+At a label \(i\), let \(n_i\) and \(r_i\) be
+\(f_v\) times the number of low and total dual
+jumps, respectively, counted over the
+coefficient embeddings at \(i\) and with
+multiplicities. Use the unramified cokernel
+multiplier \(p^s\mathcal E^{A-s}\) for
+\(0\le s\le A\). The gap allows free depth
+increments at \(\mathcal E\) to
+\(2A+\eta_*-u\), with standard bounds
+elsewhere. For an integer \(t\in[-\eta_*,0]\)
+let the intrinsic exponent at \(\mathcal E\)
+be required to be at least \(t-u\).
+With \(s=0\) every constant lifts for
+\(t=-\eta_*\). With \(s=A\) the quotient at
+any \(t\) is killed by \(p^A\).
+On raising \(t\) to \(t+1\), the single
+possible loss occurs at \(u=t\). For \(u<t\)
+the existing intrinsic exponent is positive
+and the depth forces the larger exponent.
+For \(u>t\) the new bound is at most zero
+and again follows from the depth together
+with the old bound. The leading-coefficient
+relation gives a colength at most
+\(A f_v m_i(t)\) for this step.
+Thus imposing the standard intrinsic exponent
+\(-u\) costs at most \(A n_i\).
+
+When the dual has its large window on the
+positive side, this is the required depth.
+With its large window on the negative side,
+write \(C_i\) for its center and let \(M_i\)
+be the least multiple of \(p\) at least
+\(C_i+W_*+2A\). Use \(M_i\) as the common required
+depth at \(\mathcal E\), raising only the entries
+whose present bounds are smaller.
+On low jumps the charge per jump is at most
+\(v_p((M_i-1)!)\le A+1\), since
+\(C_i+W_*+\eta_*\le(p-3)A\).
+For a negative large jump the interval of
+steps starts at \(2A+\eta_*-u\) and ends
+strictly before \(M_i\). A multiple in it
+would lie between \(C_i+2A+\eta_*\) and
+\(M_i-p<C_i+W_*+2A\), contrary to the gap.
+These large-jump steps cost zero.
+Now raise the depth at \(\varphi\mathcal E\) to
+\[
+   -u+W_*+1+2A\,\mathbf1_{\{|u|\le\eta_*\}} .
+\]
+The \(\mathcal E\) depth \(M_i\) leaves the
+required open interval of width \(p\) free of
+multiples of \(p\). At \(\varphi\mathcal E\)
+all the steps lie in the given gaps and cost
+at most \(3\) each. Thus the total colength
+for the constants at \(i\) is bounded by
+\[
+   (2A+1)n_i+3(W_*+1)r_{i-1}+6A n_{i-1}.
+\]
+
+Intersect the inverse images of these sublattices
+of constants at all labels. Fix a dual constant in the
+intersection, any test lattice with the opposite windows,
+and any test constant. The test lift has the ordinary bound
+\(I_a(u)\) and depth \(d_a(u)\) above, with \(D=2A+\eta_*\).
+The dual lift has intrinsic exponent at least \(-v\) because
+its starting intrinsic exponents were standard and its depth
+was raised. In the negative large window its Eisenstein depth
+satisfies \(M_i\ge2A-v\), since
+\(-v\le C_i+W_*\) for a large jump and \(-v\le\eta_*<C_i\)
+for a low jump. Hence in either sign the dual depth is at
+least \(2A-v\) at \(a=0\) and at least \(-v\) elsewhere.
+
+For the third lift, start with multiplier \(\mathcal E^A\)
+and deepen freely to \(A-w\) at \(\mathcal E\), using the
+same gap. For \(x=-w\), its intrinsic bound there is
+\[
+ Z(x)=
+ \begin{cases}
+ x+A,&x>A,\\
+ \min(x+A,0),&x\le A.
+ \end{cases}
+\]
+The other bounds are \(-w\). In particular
+\(Z(x)\ge x-A\) and \(Z(x)\ge\min(x,0)\).
+These lifts are all over the original constants.
+
+Use the four tests above, designating the side with the
+negative large window. For the two unshifted tests at
+\(a=0\), the third bound is \(Z(u+v+1)\).
+The first side contributes depth \(D-u\), or has intrinsic
+minimum at least \(-u-A\). The dual side has intrinsic
+minimum \(-v\), or contributes depth at least \(2A-v\).
+The respective sums are at least \(D-A+1\) and \(1\).
+For \(a\ge1\) their sums are at least \(1\).
+
+If the first side is designated, use \(r=0\) in the
+additional test. The first side has \(I_0(u)\ge0\) and
+\(v\ge-\eta_*\) on the dual side. At \(a=0\) the sum is
+at least \(D-A+1+v+\min(-v,0)\ge A+1\). At \(a\ge1\)
+both intrinsic bounds on the other factor are at least
+the standard one, so the sum is at least \(1\).
+
+If the dual side is designated, its Eisenstein depth is
+at least \(M_i\), so its improved intrinsic bound is
+nonnegative there. Take \(r=1\). At \(a=0\) the transported
+third bound is zero. The other intrinsic minimum is
+\(\min(I_0(u),0)\) and \(u\le C_i+W_*\), which gives
+\(M_i+\min(I_0(u),0)>0\).
+At \(a=1\), \(u,v\) have opposite windows at \(i-1\).
+The first side supplies the minimum of \(-u\) and \(I_0(u)\)
+and the transported third side supplies \(Z(u+v+1)\).
+If \(v\) is low, its extra depth \(2A\) compensates the two
+losses of at most \(A\) in those bounds, giving a sum at
+least \(W_*+2\).
+If \(v\) is large and \(u\) is low, then \(u+v+1>A\) or
+\(u+v+1\le-A\), by the bound on the center. Thus
+\(Z(u+v+1)=u+v+1+A\), again giving at least \(W_*+2\).
+If both are large, \(|u+v|\le W_*\) and the first
+intrinsic minimum is \(-u\). Now
+\[
+ W_*+1-u-v+\min(u+v+1,0)\ge1.
+\]
+For \(a\ge2\) the third bound and both intrinsic bounds
+are standard, and the sum is \(1\).
+The transported tests at the new Eisenstein place have
+the extra depth \(1\) established above. These inequalities
+prove the cup assertion for every paired test lattice
+and constant, with no scalar loss on the intersection.
+
+The colength of the intersection is at most
+the sum of the individual colengths. After
+summing over \(i\) the coefficient on
+\(\sum_i n_i\) is \(8A+1\) and that on
+\(\sum_i r_i\) is \(3(W_*+1)\).
+Dividing by \([\operatorname{Frac}(O):\Q_p]\)
+passes from \(\Z_p\)-length to normalized
+length. The sums of \(n_i\) and \(r_i\)
+divided by this degree are bounded by
+\(f_v\mu\) and \(f_v\operatorname{rank}_O P\),
+respectively. This gives the asserted bound
+with coefficient \(11\). If the two sets of
+jumps avoid \([-A,0)\), or if the dual
+jumps are all in \([-\eta_*,0]\), the gap
+criterion with the multipliers \(\mathcal E^A\)
+applies with \(d_v=\kappa=0\). It gives the
+zero-defect assertions.
+
+\subsubsection*{Cokernel and depth bounds at separated labels}
+
+We use the following version of the lifting
+calculation for the first two estimates. In this
+paragraph write \(\beta_i=B_*\) or \(G_*\) for the
+center at \(i\), \(W_*\ge V_*+4\eta_*\) for the
+enlarged width, and let \(j\) be a positive
+integer. Assign a nonnegative integer \(s_i\)
+to each selected label, called a cut. Take
+integers \(n,G,X_0,\kappa\) satisfying
+\[
+ \begin{gathered}
+   W_*\le n,\qquad W_*\le G\le(p-1)n,\\
+   s_i+W_*\le pn,\qquad \beta_i+s_i+W_*\le2B_*,\\
+   2e_v B_*\le p^{j+1}X_0,\\
+   X_0\ge(j+1+d_v+\lfloor\log_p(2B_*)\rfloor)n+d_vG,\\
+   \kappa>12(j+1)X_0 .
+ \end{gathered}
+\]
+When \(p\ge5\) we also choose \(s_0\) with
+\(\beta_i+W_*\le(p-3)s_0\) at all labels.
+At each cut of the first kind, take \(s_i=0\)
+and \(\beta_{i+a}+W_*\le G\) for \(1\le a\le j\),
+where \(i+a\) is forward under Frobenius. Require
+\(8e_v\le p^{j+1}\).
+At a cut of the second kind, use the unramified
+chart with \(p\ge5\), \(s_i<\beta_i\), and
+\(s_0\le\kappa+s_i\).
+
+The bounds \(\beta_i+W_*\) also apply to the
+third extension, because the two large windows
+have opposite signs and \(W_*\ge V_*+4\eta_*\).
+The common multiplier at a cut is
+\(p^\kappa\mathcal E^{s_i}\). For the second kind
+this is the unramified cokernel bound since
+\(\beta_i+W_*\le (p-3)(\kappa+s_i)\).
+For the first kind, use the seed
+\(z^\nu\) modulo \(p^{\kappa+1}\) from
+\eqref{eq:crys-defect-seed} at \(H=2B_*\).
+Whenever \(p\nu\le p^{j+1}a\), the \(j\) thin
+successors give \(p^{jX_0}z^{a+n}\) at \(i\).
+Indeed start \(j\) labels later with
+\(z^{p^j a+n}\). At each intervening label
+multiply by \(\mathcal E^G\) to pass to level one,
+replace this factor by \(z^G\) at cost
+\(d_v G+v_p(G!)\le X_0\), and use
+\(n+G\le pn\) before carrying the multiplier
+back under Frobenius. Take
+\(a=2X_0+\lfloor\kappa/4\rfloor+1\).
+The bounds on \(e_v\) ensure \(p\nu\le p^{j+1}a\).
+One last level-one lowering step to exponent zero
+costs at most \(v_p((p(a+n))!)<2(a+n)\).
+Since \(jX_0+2(a+n)\le\kappa\), the result
+is \(p^\kappa\) modulo \(p^{\kappa+1}\).
+The unit argument makes it an exact multiplier.
+
+Suppose every label \(i\) has a strictly earlier
+cut within \(2j+1\) steps. Let \(L_i\) be the
+positive distance back to the nearest such cut.
+For \(0\le a<L_i\), there are two configurations
+used in the calculation:
+\begin{enumerate}
+\item All windows in this stretch with
+  \(\beta_{i-a}+V_*>\eta_*\) have the same sign.
+\item The chart is unramified with \(p\ge5\).
+  There is a distinguished position \(t\) with
+  \(t+j+1=L_i\), \(s_{i-L_i}=0\), and
+  \(s_i=0\) or \(t=0\). It satisfies
+  \[
+    s_0+G\sum_{a=0}^j p^a<\beta_{i-t}.
+  \]
+  Every other large window in the stretch has
+  the opposite sign, and
+  \(\beta_{i-a}+W_*\le G\) for \(t<a<L_i\).
+\end{enumerate}
+These conditions allow the cocycles to be paired
+with exponent \(51\kappa\). Here are the lift
+bounds for this calculation. Put \(A_a=\eta_*\)
+for \(a\le2j\) and \(A_a=0\) otherwise. On a
+side whose prescribed large-window sign is negative
+at the distinguished position, take intrinsic
+exponents at least
+\(\max(-u-A_a,S_{L_i}(a,u))\),
+where \(S_L(a,u)\) is \(0\)
+for \(a<L\) and \(-u\) for \(a\ge L\).
+For the other side use \(-u-A_a\).
+The third side starts with exponent
+\(-w-s_i\mathbf1_{\{a=0\}}\).
+For an ordinary lift at a cut, raise its
+depth to
+\[
+ -u+s_i\mathbf1_{\{a=0\}}+A_{\lfloor a/2\rfloor}.
+\]
+In the second configuration the distinguished
+side instead uses the unramified long-gap lift.
+It starts at position \(t\) with depth \(2B_*\)
+at \(\mathcal E\). Before carrying it forward
+\(t\) steps, its intrinsic exponent there is
+at least \(\min(2B_*,-u-N)\), where
+\(N=s_0+G\sum_{a=0}^j p^a\). The exponent
+of its constant is \(\kappa+4X_0\).
+At the other positions after transport it can
+be deepened to
+\(S_{L_i}(a,u)+3A_{\lfloor a/2\rfloor}\).
+The fixed-field representative argument gives the claimed
+intrinsic bounds. At an ordinary cut, a negative large jump
+has \(-u-s_i>0\) at \(a=0\) and \(-u>0\) thereafter, so its
+intrinsic bound rises to the new depth. At the other jumps
+the bound follows by taking the minimum of that depth and
+zero. For the designated ordinary side this minimum is zero
+at \(a<L_i\), since \(u\le\eta_*\) there. For the long-gap
+lift at \(a=t\), a negative large jump satisfies
+\(-u\ge\beta_{i-t}>N\), so its intrinsic bound rises to
+\(2B_*\ge-u\). At a low jump the bound is at least zero.
+At \(a<L_i\) with \(a\ne t\) the transported bound is zero
+and \(u\ge-\eta_*\). At \(a\ge L_i\) it retains \(-u\).
+
+The period assertion used for this lift is
+the following. In an unramified chart, if
+\(p^\kappa\) lifts constants \(l>0\) positions
+earlier, \(\mathcal E^s\) lifts them at the
+current position, the jumps at every backward position
+\(0\le a<l\) are at most \(g\), and
+\[
+ N=s+g\sum_{a=0}^{l-1}p^a < A',\qquad
+ 3\le p^l,\qquad A'\le p^l\delta,
+\]
+then \(p^{\kappa+4\delta}\) times a constant
+has a level-\(l\) lift of depth \(A'\) at
+\(\mathcal E\), with intrinsic exponent
+\(\min(A',-u-N)\) there and standard bounds
+elsewhere. In the application \(l=j+1\),
+\(s=s_0\), \(g=G\), \(A'=2B_*\), and
+\(\delta=X_0\). Let \(\pi\) be the quotient map and
+let \(y\) be a level-zero lift of \(\mathcal E^s c_i\)
+divided by \(\mathcal E^s\) in the localized lattice.
+Its exponents are \(-u-s\mathbf1_{\{a=0\}}\).
+Use the monic polynomial
+\[
+ F(\mathcal E)=\mathcal E^s\prod_{a=0}^{l-1}
+             \big((\mathcal E-p)^{p^a}+p\big)^g
+\]
+of degree \(N\), so \(F(\mathcal E)y\) has exponents
+\(g\mathbf1_{\{a<l\}}-u\). It is therefore a
+value-field point in the level-\(l\) lattice.
+The filtered frame spanning estimate at radius \(A'\),
+followed by projection to the label \(i\), gives
+\[
+ p^{4\delta}F(\mathcal E)y=\sum_b r_b v_b,\qquad
+ r_b\in\mathfrak S,
+\]
+where each \(v_b\) is at level \(l\) and its Galois
+differences have depth \(A'\) at \(\mathcal E\)
+and the standard bounds elsewhere. These properties
+hold for their images in the quotient as well, by
+pullback of the invariant test functionals.
+
+For coefficient extraction write
+\(r=w(r)+\mathcal E T(r)\) for the constant
+coefficient \(w(r)\) in the unramified coefficient
+ring and the remaining series \(T(r)\).
+Consider a sum \(\sum_b r_b v_b-f(\mathcal E)c\)
+with intrinsic exponents at least \(o(u)\le A'\) at
+\(\mathcal E\), where \(c\) has the same bounds as
+the \(v_b\). Replacing the \(r_b\) and \(f\) by their
+constant coefficients keeps depth \(A'\), since
+these scalars are fixed by the chart group. It also
+keeps positive intrinsic order at every test with
+\(o(u)>0\), since the discarded terms are divisible
+by \(\mathcal E\) and \(l>0\).
+A period of positive order with Galois differences
+of order at least \(A'\) itself has order at least
+\(A'\). Indeed it is congruent to a fixed-field
+scalar modulo the \(A'\)-th filtration, and every
+nonzero fixed-field scalar has order zero.
+Subtract the constant-coefficient expression and
+divide by \(\mathcal E\). The intrinsic bound
+decreases by one there and remains standard elsewhere.
+Iteration shows that the degree-\(n\) expression has
+intrinsic order at least \(A'\) for \(o(u)>n\), at
+least zero otherwise, and depth \(A'\) throughout.
+
+Apply this at degree \(N\) to the extension with
+target polynomial zero and \(o(u)=\min(A',g-u)\).
+The resulting coefficient vector \(b_N\) has
+intrinsic order at least \(\min(A',-u-N)\)
+and depth \(A'\). On the quotient use the exact
+polynomial \(p^{4\delta}F(\mathcal E)c_i\)
+and \(o(u)=A'\). Because \(N<A'\) and \(F\) is
+monic, \(\pi b_N-p^{4\delta}c_i=\mathcal E^{A'}d\)
+with \(d\) a localized level-\(l\) quotient point
+of the same label. Transport the earlier exact
+cokernel multiplier \(p^\kappa\) by Frobenius.
+The coordinate projection lifts arbitrary such
+quotient points with the same multiplier, so take
+a level-\(l\) lift \(v\) of \(p^\kappa d\).
+Then \(p^\kappa b_N-\mathcal E^{A'}v\) projects
+to \(p^{\kappa+4\delta}c_i\). The correction has
+intrinsic order and depth at least \(A'\) at
+\(\mathcal E\) and retains the other bounds.
+
+For either configuration all increments
+are at positions \(a\le4j+1\) in two
+integer intervals of radius at most
+\(W_*+s_i\mathbf1_{\{a=0\}}\) about zero
+and a signed center. In the long-gap lift the
+depth at \(t\) is already \(2B_*\).
+The sum of the valuation terms at one
+position is bounded by
+\((4n+2)\lfloor\log_p(2B_*)\rfloor\), by
+counting multiples of \(p\) in the two
+intervals. The remaining cost is the number
+of steps times \(d_v+3a\). At \(a=0\)
+one has \(s_i=0\) or \(d_v=0\). At
+\(1\le a\le4j+1\) there are at most
+\(4W_*+2\) steps. Thus each position costs
+at most \(72X_0\). Including the initial
+exponent and the \(4X_0\) of the long-gap
+lift, each of the first two lifts costs at
+most \(25\kappa\); the third costs \(\kappa\).
+
+In the unshifted smallness comparison the second input
+has exponent at least \(\min(-v,o_i'(a,v))\), where
+\(o_i'\) is its intrinsic bound. This minimum is at least
+\(-v-A_a\). The third exponent is \(u+v+1-s_i\mathbf1_{\{a=0\}}\).
+For an ordinary lift the sum of the three exponents is
+therefore at least \(1+A_{\lfloor a/2\rfloor}-A_a\).
+
+For the additional comparison at a cut, take the
+minimum of the intrinsic bounds of the opposite point
+at \(i\) and the point carried from \(i-L_i\).
+In the first configuration use the third lift from \(i\).
+If \(a<L_i\), the carried point has intrinsic bound zero,
+\(v\ge-\eta_*\), and \(A_{\lfloor a/2\rfloor}=A_a=\eta_*\).
+The sum of the three exponents is at least
+\[
+  1+v+\eta_*+\min(-v-\eta_*,0)=1.
+\]
+If \(a\ge L_i\), the intrinsic minimum is at least
+\(-v-\max(A_a,A_{a-L_i})\). Since \(L_i\le2j+1\),
+\(A_{\lfloor a/2\rfloor}\) dominates both \(A_a\) and
+\(A_{a-L_i}\), and the sum is again at least \(1\).
+
+In the second configuration the distinguished side
+uses the long-gap lift. For \(a<L_i\) with \(a\ne t\),
+one has \(u\ge-\eta_*\), \(v\le\eta_*\), and
+\(s_i\mathbf1_{\{a=0\}}=0\). Thus the unshifted sum is
+at least \(2\eta_*+u+1\ge\eta_*+1\).
+For the additional comparison use the third lift
+transported from \(i-L_i\). Its exponent is zero
+when \(a<L_i\). For \(a\ne t\) the opposite intrinsic
+minimum is at least \(\min(-v-\eta_*,0)\ge-2\eta_*\),
+so the additional sum is at least \(\eta_*\).
+At \(a=t\) the two sums are bounded below by
+\[
+ 2B_*+u+1-s_i\mathbf1_{\{t=0\}}-\eta_*,
+ \qquad
+ 2B_*+\min(-v-\eta_*,0),
+\]
+respectively. Both are positive because
+\(\beta_{i-t}+s_{i-t}+W_*\le2B_*\),
+\(W_*\ge V_*+4\eta_*\), and the jumps are in the
+prescribed windows at \(i-t\). At \(a\ge L_i\) the
+previous cut has \(s_{i-L_i}=0\), so the additional
+sum is at least
+\(1+3A_{\lfloor a/2\rfloor}-\max(A_a,A_{a-L_i})\ge1\).
+The unshifted sum here is at least
+\(1+3A_{\lfloor a/2\rfloor}-A_a\ge1\).
+
+To assemble the lifts, at each label use its own
+point if it is a cut and otherwise carry forward
+the preceding cut point by \(L_i\). The Frobenius
+of this sum is the sum carried forward by
+\(L_i\) at every label. This follows by reindexing
+the labels, since \(L_i=1\) if the preceding
+label is a cut and \(L_i=L_{i-1}+1\) otherwise.
+In the second lift \(w\) for the first side one
+chooses its own or the preceding cut point
+according to which side has the distinguished
+sign. Thus a difference in the cup test is a
+same-label difference with the bounds just
+checked, or a Frobenius translate with the
+shifted bounds. Distinct labels pair to zero by
+the Teichmüller idempotents. The finite-modulus
+cup descent now uses the sum of the three
+exponents, namely \(51\kappa\).
+
+\paragraph{Application to separated thick labels.}
+Take \(j=J\), \(n=G=2W_*\), \(s_i=0\),
+\(s_0=\lfloor3B_*/5\rfloor\),
+\(X_0=X\), and \(\kappa=12(J+1)X+1\).
+Cuts are the positions whose next \(J\) labels
+are thin. A thick label which is not a cut
+is preceded by \(J\) thin labels, since a
+thick predecessor in that interval would
+give three thick labels at the prohibited
+gaps. The position \(J+1\) steps earlier
+is therefore a cut. If there were no cut
+at distances \(1,\ldots,2J+1\), the position
+at distance \(J+1\) would have a thick
+successor in this range, yielding such a cut.
+Between a nearest preceding cut and \(i\),
+a thick position strictly before \(i\) must
+be at distance \(L_i-J-1\): its first cut
+\(J+1\) steps earlier must be the nearest,
+because any closer cut before that thick
+position would contain it within its next
+\(J\) labels. Thus a sign change in the
+stretch involves this position and \(i\).
+There are only thin positions between the
+earlier thick position and the preceding
+cut, so the second configuration applies if
+the signs differ. Its last size condition
+follows from
+\[
+  s_0+2W_*\sum_{a=0}^Jp^a
+       <\tfrac35 B_*+4W_*p^J<B_* .
+\]
+Here the assumed bound is \(11(p^J+1)W_*\le B_*\).
+The other cut inequalities follow from the
+size hypotheses of the estimate, and
+\(51\kappa\le10^4X(J+1)\).
+
+\paragraph{Application to two window sizes.}
+Put \(q_0'=\lfloor B_*/p\rfloor\) and take
+\(s_i=(q_0'-7X)_+\) if the successor is
+thick and zero otherwise. Take \(j=1\),
+\(n=X\), \(G=G_*+W_*\), \(s_0=q_0'+12X\),
+\[
+ X_0=(\lfloor\log_p(2B_*)\rfloor+2)X,\qquad
+ \kappa=24X_0+1 .
+\]
+A cut is a position with \(s_i<\beta_i\).
+A position that is not a cut is thin with
+a thick successor; it is preceded by a cut
+with \(s_i=0\). Thus \(L_i\le2\). If the two
+positions have different signs and \(L_i=2\),
+use the second configuration with \(t=0\).
+Indeed \(q_0'\ge G_*+7X\) in that case, and
+\[
+ \begin{aligned}
+ p q_0' - \bigl(s_0+(G_*+W_*)(1+p)\bigr)
+   &\ge -2G_*+(7p-19)X-(p+1)W_*\\
+   &>0
+ \end{aligned}
+\]
+by \(2G_*<pX\) and \(W_*\le X\).
+For a cut with thick successor, \(s_0-s_i\le19X\)
+and \(B_*+W_*\le(p-3)s_0\), using \(q_0'<pX\)
+and \(p\ge7\). For a cut with thin successor
+use the first kind, as \(2B_*<p^2X_0\).
+Also \(G\le(p-1)n\) and \(s_i+W_*\le pn\).
+The size conditions thus hold, and
+\(51\kappa\le10^4X(\lfloor\log_p(2B_*)\rfloor+1)\).
+
+\subsection{The local loss bound}
+
+We prove the local loss estimate using the period
+estimates just stated. Put \(x_b=1\) on the row
+and \(x_b=t_{\max}\) on a string block. Then
+\begin{equation}\label{eq:crys-defect-one-place}
+ \operatorname{len}_\ell\bigl(Z_f(T_b^\dagger)/H_v(T_b^\dagger)\bigr)
+ \le D_v n_b\,\frac{L_\ell}{x_b}.
+\end{equation}
+Choose \(x\) large enough that
+\begin{equation}\label{eq:crys-defect-size}
+ \begin{gathered}
+  99(Q_*^2+(W+1)Q_*+Q_*+W+m)\le h_2,\\
+  99h_2^3\le b_2,\qquad 99b_2(h_2^3+1)\le b_1,\\
+  2\log(4b_1)<m,\qquad
+  99((\eta+W)Q_*+\eta+h_2)\le h_2^3 .
+ \end{gathered}
+\end{equation}
+Indeed \(k\asymp r\asymp x^5\), \(h_2=r^8\),
+\(m\asymp x^{1/2}\), \(b_1\sim b\),
+and \(b_2\sim xb/x_1\) on the scales of
+Section~\ref{sec:parameter-choice}. Thus
+\(0\le\delta_j<\eta\), \(\delta_j+W\le b_2\), and
+\(e_v\le D_v\le2f\le h_2\) as well.
+
+\paragraph{The tame level primes.}
+At \(\ell=g_i\) we have \(F_v=\Q_\ell\) with fixed sign and center.
+The translated label and its string (inverse-conjugate at the opposite
+place) have at most \(r+t_{\max}\) inertial roots, each of order
+dividing \(\ell^i-1\) for some \(i\le r\). Their minimal polynomials
+are integral of degrees \(\le i\) (unramified roots), giving the common
+annihilator of degree \(N'_0=(r+t_{\max})r\) or less, alongside
+\(X^{E_0}-1\). These restrict to the summands; on duals use inverse
+inertial elements. The tame estimate applies with \(V_*=W,\eta_*=\eta\):
+the center is at most \(B_j\), \(\ell\ge b^{10}\), and
+\(\kappa,W,\eta\) are polynomial in \(x\). Its exponent obeys
+\[
+ 2(3\kappa+150(\eta+W+1))\le
+ 10^6 m b_1v_\ell(g)/(kt_{\max})\le L_\ell/x_b .
+\]
+Equation~\eqref{eq:crys-defect-power} gives \eqref{eq:crys-defect-one-place}.
+
+\paragraph{The crystalline primes.}
+Suppose \(\ell\nmid g\). Put
+\[
+ \lambda=\lambda_\ell,\qquad X=\left\lfloor
+                          \frac{2\lambda}{Q_*}\right\rfloor,
+ \qquad \mu=\left\lfloor\frac{n_bm}{kx_b}\right\rfloor .
+\]
+The factorial term in \(\lambda\) gives
+\(2b_1<\ell(\lambda+1)\). Also
+\(\lfloor\log_\ell(2B_j)\rfloor+1\le m\)
+by \eqref{eq:crys-defect-size}.
+
+For \(\ell\le Q_*\), take \(J=\lfloor\log_\ell h_2^3\rfloor\),
+\(\eta_*=2b_2,\ V_*=W,\ W_*=9b_2\). Then \(G_j+W\le2b_2\) and
+\(W_*\ge W+4\eta_*\). Since \(\lambda\ge Q_*\) here,
+\(X\ge\lambda/Q_*\) and
+\[
+ 2B_j\le4b_1<4Q_*\lambda\le4Q_*^2X\le h_2^2X.
+\]
+As \(e_v\le h_2\) and \(\ell^{J+1}>h_2^3\), this gives
+\(2e_vB_j\le\ell^{J+1}X\) and \(8e_v\le\ell^{J+1}\).
+Also \(11(\ell^J+1)W_*\le b_1\) by \eqref{eq:crys-defect-size}.
+The sum \(J+1+d_v+\lfloor\log_\ell(2B_j)\rfloor\) is at most \(h_2\);
+its product with \(4W_*\) is \(\le X\) since
+\(h_2^2X>2b_1\ge198b_2h_2^3\). Separated thick labels therefore give
+exponent \(\le10^4Xm\) (\(J+1\le m\)).
+
+For \(\ell>Q_*,\ \lambda\ge h_2^3\) the chart is unramified. Use
+the two-size estimate with \((V_*,\eta_*,W_*)=(W,\eta,W+4\eta)\).
+Equation~\eqref{eq:crys-defect-size} gives \(5W_*\le G_j,\ W_*\le X\).
+Since \(X\ge3\lambda/(2Q_*)\), we have
+\(X\ell^2>\ell(\lambda+1)>2b_1\ge B_j\) and
+\(X\ell\ge\ell(\lambda+1)/(2Q_*)>b_1/Q_*>2G_j\).
+The exponent is again \(\le10^4Xm\). In either range,
+\eqref{eq:crys-defect-power} gives length \(\le2\cdot10^4D_v n_bXm\).
+
+In the remaining case \(\ell>Q_*,\ \lambda<h_2^3\), set
+\(A=2(\lambda+1)\le2h_2^3\); then \(\ell>2b_1/h_2^3\ge198b_2\).
+For \(C=B_j,G_j\), \(C+W+\eta\le2b_1<(\ell-3)A\)
+and \(6(A+\eta+W)\le18h_2^3<C\) by \eqref{eq:crys-defect-size}.
+The prescribed neighborhoods of zero and the thin centers have
+absolute value \(<\ell\). A nonzero multiple at a thick center
+would have absolute value in \((b_1-30h_2^3,b_1+30h_2^3]\),
+forcing \(\lambda\ge h_2^3\) by its defining product.
+The few-low-jumps estimate therefore gives zero on strings, and
+also on rows for \(\lambda<\lfloor h_2/5\rfloor\), when \(A<h_2/2\)
+and both jump sets avoid \([-A,0)\). Otherwise \(W+1\le X\) by
+\eqref{eq:crys-defect-size}, \(A+1\le6\lambda\) and \(D_v=f_v\),
+giving length \(\le11D_v(6\mu\lambda+n_bX)\).
+
+In all crystalline cases the length is bounded by
+\[
+ 10^5D_v(n_bXm+\mu\lambda)
+ \le3\cdot10^5D_v n_b m\lambda/(k x_b)
+ \le D_v n_bL_\ell/x_b,
+\]
+as \(X\le2\lambda/(kt_{\max})\), \(x_b\le t_{\max}\).
+This proves \eqref{eq:crys-defect-one-place}.
+
+\subsection{The sum of the losses}
+
+Intersect the inverse images of the local finite conditions.
+The global quotient embeds in the direct sum of the local quotients;
+at \(v\mid\ell\) the twist is trivial on decomposition, so these
+are computed on the very same integral row and string lattices.
+By \eqref{eq:local-loss} and \eqref{eq:crys-defect-one-place},
+the total normalized loss at any modulus for a row of rank \(n\) is
+\begin{equation}\label{eq:crys-defect-all-blocks}
+ \sum_{v\mid\ell}D_v(n+t/t_{\max})L_\ell
+ =2f(n+t/t_{\max})L_\ell\le4nfL_\ell\le4rfL_\ell .
+\end{equation}
+In particular rank-one cuts use \(n=1\).
+Section~\ref{sec:fit-summation} sums both \(4fL_\ell\log\ell\) and
+\(h_2^{27}(c_\ell+v_\ell(X_{\rm odd}))\log\ell\) at cost at most
+\(\calB/(2mk)\) each, uniformly over finite sets of primes, using
+the same \(b_1,\lambda_\ell,M_g\) and odd factor for \(t\le t_{\max}=5r\).

@@ -1,0 +1,588 @@
+\section{Galois representations of row and column systems}
+\label{app:galois-rows}
+
+Use geometric Frobenius and the Artin map sending a uniformizer to
+geometric Frobenius. Write \(\operatorname{bc}(\nu)(x)=\nu(x/\bar x)\)
+for a character of the norm-one group and \(|\cdot|_E\) for the
+idele norm. We keep \(\iota\) of Section~\ref{sec:fit-galois}.
+An algebraic Hecke character with finite part \(\lambda_f\)
+and infinite exponents \(m_\sigma\) has avatar on the Artin
+image of a finite idele \(x\) given by
+\(\iota(\lambda_f(x))\prod_\sigma
+ (\iota\circ\sigma)(x_\ell)^{m_\sigma}\), with each embedding
+applied to the local component it induces. The algebraic factor
+on local units is a product of labeled Lubin--Tate characters.
+It gives decreasing-filtration jumps \(-m_\sigma\), while the
+smooth factor gives the inertia type. In particular an unramified
+finite part gives a crystalline character at \(\ell\).
+\cite[Proposition~2.2]{OzekiLubinTate}
+
+\subsection{Attachment at the definite member}
+
+Let \(f\ne0\) be a form on a definite unitary group of rank \(N\)
+used here, at its specified finite level. Its weight consists, at
+each place \(v\in\Phi\), of a highest weight
+\(\lambda_1(v)\ge\cdots\ge\lambda_N(v)\), including the determinant
+exponent. Thus, with differences \(\kappa_i(v)\) and determinant
+exponent \(e(v)\), one has
+\(\lambda_j=e+\sum_{j\le i<N}\kappa_i\). At the chosen embedding
+and its conjugate the required jumps are, respectively,
+\begin{equation}\label{eq:galois-unshifted-jumps}
+ \{\!\{j-1-\lambda_j(v): 1\le j\le N\}\!\},\qquad
+ \{\!\{N-j+\lambda_j(v):1\le j\le N\}\!\}.
+\end{equation}
+The infinitesimal parameters at the chosen embedding are
+\(\lambda_j+(N+1)/2-j\), and at the conjugate embedding their
+negatives. Subtracting these parameters from \((N-1)/2\) gives
+\eqref{eq:galois-unshifted-jumps}.
+
+The discrete automorphic spectrum of the definite group decomposes
+the finite-dimensional space of forms of the given weight and
+level. Projecting to an occurring irreducible summand preserves the
+level, finite character and Hecke eigenvalues. Labesse's base-change
+corollary applies to this summand. The field has totally real degree
+\([E^+:\Q]\ge2\), and compactness at infinity supplies the discrete series
+and the sign condition on pseudo-coefficient traces. The corollary
+gives a transfer composed of discrete conjugate-self-dual factors.
+It gives local base change at the split places, where the group is
+identified with \(\mathrm{GL}_N(E_w)\), and at the unramified
+spherical places. It compares the infinitesimal characters at
+infinity~\cite[Corollary~5.3]{LabesseCM}.
+
+By the residual-spectrum classification each factor is described by
+a unitary cuspidal representation \(\pi\) of rank \(a\) and a length
+\(d\). Its cuspidal support is the centered string of twists of
+\(\pi\) by the powers \((d-1)/2-j\) of the norm, for \(0\le j<d\).
+This is the residual-spectrum classification
+\cite[\S\S I.10--I.11 and II.3]{MoeglinWaldspurger}.
+At a finite place the local component of \(\pi\) is generic.
+In the unitary classification the Speh factors of length greater
+than one have linked segments and do not occur in a generic
+representation. The remaining unitary pieces are tempered or
+come in complementary pairs with exponents in \((-1/2,1/2)\)
+\cite[Theorem~D]{TadicUnitary}
+\cite[Theorem~9.7]{ZelevinskySegments}.
+The intervals after the
+successive twists of the string occur in descending order. The
+local quotient therefore has parameter the sum of those of the
+shifted terms. The normalized parabolic product of the discrete
+unitary factors adds their Langlands data
+\cite[Corollary~A.7(i)]{TadicUnitary}. Uniqueness of
+the centered cuspidal support gives
+\(\pi^c\simeq\pi^\vee\). At infinity the infinitesimal multiset of the
+transfer is the union of the strings with these same shifts.
+
+For a term of a string put \(u=(d-1)/2-j-(N-1)/2\). Its
+contribution to the normalized local Langlands parameter of the
+rank-\(N\) transfer is
+\(\operatorname{rec}(\pi_w)|\cdot|_w^u\), with local reciprocity
+in the geometric convention. Its infinity entries before the shift
+are distinct, and after this shift integral, since the whole
+infinitesimal multiset gives \eqref{eq:galois-unshifted-jumps}.
+Put \(b=u+(a-1)/2\). If \(b\) is integral apply the cuspidal
+attachment to \(\pi\) and twist it by the avatar of
+\(|\cdot|_E^b\). If \(b\) is half-integral and nonintegral, apply it
+to \(\pi\otimes(\upsilon\circ\det)\) and twist the result by the
+avatar of \(\upsilon^{-1}|\cdot|_E^b\). The integrality criterion is
+that the infinity exponents of \(\pi\) lie in
+\((a-1)/2+\Z\) at each embedding for algebraicity in rank \(a\).
+Indeed \(z+u\in\Z\) gives \(z-(a-1)/2\in\Z-b\).
+For the second case the exponents of \(\upsilon\) are
+\(1/2,-1/2\), so both the corrected cuspidal representation and the
+compensating character are algebraic, the latter with exponents
+\(b-1/2,b+1/2\). The character \(\upsilon\)
+of Section~\ref{sec:hermitian-spaces} is conjugate self-dual and
+unramified on finite units, including above \(\ell\). Both cuspidal
+representations are regular and conjugate self-dual, hence are
+polarized with the character \(\delta_{E/F}^a\) on \(F\).
+Its pullback under the norm is trivial and its value on \(-1\)
+at every real place is \((-1)^a\), the parity required in rank \(a\).
+For \(a=1\) use the corresponding algebraic avatar directly.
+
+For each cuspidal term the attachment is de Rham with the labeled
+jumps read from its infinitesimal character, and its Weil--Deligne
+parameter away from \(\ell\), after Frobenius semisimplification,
+equals the normalized local correspondence. Above \(\ell\) it is
+crystalline if the local automorphic representation is spherical.
+The labeled jumps of the direct sum of the compensated terms are
+\eqref{eq:galois-unshifted-jumps}. In fact the compensation adds
+the jump of the character at the given embedding. For an infinity
+entry \(z\) of \(\pi\) the resulting jump is \(-z-u\), in both
+parities of \(b\). At a place above \(\ell\), the general comparison
+gives the underlying Frobenius-semisimplified Weil representation
+and bounds the monodromy partitions by those of the local
+automorphic parameter. If the latter has zero monodromy, so does
+the former, since the partition of a zero operator consists of
+ones and is minimal for dominance. An underlying unramified
+parameter at a spherical place makes every cuspidal term
+unramified there. In this case the spherical crystallinity
+assertion applies to every term. In the ramified case with zero
+monodromy the representation becomes crystalline after killing its
+finite inertial type. The de Rham and comparison theorems are for
+arbitrary coefficient prime and include the completions of \(E\)
+above ramified rational primes. \cite[Theorem~2.1.1]{BLGGTPotential}
+\cite[Theorem~1.1 and \S3]{BLGGTLocalGlobal}
+
+At a split spherical \(w\nmid\ell\), the Satake roots of the local
+component multiplied by \(q_w^{(N-1)/2}\) are the roots of the
+monic Hecke polynomial \(P_{w,f}\) in the lattice-counting
+normalization. Indeed the coefficient of degree \(N-j\) is
+\((-1)^j q_w^{\binom j2}\) times the eigenvalue of the double
+coset of \(\diag(\varpi_w1_j,1_{N-j})\). The normalized Satake
+transform of that coset is \(q_w^{j(N-j)/2}\) times the elementary
+symmetric function of degree \(j\), giving the asserted factor.
+The direct sum \(V_f\) thus satisfies
+\begin{equation}\label{eq:galois-actually-spherical}
+ \det(X-V_f(\phi_w))=\iota(P_{w,f})(X)
+\end{equation}
+at every such place and every prolongation. Here and below a scalar
+embedding on a polynomial is applied coefficientwise.
+
+The split Frobenii of prime norm outside any prescribed finite set
+meet every nonempty open subset of \(G_E\). To see this, choose a
+finite Galois extension of \(\Q\) containing \(E\) and a finite
+quotient that tests the open condition. Use Chebotarev over \(\Q\)
+on an element in the image of \(G_E\), and use a prolongation
+giving that element as geometric Frobenius. Its restriction to
+\(E\) is the identity, so the rational prime splits completely in
+the Galois field \(E\). The resulting prime of \(E\) has prime norm.
+Consequently semisimple representations constructed from different
+summands with the same prime-norm split Hecke system have the same
+character and are isomorphic. This also gives a single
+representation on a system present at more than one level.
+In particular \eqref{eq:galois-actually-spherical} holds at a split
+place where any realizing vector is spherical. Under base change
+the components at \(w,\bar w\) are contragredient, so their
+normalized roots are paired by \(\alpha\mapsto q_w^{N-1}/\alpha\).
+Density gives
+\begin{equation}\label{eq:galois-column-duality}
+ V_f^c\simeq V_f^\vee\otimes\epsilon^{1-N}.
+\end{equation}
+The trace pairing on the image algebra is nondegenerate. After
+passing to the algebraically closed coefficient field, that algebra
+is a product of matrix algebras acting with positive integral
+multiplicities on its distinct simple constituents. The trace
+pairing is the ordinary matrix trace pairing on each factor times
+its multiplicity.
+
+\subsection{The marked and twist types}
+
+Let \(w\) be split, with residue field \(k_w\). Write \(K(1)\)
+for the kernel of reduction of \(\mathrm{GL}_N(\OO_w)\).
+A square-free monic label \(c\) with nonzero constant coefficient
+is a product of distinct irreducible factors. An irreducible factor
+of degree \(d\) specifies the Green cuspidal representation of
+\(\mathrm{GL}_d(k_w)\) associated with the corresponding regular
+character of \(\F_{q_w^d}^{\times}\). The character is specified by
+the root and the faithful character of the residue field. The
+finite representation of the product label is the parabolic product
+of these cuspidal representations. We also allow blocks of size
+\(t_l\) carrying \(\chi_l\circ\det\), where the \(\chi_l\) are
+distinct and their degree-one labels are disjoint from the roots
+of \(c\).
+
+The depth-zero correspondence determines the inertia of these local
+representations. For each Green cuspidal of degree \(d\), the corresponding
+depth-zero supercuspidal of \(\mathrm{GL}_d(E_w)\) has parameter
+induced from the character of the degree-\(d\) unramified extension
+specified by the same finite character. The rectifying twist is
+unramified, so its inertia consists of the \(d\) Frobenius
+conjugates and has zero monodromy. Use these inertial orbits and,
+for each \(\chi_l\), \(t_l\) copies of its character on inertia.
+Take every monodromy partition to be a partition into ones. The
+Schneider--Zink compact type for this inertial parameter is the
+inflation from \(\mathrm{GL}_N(k_w)\) of the finite representation
+just described. In the depth-zero construction the simple
+character is trivial, so the construction of the compact type
+is the finite parabolic product over the distinct cuspidal supports.
+For a support of multiplicity one it gives the cuspidal itself.
+For \(t_l\) copies of a character of \(k_w^\times\), the partition
+into ones selects the trivial representation of
+\(\mathrm{GL}_{t_l}(k_w)\) twisted by \(\chi_l\circ\det\). The
+trivial representation occurs in the Borel induction and has
+no invariants of this type in a parabolic induction involving a
+nontrivial finite Steinberg factor by Frobenius reciprocity.
+Parabolic products across distinct cuspidal supports are irreducible.
+The compact-type implication bounds the partitions of the local
+parameter of any containing representation by those of this type,
+with the same inertial support. Since each chosen partition is
+minimal, the bound is equality. The resulting local parameter is
+tame and has zero monodromy. This use of the characteristic-zero
+compact-type theorem is independent of the global coefficient
+prime. For a regular depth-zero character the rectifier
+is unramified and therefore has trivial restriction to
+inertia~\cite[Proposition~3.4 and Theorem~9.5]{AdrianRoeRectifiers}
+\cite[Theorem~3.7\textup{(1)}, \S\S6.3, 6.9 and Corollary~6.21]{ShottonTypes}.
+
+Let \(D_w\) be the factorial of the degree of the
+square-free block, with \(D_w=1\) when that block is empty. All
+nonzero roots of \(c\) belong to \(\F_{q_w^{D_w}}\), as each
+irreducible factor has degree dividing \(D_w\). Use on this field
+the restriction of the same faithful character \(T_w\) on the
+algebraic closure that defines the Green labels. Choose \(u^{q_w^{D_w}-1}
+=\varpi_w\) over the degree-\(D_w\) unramified extension. For
+inertia \(s\), let \(d_s\) be the exponent of
+\(T_w(\overline{s(u)/u})\) relative to
+\(\exp(2\pi i/(q_w^{D_w}-1))\). For a subfield of degree \(d\mid D_w\),
+raise \(u\) to \((q_w^{D_w}-1)/(q_w^d-1)\). The tame reciprocity
+symbol for this root is the norm to \(\F_{q_w^d}\) of
+\(\overline{s(u)/u}\), on which \(T_w\) takes the value
+\(\exp(2\pi i d_s/(q_w^d-1))\). A root \(x\) with
+\(T_w(x)=\exp(2\pi i a/(q_w^d-1))\) labels the character
+\(T_w^a\) on that field. Its value on the symbol is
+\(T_w(x)^{d_s}\). Thus the degree-\(d\) factor contributes
+\(\iota(T_w(x)^{d_s})\) as \(x\) runs through its roots. A
+determinant block contributes \(t_l\) copies of the same formula
+with the degree-one root corresponding to \(\chi_l\).
+Off \(\ell\) the zero monodromy comparison identifies this with
+the polynomial of the actual finite inertia operator. Above
+\(\ell\) it identifies the polynomial of the inertia operator
+on the potentially crystalline periods at every labeled embedding.
+Indeed Frobenius semisimplification leaves the inertia action
+unchanged, and once monodromy vanishes the semistable comparison
+on a finite extension is the crystalline comparison. Changing the
+prolongation conjugates the decomposition group and the action on
+the periods. The cyclotomic character is crystalline at places above
+\(\ell\) and unramified away from \(\ell\). Equation
+\eqref{eq:galois-column-duality} therefore carries the same
+inertia polynomial to the conjugate inverse element at \(\bar w\).
+
+The finite types consumed here come from the given level action.
+At a marked place the parahoric preserves the first block and its
+finite unipotent radical fixes the form. On the first
+block its action on the label is multiplied by the inverse of the
+prescribed determinant character \(\omega_w^j\). Tensoring a
+Green cuspidal with a determinant character multiplies its orbit
+of roots by the element of \(k_w^\times\) labeling that character.
+The complementary block acts trivially. Finite Frobenius
+reciprocity applied to this parahoric action gives the product type
+above, namely the scaled label of degree \(n_i\) and the trivial
+determinant block of size \(t_i\). At the definite source in rank
+\(r\) the finite label is unscaled. The rank-one constant source
+has label \(X-1\). The good-label conditions give a primitive
+label above each marked rational prime in rank \(r\); the exclusion
+of the forbidden degree-one factors means that the scaled labels
+have no root \(1\). Thus the scaled roots and the complementary
+trivial block have disjoint supports, as required for the compact
+type calculation. At a twist place the two determinant blocks
+carry the trivial character and the inverse twist character. Tame
+reciprocity gives the eigenvalues \(1\) and \(\psi(s)\) on inertia.
+These places are off \(\ell\) and the twist character is nontrivial
+there. Hence \((X-1)(X-\psi(s))\) kills the matrix. The conjugate
+place follows by inverse conjugation.
+
+\subsection{The cut systems and their normalizations}
+
+Fix an index \(j\) and a good joint eigensystem on \(\mathcal W_j\).
+It occurs at the definite member \(\mathcal W_m\) with the same
+finite labels and weight parameter. In fact the trace comparison
+of Section~\ref{sec:spanning} applies to \(\mathcal W_j\) and
+\(\mathcal W_m\). The two marked factors carrying cuspidal labels
+are still available in each good tuple. The away-from-level tests
+are the same on the identified finite groups. The archimedean
+tests have the same infinitesimal parameter, the prescribed gap,
+and the constant-signature trace factor whose product is one.
+For a finite union of systems on the two spaces, an individual
+system is cut out by a polynomial in the common split Hecke
+operators. For every other system choose one operator on which
+they differ, and take the product of the linear factors that
+are one at the individual system and zero at the corresponding
+other system. The trace of this product on each good-label summand
+is its multiplicity. The trace comparison proves the occurrence
+in the same label at \(\mathcal W_m\). We apply the definite
+attachment there. The rank-one occurrence is the constant system
+with trivial representation and jump zero before its normalization.
+
+For the rest of the argument write \(n=n_i\), \(t'=t_i\) and
+\(N=n+t'\) for one of the cuts. Put \(\mu_0=\mu_j^0\) in rank
+\(r\) and \(\mu_0=\nu\) for a rank-one test. The integers \(n\)
+and \(t'\) are odd, \(1\le n\le r\), and \(t'\le 5r\).
+Let \(a=\upsilon_1^{r_-}\) and \(b=(\mu_0\xi)\upsilon_1^{N/2}\)
+be the two characters in the local Weil action. Define the
+algebraic characters
+\begin{equation}\label{eq:galois-row-avatar}
+ \alpha=\operatorname{bc}(a^{-1})\upsilon^n|\cdot|_E^{n/2},
+ \qquad
+ \beta=\operatorname{bc}(\mu_0^{-1})|\cdot|_E^{(n-t')/2}.
+\end{equation}
+We use subscripts \(\ell\) to denote avatars. The angular exponents
+of \(\upsilon^n\) and those of \(|\cdot|_E^{n/2}\) combine to
+integral exponents at both embeddings. The characters to which
+\(\operatorname{bc}\) is applied have integral weights. In
+particular \(\alpha_\ell\) is unramified away from \(\ell\) and
+crystalline above \(\ell\). On local units at the marked places,
+\(\beta\) is the inverse determinant character \(\omega_w^{-j}\)
+on the chosen side and its conjugate inverse on the other.
+Its remaining finite components are unramified. Put
+\(R_i=\beta_\ell V_i\), where \(V_i\) is the representation of
+the definite source just constructed, and put \(U_x=\alpha_\ell V_x\)
+on each receiver system. These definitions use the same
+\(R_i\) for all twists. On geometric Frobenius away from
+\(\ell\), \(\alpha_\ell(\phi_w)=\iota(a_w)^{-1}\) by the formula
+for \(a_w\) in Section~\ref{sec:fit-twists}. Rescale the
+monic polynomial in \eqref{eq:galois-actually-spherical}
+and apply \(\iota\) to its coefficients to obtain
+\begin{equation}\label{eq:galois-normalized-spherical}
+ \det(X-U_x(\phi_w))=\iota\bigl(a_w^{-N}P_{w,x}(a_wX)\bigr)
+                    =\iota(Q_{w,x}).
+\end{equation}
+Since
+\(\alpha\alpha^c=|\cdot|_E^n\) and
+\(\beta\beta^c=|\cdot|_E^{n-t'}\),
+\eqref{eq:galois-column-duality} gives the trace law with exponent
+\(1-t'\) for both normalizations. In particular the condition of
+inverse conjugation on the labeled inertia operators remains
+valid for both normalized representations.
+
+For the Hecke action on the lifts at a split place, write \(q=q_w\) and \(b_w=q^{N/2}\operatorname{bc}(b)(\varpi_w)
+\upsilon(\varpi_w)^{-N}\), where \(w,\bar w\) are away from the
+marked and twist level. In the mixed model the local kernel
+at \(w\) is the indicator of integral homomorphisms
+\(\OO_w^n\to\OO_w^N\). On the matrix variable \(Z\) the split
+Weil action of \((g,h)\) substitutes \(h^{-1}Zg\). The scalar
+is
+\[
+ \frac{(\operatorname{bc}(a)\upsilon^{-n})(\det h)}
+      {(\operatorname{bc}(b)\upsilon^{-N})(\det g)}
+       |\det g|_w^{N/2}|\det h|_w^{-n/2},
+\]
+where the norm factors are the square root of the Jacobian in
+the substitution. A basic double coset of index \(q^i\) is
+indexed by codimension-\(i\) residue subspaces. On the receiver
+side each summand is \(a_w^i\) times the indicator that the image
+of \(Z\) reduces to the indicated subspace. The inverse action
+on the source side gives \(b_w^i\) times the same indicator for
+the transpose of \(Z\). For residue rank \(h\) the two counts
+are the numbers of codimension-\(i\) subspaces in dimensions
+\(N-h\) and \(n-h\). The finite binomial identity is
+\[
+ \sum_i \genfrac{[}{]}{0pt}{}{d}{i}_q q^{\binom i2}(-Z)^i
+       =\prod_{u=0}^{d-1}(1-q^uZ).
+\]
+It follows by induction on \(d\), separating subspaces containing
+a fixed line from those projecting injectively along the line. The
+receiver sum at \(T\) is the source sum at \(q^{t'}a_wT/b_w\)
+times \(\prod_{i<t'}(1-q^ia_wT)\), by cancellation of the last
+\(n-h\) factors. The equality holds for each residue matrix and
+thus for the kernel. Moving the source sum through the invariant
+pairing gives the source Hecke operator at \(w\); the inverse
+translation in the kernel becomes the direct translation on the
+source form. This also applies to the rank-one class sum, where
+the source eigenvalue is the trivial one. Consequently the
+reciprocal receiver polynomial on an occurring lift is
+\[
+ H_{w,x}(T)=\prod_{i<t'}(1-q^ia_wT)\,
+            H_{w,i}\bigl(q^{t'}a_w T/b_w\bigr),
+\]
+where \(H_{w,i}\) is the reciprocal source polynomial on the
+actual occurring system. The finite label projector commutes
+with this lift since the finite Weil kernel intertwines
+translation in the first block with its twisted parahoric action.
+
+The identity \(\operatorname{bc}(\upsilon_1)=\upsilon^2\)
+follows from \(\upsilon(\bar x)=\upsilon(x)^{-1}\). Since \(N\)
+is even, this gives \(b_w=q^{N/2}\operatorname{bc}(\mu_0\xi)(\varpi_w)\).
+Thus \(q^{t'}/b_w\) is the value of
+\(\beta\operatorname{bc}(\xi^{-1})\) at the uniformizer. The
+coefficient of \(T\) in the reciprocal identity, divided by
+\(-a_w\) and evaluated via \(\iota\), is the trace identity
+\eqref{eq:fit-row-string} at the split geometric Frobenii.
+Density and continuity give it for every \(\gamma\in G_E\).
+Brauer--Nesbitt identifies the semisimple normalized lift with
+\[
+ \psi R_i\ \oplus\ \bigoplus_{0\le b<t'}\epsilon^{-b}.
+\]
+In particular at \(\gamma\) its characteristic polynomial is
+the product of that of \(\psi(\gamma)R_i(\gamma)\) and the
+cyclotomic string polynomial. This argument uses the trace
+identity for the actual lift, including whenever a different
+form at the same level realizes its system.
+
+The source jumps at \(\sigma\) before twisting are
+\((n-1)/2-s_\sigma\varsigma_i(v)\) in rank \(r\), because the
+Harish--Chandra entries for the definite source are exactly the
+\(\varsigma_i(v)\) of Section~\ref{sec:hermitian-spaces}. Here
+\(v\) is the real place of \(\sigma\). The weighted inverse
+character in \(\beta\) adds \(-(n-t')/2-s_\sigma w_j(v)\).
+The normalized jumps are therefore
+\begin{equation}\label{eq:galois-row-jumps}
+ \frac{t'-1}{2}-s_\sigma(\varsigma_i(v)+w_j(v)),\qquad 0\le i<r.
+\end{equation}
+For the first \(k-1\) entries the quantity \(s_\sigma u+w_j(v)\)
+is \(s_\sigma(t'-1)/2-\varsigma_i(v)\), of absolute value at most
+\(5r\). These entries have \(|u|>2h_2^2\) by the size of
+\(w_j(v)\). The remaining \(m=r-k+1\) entries use
+\(\varsigma_i(v)+w_j(v)=h_2(1+2(j-i-2+k))\), an odd multiple of
+\(h_2\). Its absolute value is between \(h_2\) and
+\((2m+1)h_2\). Adding the shift \((t'-1)/2\) leaves
+\(h_2/2\le |u|\le h_2^2\). The lower count is at most \(m\)
+and \(mk\le rm\). At conjugate embeddings the jumps pair to
+\(t'-1\), so at most one in each pair is negative.
+
+For the rank-one cut the normalized jump is
+\(u=z-1-s_\sigma c(v)\). The restrictions
+\(m<z\le r\) and \(w_j(v)+r-5r\le c(v)\le w_j(v)\) give
+\[
+ -(z-1)\le s_\sigma u+w_j(v)\le 4r+z-1<5r.
+\]
+The size of \(w_j(v)\) again gives \(|u|>2h_2^2\), and the
+sum of the two conjugate jumps is \(2z-2\). The jump multiset
+is thus within the same bounds. At each receiver weight the
+normalized jumps depend only on the weight and on \(\alpha\).
+An occurring lift has the row jumps and \(0,\ldots,t'-1\),
+by the displayed direct sum and the fact that \(\psi\) has
+finite order. A competing system at that weight has the same
+jump multiset, even after changing the auxiliary level. Each
+statement here applies at all inducing embeddings. If \(e\)
+identifies a prolongation with one in \(\overline{\Q}_\ell\),
+the jump for the labeled embedding \(g^{-1}\circ e|_E\)
+is read at \(\sigma=\iota^{-1}\circ g^{-1}\circ e|_E\).
+Replacing \(e\) conjugates the local action and relabels the
+embeddings. Both the period invariants and their filtered pieces
+commute with finite extension of the coefficient field.
+
+For one tuple \(c_0\) take the image of its finite idempotent
+in the smooth definite space at the receiver weight. The level
+away from the finitely many auxiliary places stays fixed. At
+the latter places impose the principal congruence condition and
+then the indicated finite character space. Their groups act
+at different places, so the same idempotent acts at every one
+of these levels. The central idempotent of an irreducible finite
+representation \(\tau\) of degree \(d\) is
+\((d/|G|)\sum_{g\in G}\operatorname{tr}(\tau(g^{-1}))g\).
+Its coefficients are integral after multiplication by \(|G|\).
+The order of the product of the marked groups divides \(M_g\),
+and the determinant multipliers are roots of unity. This gives
+the integral operator \(M_g\mathcal P_{c_0}\) on the original
+class lattice and at each auxiliary cut.
+
+The local type calculation applies to every occurring system
+on these spaces. At a coefficient place off \(g\) the vectors
+are spherical, since the twist and auxiliary places avoid
+\(\ell\). At a nonsplit place the extension of completions
+in \(E/F\) is unramified. The integral unitary group of the
+self-dual lattice becomes \(\mathrm{GL}_N\) after this finite
+\'etale extension of valuation rings. It is therefore a
+reductive model with hyperspecial group of points. Labesse's
+local comparison for the unramified spherical Hecke algebra
+then gives spherical base change at this place. These conditions
+are relative to \(E/F\), so they hold at every nonsplit coefficient
+place, including when \(F_v/\Q_\ell\) is ramified.
+\cite[Theorem~4.2, \S4.10 and Corollary~5.3]{LabesseCM}
+Thus the normalized rows and
+columns are crystalline at all places above \(\ell\) off \(g\).
+Away from \(\ell\) and the indicated levels the same calculation
+gives unramified representations. If \(\ell\mid g\), the marked
+places over \(\ell\) split completely in \(E\), and the exact
+zero-monodromy calculation at the marked type gives potential
+crystallinity with its tame polynomial. The other marked prime
+is then off \(\ell\). When \(\ell\nmid g\) both marked primes
+are in the finite-inertia case. These arguments include \(\ell=2\)
+and primes dividing the conductor of \(E\), since the
+spherical comparison and the rank-one construction have no
+unramified-base-field restriction. Multiplying by the
+normalizing characters does not change any of these assertions.
+At the chosen marked places it scales the row labels by
+\(\omega_w^{-j}\) and leaves the receiver label equal to the
+scaled label with \(t'\) roots \(1\) adjoined, as above.
+
+\subsection{The two auxiliary local operators}
+
+At an added split place \(w\nmid\ell\), let \(P\) have block sizes
+\((1,N-1)\), and \(J\) be its inverse image under reduction of the
+maximal compact. The line type has nontrivial first-entry character
+\(\chi\) by the condition on \(\zeta\) in Section~\ref{sec:fit-galois}.
+The preceding finite-type calculation gives zero monodromy, one tame
+ramified Weil character \(\chi_0\) (geometric reciprocity), and an
+unramified complementary parameter. Let \(\pi'\) be the corresponding
+spherical representation before the common rank-\(N\) twist. Its
+unramified segments cannot link the ramified cuspidal line; hence the
+local representation is normalized induction of \(\chi_0\boxtimes\pi'\)
+\cite[\S\S4, 6 and 9]{ZelevinskySegments}.
+
+By Iwasawa decomposition and averaging, the \(K(1)\)-invariants are
+finite parabolic induction of \(\chi\boxtimes(\pi')^{K_{N-1}(1)}\).
+All constituents in the second factor have unramified cuspidal support
+(embed \(\pi'\) in unramified principal series). Finite character-ring
+factorization over distinct cuspidal supports makes the product of
+\(\chi\) with the trivial second factor irreducible, of multiplicity
+\(\dim(\pi')^{\mathrm{GL}_{N-1}(\OO_w)}=1\). In the induced model its
+\(J\)-type line is generated by the vector supported on \(P(E_w)J\)
+with any spherical value at one: the character laws agree on \(P(E_w)\cap J\).
+
+Dualizing a standard quotient for the contragredient and inducing
+in stages embeds the representation in the principal series of
+\(\chi_0,\chi_1,\ldots,\chi_{N-1}\), with the last \(N-1\) unramified.
+Let \(L\) be evaluation at one after pro-unipotent Iwahori averaging.
+It is nonzero on the above line since its second factor is spherical.
+For \(h'=\diag(t_0,\ldots,t_{N-1})\), \(|t_i|\le|t_j|\) for \(i\le j\),
+factor the averaging group into upper triangular and lower unipotent
+parts. The inducing character is trivial on the former, and moving
+the latter past \(h'\) preserves Iwahori invariance. Thus on fixed
+vectors the multiplier is \(\delta_B^{1/2}(h')\prod_i\chi_i(t_i)\),
+giving exponent characters \(\chi_i|\cdot|^{(1-N)/2}\). For any nonzero
+vector in a simultaneous eigenspace choose a nonzero automorphic
+component and a functional on its multiplicity space, then apply \(L\).
+This uses no distinctness of the unramified Satake roots.
+
+Put \(q=q_w\) and \(\theta_i=q^{(N-1)/2}\chi_i(\varpi_w)\).
+For \(h=\diag(\varpi_w,1,\ldots,1)\), its double cosets for both the
+pro-unipotent Iwahori and \(J\) have \(q^{N-1}\) right representatives
+\(uh\), indexed by the upper right row modulo \(w\): membership in
+\(J\cap hJh^{-1}\) forces that row to vanish modulo \(w\), and the
+two conjugate type characters agree on the intersection. The sum \(U\)
+preserves the type. Evaluation at one is unchanged by these unipotents
+and multiplies by \(q^{-(N-1)/2}\chi_0(\varpi_w)\) at \(h\), giving
+\(L(Uy)=\theta_0L(y)\). Local compatibility before the \(\alpha_\ell\)
+twist gives tame eigenvalue \(\zeta=\iota(\chi(\bar u))\) on the first
+line and \(1\) elsewhere. Frobenius commutes with this action
+(orders divide \(q-1\)); its eigenvalue on that line is \(\iota(\theta_0)\)
+and its roots on the complement are \(\iota(\theta_i)\), \(i>0\).
+For \(\phi\tau^d\) only the first root changes, to \(\iota(\theta_0)\zeta^d\).
+Cayley--Hamilton supplies the annihilator without semisimplicity.
+For a full determinant type, untwisting to the spherical representation
+makes inertia scalar upon retwisting. The \(\alpha_\ell\) normalization
+is unramified at \(w\).
+
+\subsection{Frobenius conditions for the ordered auxiliary places}
+
+For a selected system \(\pi\) write \(T=\psi R_i\), \(n=\rank T\).
+At the marked prime off \(\ell\), the primitive label (or the
+degree-one label with \(\omega^j\)) gives the scalar inertia
+\(\gamma_*\) of Section~\ref{sec:fit-pencils} of residual order
+\(>4n+2\). Both twists \(\psi,\epsilon\) are trivial on this inertia.
+Hence \(T(\gamma_*)=sI\), and \(s^{m_\nu}\) has the same residual order
+for \(m_\nu=\ell^\nu\). Lemma~\ref{lem:denominator-cofactor} applied
+to \(\gamma_*^{m_\nu}\) gives, for every \(g\), a translate
+\(\gamma_*^{im_\nu}g\), \(0\le i\le n\), with \(\det(1-T)\) a unit on
+a neighborhood. This preserves membership in the subgroup fixing
+\(\mu_{m_\nu}\) and is the permitted correction
+\(\delta^{m_\nu}\), \(\delta=\gamma_*^i\), in
+Section~\ref{subsec:fo-ordered-places}.
+
+Choose the split Frobenii in those neighborhoods with that section's
+finite cocycle and cyclotomic conditions, avoiding \(\ell\), previous
+exceptional places and the old levels. Then \eqref{eq:galois-normalized-spherical}
+holds simultaneously. The two separators of
+Section~\ref{subsec:fo-exact-return} retain only persistent-eigenvalue-one
+systems congruent to the selected system. The cofactor lemma gives their
+common string and cofactors unit at one; multiply the individually
+normalized cofactors over a common finite coefficient field to get
+\(e_j\) in \eqref{eq:fo-root-string} (the leading scalar is a unit).
+For the separate orthogonality test of Proposition~\ref{prop:original-level-denominator}
+one split spherical prime away from the finite levels suffices by
+Lemma~\ref{lem:denominator-hecke-string}.
+
+\begin{theorem}\label{thm:actual-galois-rows}
+For every \((\ell,\iota)\), the good eigensystems, rank-one tests
+and competing systems at the specified weights and levels satisfy
+the Galois conditions of Section~\ref{sec:fit-galois}. The ordered
+auxiliary places of Appendix~\ref{app:first-order-return} admit
+the common strings and cofactors of \eqref{eq:fo-root-string}.
+\end{theorem}
+
+\begin{proof}
+Use the rows and columns constructed in \eqref{eq:galois-row-avatar}
+and the local comparisons above. The Frobenius neighborhoods impose
+the common cofactor conditions at each step of the ordered choice.
+\end{proof}

@@ -1,0 +1,1480 @@
+\subsection{Integral comparisons on the definite spaces}
+\label{sec:short-integral-columns}
+
+Write \(K_j^X\) for identity reduction modulo \(\bar\pi_g\)
+with last row fixed modulo \(\pi_N\) on \(X_j\). At \(j=0\)
+the space is \(C\). Under \(\iota\colon \C\hookrightarrow\C_p\),
+let \(w_v\) be the place induced by \(\iota\circ v\), and use
+the truncated diagram \(\kappa=(a_{v,h})\) of
+Section~\ref{sec:hermitian-spaces}. For a form of weight
+\((\kappa,e_j)\) the transported Weyl lattice is measured by
+\[
+ \mathcal G_{j,D_j}(F;g)=
+ \left\|\rho_{\kappa,e_j}
+      \left(\left(((gD_j)^{-1})_{\iota\circ\bar v}\right)_{v\in\Phi}\right)
+      \iota(F(g))\right\|_{\infty,p},
+\]
+where the norm is the maximum in the Weyl coordinates.
+Rational covariance cancels a common left rational translation.
+A right factor integral invertible above \(p\) preserves the
+gauge by the integral Weyl action and its inverse. Multiplying
+\(F\) by \(z\) multiplies the gauge by \(|\iota(z)|_p\).
+Write \(L(D_0)\) for the columns of gauge at most one at all
+\(gD_0\), so \(L(1)=C_\iota^{\rm int}\).
+
+At a fixed \(\vartheta\), put \(q=\operatorname{N}\mathfrak q\).
+The finite sum of Section~\ref{sec:seesaw} uses tuples
+\(t=(t_j)_{0\le j<m}\) of Heisenberg translations in
+\(\operatorname{Hom}(X_j,X_{j+1})(\A_f)\). Its coefficient function
+\(\Psi\) has finite support, each supported \(\pi_gt_j\)
+is integral away from \(qN\), and \(|\iota(\Psi(t))|_p\le 1\)
+if \(p\nmid q\). The translated vector is
+\[
+   v_j(t_j)=\rho_f(t_j)\kappa_0^{\,n_jn_{j+1}}\phi_j^0,
+\]
+where \(\phi_j^0\) is the standard vacuum and \(\kappa_0\) is its
+rank-one integral normalization from
+Section~\ref{sec:standard-theta-products}. Write \(B_{\vartheta,\Psi}\)
+for the definite chain with this sum of data, followed by
+restriction to \(Y_m\) and its normalized branching map.
+With the common scalar \(c_{\rm ss}\) already included in \(Q_0\),
+\eqref{eq:seesaw-definite} gives
+\(B_{\vartheta,\Psi}z=\Theta_\vartheta Q_0z\) on \(C_N\).
+
+For \(u_\infty=1\) a norm-one determinant character of weight
+\(e(v)\) satisfies
+\[
+ |\iota(\mu(u))|_p=\prod_v|u_{w_v}|_p^{-e(v)}.
+\]
+Indeed some \(u^{s'}\gamma\), \(\gamma\in E^1\), is integral
+and in the kernel of the tame part, by finiteness of the
+norm-one level class group. Then
+\(\mu(u)^{s'}=\prod_v v(\gamma)^{e(v)}\) and
+\(|\gamma|_{w_v}=|u|_{w_v}^{-s'}\). The determinant characters
+are thus units on integral invertible matrices. The Weil
+multiplier is a unit there as well: its absolute determinant
+factor has valuation zero by the elementary divisors of
+the translated lattice, and the remaining factor is a root
+of unity. Thus the integral span of translated vacua with
+\(\delta t_j\) integral above \(p\), for \(\delta\in\OO_K\setminus\{0\}\),
+is stable under both integral unitary groups.
+
+The incoming column and the summed tensor datum are
+invariant under \(K_j^X\), so the finite class integral is a
+sum over the corresponding double cosets, with trivial
+stabilizers. If arrow \(j\) takes gauge at \(gD_j\) to gauge at
+\(hD_{j+1}\) with factor \(p^{\epsilon_j}\), ultrametricity gives
+\(p^{\sum_j\epsilon_j}\) for the chain. The same holds after
+any linear operation on a datum commuting with its two levels.
+
+At the last step, write \(\kappa=\gamma+\kappa'\), where
+\(\kappa'\) counts the columns kept at their original
+height and \(\gamma\) counts the columns shortened by one.
+The target diagram is \(\kappa_Y(h)=\kappa'(h)+\gamma(h+1)\).
+The branching map can be taken over \(\Z\) with operator
+norm controlled by the heights at least \(k\) in the output.
+We give the construction since the control on these particular
+heights is used in the real norm estimate.
+
+Let \(P_{\rm br}(Y)\) be the product of the leading column
+minors on the source, taking the added row first for the
+columns counted by \(\gamma\) and last for those counted by
+\(\kappa'\). For a product of matrices \(X\) of rank
+\(n_m-1\), consider
+\[
+   P_{\rm br}\bigl(\diag(X^{\mathsf t},1)Y\bigr).
+\]
+If at each real place the last row of \(Y\) is
+\((y,0,\ldots,0)\), expansion along that row gives a power of
+\(y\) times a product of target minors. In the shortened
+columns their row order is \(2,3,\ldots,n_m-1,1\); in the
+other columns it is \(1,2,\ldots,n_m-1\). The target
+matrix in these products is \(Y_0^{\mathsf t}X\), where
+\(Y_0\) is the top square block of \(Y\).
+
+For this product of target minors, split off the columns
+of heights less than \(k\). These all come from shortened
+columns. Write \(\beta\) for their diagram and \(\alpha'\)
+for the diagram of the remaining columns. Put
+\[
+   L_v=\sum_{h\ge k}h\,a^Y_{v,h},
+   \qquad L_*=\sum_{v\in\Phi} L_v,\qquad
+   c_*=\prod_{v\in\Phi} L_v! .
+\]
+The product in the \(\alpha'\)-variables multiplied by
+\(c_*\) is the Gram covector of an integral Weyl vector.
+Indeed the Weyl vectors embed in the tensor of the column
+exterior powers by their evaluations on products of minors.
+Integral straightening gives an integral embedding. Its norm
+is one in the Gram normalization, which is seen on the
+highest weight vector. A product of minors is a coordinate
+covector in this tensor. On expanding the exterior powers
+into antisymmetric tensors inside the tensor power of degree
+\(L_v\), the orthogonal projection to the Schur type of
+\(\alpha'\) is the central idempotent of the symmetric group.
+Its coefficients have denominators dividing \(L_v!\) by
+the character formula. It preserves the antisymmetric
+tensors, and this sublattice is primitive because its
+coefficients are integral alternating arrays. Multiplying
+by \(L_v!\) therefore gives integral standard tableau
+coordinates for the projected covector.
+
+Consider the Cartan embedding of the target Weyl space into
+\(V_\beta\otimes V_{\alpha'}\), dual to multiplication of
+the polynomials of minors. It is an isometry, as follows
+from the product highest vector of norm one. It is integral
+by straightening and has an integral left inverse, since
+each standard tableau product in the combined shape is
+the product of its two subtableaux. In the two row orders
+above, the first \(k-1\) letters of the cyclic order belong
+to every column of \(\alpha'\). For each of these letters
+its frequency in the product of minors is thus its
+frequency in the extreme tableau of \(\beta\) plus the
+number of \(\alpha'\)-columns. In a column tensor any
+given letter occurs at most once per column. Under the
+Cartan embedding the \(\beta\)-factor must therefore
+contain each of these letters at least as often as its
+extreme tableau. Their frequencies already exhaust its
+degree, and their weight space is the one-dimensional
+permuted highest weight space. Consequently the Gram vector
+of \(c_*\) times the product embeds as the permuted highest
+vector of \(\beta\) tensored with the integral Gram vector
+for \(\alpha'\). The left inverse shows that the original
+Gram vector is integral. Substituting \(Y_0^{\mathsf t}X\)
+preserves this lattice because the Weyl matrices of the
+polynomial representation have integral entries.
+
+For general \(Y\), multiply each column by the first
+last-row entry \(y\), then subtract from columns after the
+first the first original column times their last-row entries.
+The last row becomes \((y^2,0,\ldots,0)\); all leading-column
+minors acquire the power of \(y\) given by their degree.
+Cancel this monomial in the coefficient identity to see that
+\(c_*P_{\rm br}(\diag(X^{\mathsf t},1)Y)\) has integral
+Gram-vector coefficients in \(X\). Extract its standard
+tableau coefficients in \(Y\) using distinct leading monomials
+of coefficient one. This gives the integral branching matrix \(J\).
+
+Substitution of \(\diag(h_v,z_v)\) into \(Y\) gives
+\[
+ J\rho_{\kappa,e_m}\bigl((\diag(h_v,z_v))_{v\in\Phi}\bigr)
+ =\left(\prod_v z_v^{q_v}\right)
+       \rho_{\kappa_Y,e_m}\bigl((h_v)_{v\in\Phi}\bigr)J .
+\]
+Here \(q_v=e_m(v)+\sum_h\gamma_v(h)\) is the exponent specified
+in Section~\ref{sec:hermitian-spaces}. The Gram adjoint of
+\(J\) sends the target highest vector to the vector with
+polynomial \(c_*P_{\rm br}\). This vector is nonzero.
+Its norm is at most \(c_*\), since the product of the
+two permuted highest polynomials is dual to an isometric
+Cartan embedding. By irreducibility \(JJ^*\) is scalar on
+the target, so \(\|J\|\le c_*\). The choice of \(J\) in
+the seesaw is made with this normalization. Any proportionality
+factor from the compact integral enters \(c_{\rm ss}\).
+
+Indeed \(L_*=O(fmn_mh_2)\le x^{60}\) for large \(x\).
+The columns of height \(k\) shortened to \(k-1\), and
+the height-one columns, make no contribution to \(L_*\).
+Thus for the fixed Weyl Gram norms,
+\begin{equation}\label{eq:short-branch-norm}
+ \|Jx\|^2\le e^{x^{70}}\|x\|^2,\qquad
+ q_v\ge a_{v,1}-2b .
+\end{equation}
+The second inequality follows from the formula for \(e_m(v)\)
+and \(w_m(v)\le2b\). The normalized restriction
+includes \(\prod_v v(\bar\pi_N)^{-q_v}\), so for every complex
+conjugate its squared norm increases by at most
+\begin{equation}\label{eq:short-branch-real}
+     \exp\!\left(x^{70}-\log N\sum_v q_v\right).
+\end{equation}
+The inequality for \(q_v\) retains the factor
+\(-|A|a\log N\) in the real norm estimate.
+
+At \(p\ne N\) the scalar of the normalized restriction
+is a \(p\)-adic unit and \(J\) does not increase the gauge.
+At \(p=N\) take \(D_m\) with last diagonal coordinate \(N\)
+at \(w\in\{\,\bar w_v:v\in\Phi\,\}\) dividing \(\pi_N\),
+and \(1\) at the other places of that half, with conjugate
+inverse-transpose coordinates on its opposite half.
+For the \(v\)-component of the gauge, the last coordinate
+of \(D_m\) and \(\iota(v(\bar\pi_N))\) have the same norm.
+The product of their \(q_v\)-powers therefore cancels in
+the normalized restriction. The same bound applies on
+\(Y_m\). The target integral module is the intersection
+with the space at the given final level. The source
+lattice and the Weyl representations used to transport
+the lattices are fixed before choosing \(\vartheta\).
+
+\subsubsection*{The prime \(N\)}
+
+Write \(P_N=\{w:w\mid\pi_N\}\), and let
+\(S_\iota=\{\bar w_v:v\in\Phi\}\) at \(p=N\). Both are halves
+of the split places, with the other half given by conjugation.
+For \(S\subset S_\iota\), let \(U_j(S)\) denote the finite
+unitary diagonal whose last entry is \(N^{-1}\) on \(S\)
+and \(1\) on \(S_\iota\setminus S\). Set
+\[
+  D_j=U_j(S_\iota\cap P_N)^{-1},\qquad U_j=U_j(S_\iota).
+\]
+Here and below diagonals on \(S_\iota\) are extended by inverse
+transpose at the conjugate places. On \(S_\iota\) the conjugated
+level \(D_j^{-1}K_j^XD_j\) has last column the last basis vector
+modulo \(N\). At a place of \(P_N\) the conjugation divides the
+bottom-left entries by \(N\) and multiplies the top-right
+entries by \(N\). At the opposite place the same condition
+comes from inverse transpose. Thus the conjugated level
+has integral invertible matrices above \(N\).
+
+Let \(R'_j(g)\) be right translation by \(D_jgD_j^{-1}\).
+For the two consecutive Hom spaces, write \(b_z\) for the
+indicator of integral matrices on \(S_\iota\) whose last
+column modulo \(N\) is \(z\). For a matrix \(X\) in the integral
+box let \(r_N(X)\) be its last row modulo \(N\). Define
+\(c_z(X)=\psi_N(r_N(X)\cdot z)\) there and extend it by zero.
+Here \(z\) ranges over the residue vectors of the
+middle rank and
+\(\psi_N(y)=\psi_0(-\widetilde y/N)\), with \(\widetilde y\)
+a lift on \(S_\iota\) and \(\psi_0\) the additive character of
+the finite vacuum. In the two arrows the simultaneous sum of
+Section~\ref{sec:seesaw}, with both input vectors projected to
+the \(N\)-vacuum, is the sum of the pairs named by
+\[
+   b_z(TD_j),\qquad c_z(D'_{j+2}T'),\qquad
+   D'_{j+2}=U_{j+2}(S_\iota\setminus P_N)^{-1}.
+\]
+For this identity, on the part of \(S_\iota\) in \(P_N\) a
+translated last column is integral precisely when the column
+multiplied by \(N\) is integral and its reduction equals the
+translation label. On the complementary part, inverse
+transpose exchanges that condition with the condition on the
+last row. Hence a single residue vector survives for each
+pair of arguments. Its remaining Heisenberg phase is
+\(\psi_N(r_N(D'_{j+2}T')\cdot z)\).
+On the integral coordinates where the original \(N\)-vacuum
+was imposed, all other factors are unchanged.
+
+Use \(L_j[f]\) for the lift with the datum named by \(f\) and
+transported by \((D_j,D_{j+1})\) in the Weil representation.
+For the \(j\)-th edge with base-change character \(\chi_j\)
+define
+\begin{align*}
+  A_j(k)&=\prod_{w\in S_\iota}(\chi_j)_w(\det k_w)
+                           |\det k_w|_w^{-n_j/2},\\
+  B_j(k)&=\prod_{w\in S_\iota}(\chi_j)_w(\det k_w)
+                           |\det k_w|_w^{-n_{j+1}/2}.
+\end{align*}
+The norms \(|\cdot|_w\) in these factors are the normalized
+local absolute values on \(E_w\). The action on named data is
+\(A_j(k)B_j(g)^{-1}f(k^{-1}Tg)\) for \((g,k)\) at these places.
+It follows by conjugating the two displayed named functions
+that the operator of the pair is
+\[
+ B_j(D_j) A_{j+1}(D'_{j+2})\,
+ R'_{j+2}(U_{j+2})\sum_z L_{j+1}[c_z] L_j[b_z].
+\]
+The two unitary characters after the rank shifts have the same
+base change \(\chi_j\), since all \(n_j\) are even. They are
+unramified at \(N\), so the translation law for integral
+invertible matrices has no character factor.
+
+For each \(w\in S_\iota\), a ramified column is in the image of
+\(1-R'_0(u_w)\), where \(u_w\) is an integral scalar unit with
+identity residue on the other components of \(S_\iota\).
+The ramification at \(P_N\) implies this version because a
+central translation on an opposite place is represented by
+its inverse. Central equivariance for the two actions of the
+same unit preserves these images through lifts with
+\(b_e\), where \(e\) is the last basis vector. If \(z=0\) at
+some \(w\), the operator \(L_j[b_z]\) is invariant under the
+unit scalar on the source there, so its contribution
+vanishes on that image. For every remaining \(z\) choose an
+integral invertible change of coordinates taking \(e\) to
+\(z\) modulo \(N\). Its actions between the two lifts cancel
+by the transformation laws of \(b_z,c_z\). Each such term is
+the same as the term for \(z=e\); their number is an integer.
+
+For a residue vector \(y\) whose last coordinate is a unit on
+\(S_\iota\), choose an integral invertible \(k_y\) with last
+row and column both equal to \(y\) modulo \(N\). In each
+residue field one matrix with these data is
+\(y_{\rm last}^{-1}CC^{\mathsf t}\), with \(C\) the identity
+with last column replaced by \(y\). Define
+\[
+   {\mathfrak F}_j=
+      R'_j(U_j)\sum_{y:\ y_{\rm last}\ {\rm unit}}
+              \psi_N(y_{\rm last})R'_j(k_y).
+\]
+The change \(T\mapsto U_{j+1}^{-1}TU_j\) takes the
+last-row indicator to the last-column indicator. Expanding
+\(c_e\) into its last-row residue classes and using this
+identity gives, on the ramified subspace,
+\[
+ R'_{j+1}(U_{j+1})L_j[c_e]
+  ={\mathfrak F}_{j+1}L_j[b_e]
+  =\gamma_j L_j[b_e]{\mathfrak F}_j,\qquad
+ \gamma_j=\frac{A_j(U_{j+1})}{B_j(U_j)}.
+\]
+Group the nonunit terms by the places where the last residue
+is zero. Each such subsum is invariant under the source central
+units at any of those places, and hence vanishes on the ramified
+subspace. In the first identity the
+last column of \(k_y\) gives the required vector, and in the
+second identity its last row does. The operators
+\({\mathfrak F}_j\) commute with the central units. Moreover
+\({\mathfrak F}_0\) preserves \(C\). In fact if a conjugated
+level element fixes the last column modulo \(N\), conjugating
+it by \(U_0^{-1}\) gives an integral matrix preserving the
+last row. Its action permutes the \(y\) with unit last
+coordinate and preserves \(\psi_N(y_{\rm last})\).
+At the other primes all these operators act through the
+original level.
+
+Since \(\det U_{j+1}=\det U_j\) on \(S_\iota\), the common
+character cancels in \(\gamma_j\), and the remaining
+factor is a nonnegative power of \(N\), so
+\(|\iota(\gamma_j)|_N\le1\). For each of the two diagonal
+character factors in a pair the bound is \(N^{2fb}\).
+Indeed the norm-one character contributes at most
+\(N^{2b}\) for each \(v\) by \(w_j(v)\le2b\), and the local
+determinant absolute value to a negative half-rank
+contributes a nonnegative power of \(N\). The iteration
+moves the \(m/2\) operators \({\mathfrak F}_j\) to the initial
+column at a total cost at most \(N^{2mfb}\). Its remaining
+data, at every edge, are named by \(b_e\) and transported
+by the corresponding \((D_j,D_{j+1})\).
+
+The Fourier expansion of the indicator on the finite matrix
+space on \(S_\iota\) has denominator dividing
+\(N^{fn_jn_{j+1}}\). The translations in this expansion have
+possible \(N\)-denominators only on \(\overline{S_\iota}\):
+the additive character of a matrix entry at \(w\) is
+represented by translation on its dual entry at \(\bar w\).
+Let \(C_0=(1+\sqrt{-d})/2\). Take \(a_N=C_0-c\), with \(c\)
+an integer having the same residue as \(C_0\) in the prime
+of \(K\) induced by \(\iota\). The side \(\overline{S_\iota}\)
+lies over that prime. Multiplication by \(a_N\) thus makes
+all the translated entries integral above \(N\). The
+conjugate \(\bar a_N\) is a unit at the induced prime because
+\(\bar C_0-C_0=-\sqrt{-d}\) is a unit there. The ordinary
+integral-jet estimate with parameter \(a_N\) incurs no
+scaling loss, since both \(\bar a_Nd\) and \(\bar\pi_g\)
+are \(\iota\)-units. The datum named by \(b_e\) therefore
+multiplies gauges at \(D_j,D_{j+1}\) by at most \(N^{fb}\).
+The transformed indicators commute with the level actions
+by the last-column condition just proved: both source and
+target reductions fix \(e\), and \(k^{-1}Tg\) maps \(e\)
+to \(e\) precisely when \(T\) does.
+This allows application of the plain class sum to the
+transformed chain. After branching, on a ramified
+\(\phi\) such that \({\mathfrak F}_0^{m/2}\phi\in L(D_0)\),
+we have
+\begin{equation}\label{eq:short-N-gauge}
+   \mathcal G_{Y_m,1}(B_{\vartheta,\Psi}\phi;h)\le N^{3mfb}.
+\end{equation}
+
+\begin{lemma}\label{lem:short-N-index}
+For each \(\iota\colon \C\hookrightarrow\C_N\), the module
+\[
+ M_N=L(1)\cap({\mathfrak F}_0^{m/2})^{-1}L(D_0)
+\]
+admits integral recombination of every finite tuple in \(L(1)\)
+into \(M_N\) with determinant of valuation at most
+\(4mfb\dim C\).
+\end{lemma}
+
+\begin{proof}
+Put \(D=D_0\), and fix \(S\subset S_\iota\). For each double
+coset of \(K_0^X\) choose a representative \(g\) for which
+both \(gDU_0(S)\) and \(U_0(S)gD\) are integral and
+invertible above \(N\). Weak approximation in the rational
+unitary group ensures this: the two open conditions at
+these places hold when \(gD=U_0(S)^{-1}\).
+For \(\phi\in L(DU_0(S))\) all the coordinates of
+\(\phi(g)\) in the fixed Weyl bases are integral. At each
+such representative, make the coordinate with tableau
+\(T\) divisible by \(N^{n_T}\), where \(n_T\) counts its
+boxes with the last letter, summed over the real places.
+Then \(\rho_{\kappa,0}(U_0(S))\phi(g)\) is integral.
+For any \(k\in K_0^X\),
+\[
+    U_0(S)gkD=(U_0(S)gD)(D^{-1}kD)
+\]
+is integral and invertible above \(N\). Thus the resulting
+form belongs to \(L(D)\).
+
+To perform these divisibilities on a finite tuple, use
+integral row operations at each coordinate to leave a single
+entry of least valuation among the entries of the tuple.
+If that entry has valuation less than \(n_T\), multiply
+its row by \(N^{n_T}\) divided by the entry. This costs at most \(n_T\) in determinant
+valuation, and previously imposed divisibilities survive the
+row operations. The total cost is at most
+\(fa\dim C/k\), since each of the \(k\) letters has the same
+sum of exponents over the tableaux by permutation symmetry,
+and the degree at each real place is at most \(a\).
+Taking \(S=S_\iota\cap P_N\) gives the initial comparison
+\(L(1)\to L(D)\).
+
+For any \(\phi\in L(D)\), a term of \({\mathfrak F}_0\phi\)
+at \(g\) is a unit times the value at
+\(gDU_0(S_\iota)k_yD^{-1}\). Its \(D\)-gauge is measured
+at \(gDU_0(S_\iota)k_y\), and the factor \(k_y\) is integral.
+It follows that \({\mathfrak F}_0\phi\in L(DU_0(S_\iota))\).
+Apply the preceding comparison to this tuple of images and
+pull back its recombination matrix, then iterate. The
+matrices in these \(m/2+1\) comparisons have product
+determinant valuation at most
+\((m/2+1)fa\dim C/k\le4mfb\dim C\). All these choices
+concern the original columns and are independent of
+\(\vartheta\) and \(\Psi\).
+\end{proof}
+
+\subsubsection*{Primes outside \(N\)}
+
+By Section~\ref{sec:standard-theta-products}, the integral
+span of the vacua translated by \(t_j\) with \(\delta t_j\)
+integral has integral polynomial derivatives in the scale
+\(\bar\delta d\,c_{\rm jet}\). At a different scale, \(c\) times the basic
+scale, each entry of the Schur matrix gains the factor
+\[
+ \left|\frac{\iota(c)}{\iota(\bar\delta d)}\right|_p^{\,B_j},
+ \qquad B_j=\sum_{v\in\Phi}\sum_{h<n_{j+1}} h\,a_{v,h}.
+\]
+This is because every polynomial in the Schur jet has
+degree \(B_j\); the scalar twists are in the two
+determinant characters. The comparison of gauges follows
+by moving the source and target points above \(p\) into
+integral position by weak approximation, and using the
+stability of the vacuum span under integral isometries.
+For \(p\nmid qN\) the admissible data give \(\delta=\pi_g\).
+The actual scale is \(c=\bar\pi_g\), so for \(p\ne d\) the
+factor is one. This calculation includes the two marked
+primes \(g_0,g_1\), where the factor \(\bar\pi_g\)
+compensates exactly for the allowed translation. Thus at
+all primes other than \(N\) and the nonsplit primes below
+\(x_1\) one can take \(M=L(1)\) with zero determinant cost
+and gauge at most one.
+
+Suppose now \(p<x_1\) is nonsplit. Here \(p\nmid N_1gN\)
+and \(\pi_g\) is a unit, so the data lie in the integral
+span with \(\delta=1\). The nonsplit expansion of Section~\ref{sec:standard-theta-products}
+applies to this span at \(c=\bar\pi_g\).
+In the notation of Appendix~\ref{app:coupled-derivatives},
+the rescaling has valuation
+\[
+ \rho_p=\begin{cases}
+           (p^2-1)^{-1},&p\text{ inert in }K,\\
+           (2(p-1))^{-1},&p=d.
+         \end{cases}
+\]
+The modulus \(\pi\) in Lemma~\ref{lem:coupling}
+has valuation \(\omega_p=(1-\chi_d(p))/2\).
+Write \(V_0\subset\Phi\) for the set of embeddings at
+which a height-one column is to be dealt with
+separately. With \(C\) in \eqref{eq:coupling-cost}
+computed for this \(V_0\), the exponent before
+any charges on particular rows in
+\eqref{eq:schur-derivative-val} is
+\[
+ J_j(p,V_0)=
+   \left(\frac{1}{p-1}-\rho_p\right)B_j
+     -\omega_p C-fn_{j+1}^3(1+\lfloor\log_p B_j\rfloor).
+\]
+Put \(\lambda_p=c_p/3\), and let \(\mathcal D_p(V_0)\)
+be the sum of \(a/p^e\) over \(v,v'=[-p^e]v\)
+both in \(A\setminus V_0\), with \(e\ge1\) odd or
+\(p=d\). Then
+\begin{equation}\label{eq:short-jet-gain}
+ J_j(p,V_0)\ \ge\
+ \frac{G_p}{m}-\mathcal D_p(V_0)
+   +\omega_p |A\cap V_0|\frac{a}{x_1}
+   -\frac{fa(\log b)^2}{mp}.
+\end{equation}
+
+For the proof, write \(A_v=a\mathbf{1}_{v\in A}\),
+\(A_v^\circ=A_v\mathbf{1}_{v\notin V_0}\), and \(R_v,L_v\)
+for the number of columns and their total number of boxes
+at heights \(2\le h<n_{j+1}\), with the full-height determinant
+columns omitted. Their bounds from the displayed
+weights are \(R_v\le w(v)+x^{60}\) and
+\(kw(v)\le L_v\le kw(v)+x^{60}\). Only the columns of
+height \(k\) contribute to the \(kw(v)\) term, and the
+difference due to the rounded weight and all the higher
+columns is at most \(x^{60}\). The first term of \(J_j\)
+is exactly \(\omega_p\sum_{e\ {\rm live},\,v}(A_v+L_v)/p^e\).
+Here \(e\) is positive, odd if \(p\) is inert. The factor follows
+by summing the corresponding geometric series. The pairing in \(C\)
+uses these exponents up to \(p^e\le B_j\), together with \(e=0\)
+when \(p=d\). Subtracting its cost for \(v'=[-p^e]v\)
+at a live \(e\) leaves
+\[
+ \frac{A_v}{p^e}
+  -\min\!\left(\frac{A_v^\circ}{p^e},R_{v'}+A_{v'}^\circ\right)
+  +\left(\frac{L_v}{p^e}-L_{v'}\right)_+
+  -\frac{R_v}{p^e}.
+\]
+The positive part of the \(L\)-term is at least
+\(k(w(v)/p^e-w(v'))_+-x^{60}\).
+If \(v\in A\setminus V_0\) and \(v'\notin A\setminus V_0\),
+the first two terms are at least
+\((a/p^e-w(v'))_+-x^{60}\). If \(v,v'\in A\setminus V_0\)
+we can retain this positive part minus \(a/p^e\).
+For \(v\in A\cap V_0\) the two terms give \(a/p^e\);
+at \(e=1\) this is at least the positive part plus \(a/x_1\).
+For \(v\notin A\) the terms are zero.
+
+All the displayed errors are bounded per \(v,e\) by
+\(4a/(mp)\) for large \(x\), since
+\(R_v/p^e\le (a/x+x^{60})/p\) and \(p<x_1\).
+For \(p=d\), there is also the term \(e=0\) in the
+pairing cost. At \(v'=[-1]v\) the two places cannot both
+belong to \(A\), nor both to \(B\), because their classes
+modulo \(q_0\) are opposite. Hence the cost there is bounded
+by \(R_{v'}+R_v+ka/x_1+x^{60}\le4a/(mp)\).
+When \(e>\lfloor\log_p B_j\rfloor\) there is no cost, and the
+desired positive parts are bounded by the full geometric
+term. Finally \(n_{j+1}^3\le a/(mp)\) and \(B_j\le b^2\)
+for large \(x\). The sum of the \(4a/(mp)\) errors and
+the digit-sum term is at most \(fa(\log b)^2/(mp)\).
+The positive parts sum to \(G_p/m\) by definition.
+The collision term can be bounded by \(\mathcal D_p(V_0)\)
+because \(\omega_p\le1\). This proves
+\eqref{eq:short-jet-gain}.
+
+Let \(r_p\) be the least integer with \(m\le p^{r_p}\),
+and \(o_p=\ord_{(\Z/q_0\Z)^\times}(-p)\). Consider first
+the primes that do not satisfy all four conditions
+\begin{equation}\label{eq:short-mark-conditions}
+  p\text{ inert},\qquad p\not\equiv\pm1\bmod m,\qquad
+  o_p\text{ odd},\qquad o_p\le r_p.
+\end{equation}
+At \(p=d\) there are no collisions. Indeed
+\(d^2\equiv1\bmod q_0\), and neither \(1\) nor \(d\) is
+\(-1\bmod q_0\). At an inert prime, a collision requires
+\(o_p\mid e\) with \(e\) odd. Thus if \(p\not\equiv\pm1\bmod m\)
+the first possible collision has \(e\ge r_p+1\), and its
+geometric tail gives \(m\mathcal D_p(\varnothing)\le2fa/p\).
+For \(p\equiv\pm1\bmod m\), one can instead sum from \(e=1\)
+and get \(2mfa/p\). In either case
+\(m\mathcal D_p(\varnothing)\le\lambda_p\).
+Equation~\eqref{eq:short-jet-gain} and the plain class
+sum therefore give gauge at most \(p^{2\lambda_p-G_p}\)
+on all of \(L(1)\). For every small nonsplit prime,
+even when \eqref{eq:short-mark-conditions} holds, the same
+argument after multiplying the column by \(p^{s_p}\),
+where \(s_p=\lceil2mfa/p\rceil\), gives gauge at most
+\(p^{\lambda_p-G_p}\) on \(p^{s_p}L(1)\).
+
+\subsubsection*{Transfer at the remaining inert primes}
+
+Assume \eqref{eq:short-mark-conditions}. Let \(\Lambda\)
+contain one induced prime from each conjugate pair encountered
+by \(A\), and \(V_0=\{v:w_v\in\Lambda\}\). The Frobenius on
+\(E=K(\zeta_{N_1})\) acts by conjugation on \(K\) and by \(p\)
+on the roots of unity. Thus \([-p]\) sends each \(w_v\) to
+\(\bar w_v\). The two primes are distinct: if complex
+conjugation were in that decomposition group, it would be
+an odd Frobenius power since \(p\) is inert in \(K\).
+The same odd power of \(-p\) would then be \(1\bmod N_1\),
+which would imply \(p\equiv-1\bmod m\) since the unit group
+modulo \(m\) is a \(2\)-group.
+Every orbit of \([-p]\) meeting \(A\) is
+disjoint from \(B\), since its image modulo \(q_0\)
+has odd order. A collision exchanges the two half-sets,
+so \(\mathcal D_p(V_0)=0\). The conjugation pairing of
+embeddings also preserves \(w_{j+1}(v)\) on these orbits.
+For \(w\in\Lambda\) put \(A_w=a\#\{v\in A:w_v=w\}\).
+
+Let \(T_{w,i}\) denote the unnormalized sum over the basic
+spherical double coset with \(i\) diagonal entries \(p\)
+at \(w\), and the inverse-transpose entries at \(\bar w\).
+At a place \(w\in\Lambda\), and on any supported datum
+in the seesaw sum, the finite vector there lies in the vacuum line, since
+the translations at \(w,\bar w\) are integral. Both
+determinant characters are unramified. The local residue
+cardinality is \(Q_w=p^{2h_w}\), where \(h_w\le f\).
+For every edge the spherical polynomial is
+\[
+    P_j(X)=\sum_{i=0}^{n_j}(-X)^iQ_w^{\binom i2}T_{w,i}.
+\]
+Its action passes through the \(j\)-th lift from rank
+\(n_j\) to \(n_{j+1}\) with input \(Q_w^{(t+1)/2}X\)
+and the extra factor
+\[
+    \prod_{k'=0}^{t}(1-Q_w^{k'+n_j/2}\chi_j(p_w)X),
+\]
+where \(p_w\) is a uniformizer and \(\chi_j\) is the common
+base-change character. Indeed the right cosets in each
+double coset are indexed by subspaces of the residue
+space. At a matrix of rank \(d'\), the integrality
+condition restricts them to subspaces of an annihilator
+of dimension \(n_j-d'\) or \(n_{j+1}-d'\) on the two
+sides. Their coefficients sum to the corresponding
+\(q\)-binomial product. Factoring the latter product
+for rank \(n_{j+1}-d'\) into its first \(t+1\) factors
+and the shifted rank \(n_j-d'\) product gives the formula.
+The Weil determinant factors are precisely
+\(Q_w^{n_j/2}\chi_j(p_w)\) on the target side and
+\(Q_w^{n_{j+1}/2}\chi_j(p_w)\) on the source side.
+The two counts therefore compare the same named
+functions, which proves the identity of lifts by
+equivariance. The operator on the source is at \(w\)
+in this bilinear identity, since it has been moved
+across the pairing.
+
+Choose the variable on the final group of an initial
+chain of \(j+1\) arrows to be \(-U\).
+On \(X_i\) use \(-U p^{h_w(n_{j+1}-n_i)}\).
+With these variables the product of extra factors has
+constant coefficient one and integral coefficients
+at \(\iota\). Indeed
+\(\chi_i(p_w)\) is a \(p\)-adic unit by the balanced
+weights on the two halves of the orbit. Multiply by
+the inverse product as a power series and take the
+coefficient of \(U^{r_p}\). If \(C_{j+1}\) is that
+initial chain, the resulting relation is
+\[
+ \sum_{i\le r_p}c_i T_{w,i}C_{j+1}
+          =p^{\delta_p}C_{j+1}T_{w,r_p},
+       \qquad \delta_p=r_pf(n_m+r_p),
+       \qquad c_i\in\OO_\iota .
+\]
+Here the coefficient of \(T_{w,r_p}\) before rescaling
+is \(p^{h_w r_p(n_{j+1}-n_0)}
+Q_w^{\binom{r_p}{\,2\,}}\), which divides
+\(p^{\delta_p}\). This explains integrality of the
+coefficients and shows they are independent of the
+vacuum translate in the supported tuple.
+
+We now estimate the moved kernels. On the chosen component
+at \(w\), an element of one of the double cosets in the last
+sum has integral left and right factors around a diagonal
+with entries \(p\) on a subset \(I_w\) of size at most
+\(r_p\). In the conjugate component the corresponding
+diagonal entries are \(p^{-1}\). In the Weyl action used to
+transport the target Schur matrix, the diagonal appears
+with exponents
+\[
+ u_{v,b}=\mathbf{1}_{\bar w_v\in\Lambda,\ b\in I_{\bar w_v}}
+              -\mathbf{1}_{ w_v\in\Lambda,\ b\in I_{w_v}} .
+\]
+The sign is determined by the embedding \(\iota\circ\bar v\)
+and by moving the diagonal from the finite argument to the
+value of the kernel. Its determinant-weight contribution
+cancels after summation over \(v\), as substitution
+\(v\mapsto[-p]v\) exchanges the two prime halves with
+equal weight \(e_{j+1}(v)\).
+
+In the paired jet estimate assign the charge one to a row
+\(b\) of a column of height one at \(v\in V_0\) if
+\(b\notin I_{w_v}\), and to all rows \(b\in I_{\bar w_v}\)
+at \(v\) with \(\bar w_v\in\Lambda\). Assign zero to the other
+rows. Every height pair exempted in Appendix~
+\ref{app:coupled-derivatives} has a charged end, since
+an odd Frobenius exponent exchanges the halves.
+Subtract the Weyl diagonal exponent \(u_{v,b}\) from
+the charge. The net cost is one on each height-one
+box at \(v\in V_0\), at most \(r_p\) on each
+remaining column at those places, and zero on the
+other half. For the second bound, the rows in a
+column of a tableau are distinct. The gauge
+of the \(j\)-th moved kernel is consequently at most
+\[
+       p^{\,\sum_{w\in\Lambda}A_w
+            +r_p\sum_{v\in V_0}R_v-J_j(p,V_0)}.
+\]
+The integral factors of the double cosets preserve the
+vacuum span, so the estimate holds for the whole translated
+kernel.
+
+Put \(Y=\prod_{w\in\Lambda}p^{A_w}T_{w,r_p}\) on \(C\).
+The operator \(p^{A_w}T_{w,r_p}\) takes \(L(1)\) into
+itself: at an initial tableau the only possible negative
+diagonal valuation comes from the embeddings \(v\in A\)
+with \(w_v=w\), at cost at most \(a\) each.
+The transfer replaces a source \(p^{A_w}T_{w,r_p}\)
+by a sum of target cosets with coefficients
+\(p^{A_w-\delta_p}c_i\). At that prime the factor \(p^{A_w}\)
+in the kernel bound is thus replaced by \(p^{\delta_p}\).
+At each arrow these target operations commute with the
+two level actions on the span of the original data.
+This follows by permuting the right cosets using
+sphericity at the selected places and by commutation
+with the source action. Applying the transfers
+successively, the modified chain of \(m\) lifts is the
+original chain on \(Y^m\phi\). We may still use the plain
+class sum.
+
+In the sum of the local exponents one has, for each edge,
+\[
+ |\Lambda|\delta_p+r_p\sum_{v\in V_0}R_v
+     \le \frac{\lambda_p}{m}
+                     +|A\cap V_0|\frac{a}{x_1}.
+\]
+In fact \(w(v)=a/x_1\) on the relevant orbits.
+For \(p\le m\), \(r_p(a/x_1+x^{60})\le a/(mp)\).
+For \(p>m\), \(r_p=1=o_p\), so every such \(v\) belongs
+to \(A\) and only \(x^{60}\le a/(mp)\) is lost after
+subtracting \(a/x_1\). The contribution
+\(|\Lambda|\delta_p\) is at most \(fa/(mp)\) by the
+scale bounds. Summing \eqref{eq:short-jet-gain} with
+\(\omega_p=1\) and \(\mathcal D_p(V_0)=0\) now gives
+gauge at most \(p^{2\lambda_p-G_p}\) on \(Y^mL(1)\).
+
+To specify the elementary divisors needed on the original
+columns, choose class representatives \(g_c\) integral above
+\(p\). The trivial stabilizers identify \(L(1)\) with the
+product of the integral Weyl coordinates at the \(g_c\)'s.
+Fix \(w\in\Lambda\), put \(O_w=\OO_{E_w}\), and write
+\(D_w=\diag(pI_{r_p},I_{k-r_p})\).
+The right \( \mathrm{GL}_k(O_w)\)-cosets of its double coset
+are represented by \(\gamma D_w\), where \(\gamma\) ranges
+over \(\mathrm{GL}_k(O_w)/\mathcal P_w\) and
+\[
+   \mathcal P_w=\mathrm{GL}_k(O_w)\cap
+                    D_w \mathrm{GL}_k(O_w)D_w^{-1}.
+\]
+For each class \(c\) and coset \(\gamma\), take the point
+obtained from \(g_c\) by replacing its \(w\)-component
+by \(\gamma D_w\) and the conjugate component by its
+inverse transpose. Express this point as
+\(\xi_e g_{c(e)}k_e\), with \(e=(c,\gamma)\),
+rational \(\xi_e\), and \(k_e\in K_0^X\). Then
+\[
+       (\xi_e)_w=\gamma D_w G_e
+                 \quad\text{with }G_e\in\mathrm{GL}_k(O_w).
+\]
+The correspondence \(e\mapsto(c(e),G_e^{\mathsf t}\mathcal P_w)\)
+is injective. If two images coincide,
+\(G_e G_{e'}^{-1}\in\mathcal P_w^{\mathsf t}\), and
+\(D_w G_e G_{e'}^{-1}D_w^{-1}\) is integral invertible.
+Thus \(\xi_e\xi_{e'}^{-1}\) is integral above \(w\)
+and \(\bar w\). Off this pair its modification by the two
+class representatives belongs to \(K_0^X\) by the displayed
+decompositions. Both classes are therefore the same, and their
+trivial stabilizers give \(\xi_e=\xi_{e'}\). It follows that
+the two \(\gamma\)'s agree modulo \(\mathcal P_w\).
+The correspondence is bijective by counting.
+
+For a top \(v\) inducing \(w\), the tops inducing \(w\)
+or \(\bar w\) form the cyclic sequence
+\(([-p]^{o_p})^u v\). Its period is a multiple of \(m\).
+In fact the order of \(-p\) modulo \(N_1\) is even. For an
+even exponent \(s'\) with \((-p)^{s'}\equiv1\bmod N_1\),
+the valuation of \((-p)^{s'}-1\) at \(2\) is
+\(v_2(p-1)+v_2(p+1)+v_2(s')-1\). The first two terms
+have sum less than \(2\log_2 m\), while \(2^{22\log_2 m}\)
+divides \(N_1\). Hence \(m\mid s'\), and division by \(o_p\)
+preserves this divisibility. Consecutive terms induce
+conjugate primes. For the successive embeddings at \(w\)
+use \(v\) on the side inducing \(w\) and the conjugate
+embedding on the other side. Their reductions successively
+differ by \(p^{o_p}\)-Frobenius. The residue field size is
+\(p^{\ord_{(\Z/N_1\Z)^\times}(-p)}\), since the decomposition
+group of \(p\) on \(K(\zeta_{N_1})\) is generated by
+\((\text{conjugation},p)\) and its order is even.
+
+In these cyclic factors put \(\rho_{\rm cyc}(G)\) for the tensor
+of the degree-\(a\) symmetric-power matrices, with \(G\)
+on the side inducing \(w\) and \(G^{-\mathsf t}\) on the
+opposite side, each read in the just specified embedding.
+For a monomial in these symmetric powers, let \(d_{\rm mon}\)
+be its total degree in the last \(k-r_p\) coordinates on the
+first side and the first \(r_p\) on the opposite side.
+On \(L(1)\) the block from \(c(e)\) to \(c\) of the operator
+\(H_w=p^{A_w}T_{w,r_p}\) contributed by \(e\) is
+\begin{equation}\label{eq:short-marked-matrix}
+ U_e\otimes
+ \left(\rho_{\rm cyc}(G_e^{-1})\,
+          \diag(p^{d_{\rm mon}})\,
+          \rho_{\rm cyc}(\gamma^{-1})\right)^{\mathsf t},
+ \qquad U_e\in\mathrm{GL}(\OO_\iota).
+\end{equation}
+Indeed the action on monomial evaluation coordinates
+is the transpose of the symmetric-power action on
+monomial polynomials with the input matrix transposed.
+In the first half the evaluated matrix is the inverse
+transpose of \(\gamma D_wG_e\). After the transpose in
+the polynomial action, \(p^a\) replaces \(D_w^{-1}\) by
+\(pD_w^{-1}\). In the other half the evaluated matrix is
+\(\gamma D_wG_e\), and after transpose it gives
+\(G_e^{\mathsf t}D_w\gamma^{\mathsf t}\).
+These are exactly the two diagonal degrees in the
+formula. At every embedding outside the pair the
+rational matrix is integral invertible, giving \(U_e\).
+This computes the finite matrix on the transported
+Weyl lattices of the original class representatives.
+
+\subsubsection*{Elementary divisors}
+
+Let \(\nu\) be the length of the cyclic sequence of tops above
+\(w,\bar w\), and put \(P=p^{o_p}\). Thus
+\[
+ \nu=\frac{\ord_{(\Z/N_1\Z)^\times}(-p)}{o_p},
+ \qquad Q=P^\nu,\qquad l=\nu/2,\qquad r'=r_p.
+\]
+In this proof \(Q\) is the residue cardinality at \(w\).
+We number coordinates from \(0\) to \(k-1\), and letters by
+\(\Z/\nu\Z\), starting on the side inducing \(w\). Write
+\(V\) for the polynomials of degree \(a\) in each letter, with
+the monomial basis. Let \(\rho=\rho_{\rm cyc}\) act on these
+polynomials. Write \(\iota_s\) for the embeddings of \(O_w\)
+in these factors, before the alternating inverse transpose.
+Make the calculation over the valuation ring \(\OO_p=\OO_{\C_p}\)
+and write \(L_p\) for the scalar extension of \(L(1)\). For an
+integral endomorphism \(T\) of a rank-\(d\) lattice put
+\[
+     \delta_s(T)=v_p\bigl(I_d([T\mid p^s I])\bigr),
+\]
+the minimum valuation of a maximal minor. This equals the
+determinant valuation of \(T L_p+p^s L_p\) and is unchanged under
+scalar extension, since the finitely many minors lie in the
+original ring. A full sublattice of this image gives an upper
+bound by Cauchy--Binet. A minimizing selection of columns
+realizes the bound on \(L(1)\). For integral square \(B,D\) of
+full rank,
+\[
+           \delta_s(BTD)\le\delta_s(T)+v_p(\det B)+v_p(\det D).
+\]
+Indeed write \(D=U\diag(t_i)V\) in Smith form. Right
+multiplication by \(U\) leaves the ideal of maximal minors
+unchanged. In a minimizing selection of columns of
+\([TU\mid p^s I]\), the selected columns of \(TU\) acquire
+factors \(t_i\), costing at most \(v_p(\det D)\), while \(V\)
+preserves the image. Left multiplication of the selection by
+\(B\) adds \(v_p(\det B)\) and keeps the congruence columns in
+\(p^s L_p\).
+
+The local embeddings \(\iota_s\) satisfy
+\(\iota_{s+1}(z)\equiv\iota_s(z)^P\bmod p\).
+Indeed \(O_w\) is unramified, and its embeddings into the
+maximal unramified subring agree modulo \(p\) as indicated
+by the residue Frobenius. Fix \(\omega\) with \(\omega^2=p\)
+and write \(v_\omega=2v_p\).
+
+The index estimate uses the depth of a monomial, as in
+\eqref{eq:short-marked-matrix}, and a second weight that
+detects nearly interlacing exponents. For two coordinates
+\(b,b'\), denote by \(u_s\) the variable \(b'\) in an even
+letter and \(b\) in an odd letter, and by \(\bar u_s\) the
+other variable. The excess at \(i\) for these coordinates is
+\begin{equation}\label{eq:short-smith-excess}
+ E_i(\alpha;b,b')=\frac1Q\sum_s
+ \bigl(P^{1+[s-1-i]_\nu}\alpha_{u_s}
+                  -P^{[s-i]_\nu}\alpha_{\bar u_s}\bigr).
+\end{equation}
+Here \([\,\cdot\,]_\nu\) is the least nonnegative residue.
+When the pair is \(r'-1,r'\), write \(E_i(\alpha)\). If \(I\)
+is an ideal of \(\OO_p\), let \(W_y(I)\) consist of polynomials
+whose coefficients at excess \(>y\) at any letter belong to
+\(I\) in every frame of the block diagonal group with blocks
+\(r'\), \(k-r'\). Over the residue field write \(W_y\) for
+the same space with these coefficients zero. Write \(V_d\)
+over that field for polynomials supported in depth at least
+\(d\) in every \(\mathrm{GL}_k(O_w)\)-frame.
+
+\paragraph{The least term in varying frames.}
+Let \(\lambda(z)\) be real weights on the variables, with
+\(\lambda(u_s)-\lambda(\bar u_s)\in[2/5,8/5]\). Suppose
+\(f_\alpha X^\alpha\) is a term of least valuation plus weight
+among all translates of \(f\) by a group containing the swaps
+and transvections of the pair \(b,b'\). Then
+\(E_i(\alpha;b,b')\le0\) for each \(i\). The assertion includes
+the residue-field case with trivial valuation.
+
+To see this, fix \(i\), set \(x_s=\bar u_s\), \(y_s=u_s\),
+\(d_s=P^{[s-i]_\nu}\), and put \(e_i=Q\), \(e_s=d_s\) for
+\(s\ne i\). Set \(\tau=(\lambda(y_i)-\lambda(x_i))/Q\)
+and \(\epsilon_s=-1\) when \(s\) and \(i\) have the same
+parity, \(+1\) otherwise. In a polynomial with an extra
+variable \(T\), use the substitution
+\[
+ \begin{array}{ll}
+ x_i\mapsto X_iT^Q,\quad y_i\mapsto X_i,\\
+ x_s\mapsto X_sT^{Qd_s}-\epsilon_s Y_s T^{d_s},\quad
+ y_s\mapsto Y_s-\epsilon_s X_s &(s\ne i).
+ \end{array}
+\]
+The other variables are unchanged. Denote by \(F(T)\) the
+coefficient of the monomial obtained from \(\alpha\) by
+merging \(y_i\) into \(x_i\). We may scale \(f\) to have
+integral coefficients. Work modulo the ideal of elements
+of valuation strictly larger than \(v_\omega(f_\alpha)\).
+
+First give \(T\) weight \(-\tau\), \(X_s\) weight
+\(\lambda(x_s)+Qd_s\tau\) and \(Y_s\) weight \(\lambda(y_s)\).
+The uncorrected terms of the substitution have the original
+weights. Each correction has strictly larger weight: for
+\(s\ne i\), \(d_s\ge P\ge5\) and \(d_s/Q\le1/P\) give
+\(\lambda(x_s)+Qd_s\tau>\lambda(y_s)\) and
+\(\lambda(y_s)-d_s\tau>\lambda(x_s)\).
+Consequently \(F\) has degree at most
+\(D=Q\sum_s d_s\alpha_{x_s}\) modulo the ideal.
+Its degree \(D\) coefficient is \(f_\alpha\) there, because
+the merged monomial and the exponent \(D\) recover the two
+original exponents at \(i\). This coefficient is nonzero.
+
+For \(z\in O_w\) the swap followed, in the matrix product,
+by the transvection with parameter \(-z\) at an even \(i\)
+and \(z\) at an odd \(i\) acts by
+\(x_s\mapsto y_s,\ y_s\mapsto x_s+\epsilon_s\iota_s(z)y_s\).
+Apply the displayed substitution after this action to the
+inverse translate of \(f\), and replace \(T\) by
+\(T+\iota_i(z)\). Give \(T\) weight \(+\tau\), \(X_s\) weight
+\(\lambda(x_s)\) and \(Y_s\) weight \(\lambda(y_s)-e_s\tau\).
+The merged variable still has the same weight on both
+original letters \(x_i,y_i\). At \(i\), the image of \(y_i\)
+is \(X_i((T+\iota_i(z))^Q-\iota_i(z))\), congruent to
+\(X_iT^Q\bmod p\). At \(s\ne i\), the image of \(y_s\) is
+\[
+ X_s((T+\iota_i(z))^{Qd_s}-\iota_s(z))
+ +\epsilon_s Y_s(\iota_s(z)-(T+\iota_i(z))^{d_s}).
+\]
+Modulo \(p\) its two terms have weights
+\(\lambda(x_s)+Qd_s\tau\) and \(\lambda(y_s)\);
+the errors carry an extra valuation \(2\) and have weight
+plus valuation at least \(\lambda(y_s)\), since
+\(\lambda(y_s)-\lambda(x_s)\le 8/5\) and \(d_s\tau\le8/(5P)\).
+The images of \(x_s\) have weight at least \(\lambda(x_s)\)
+by the same inequalities. The minimum hypothesis on the
+inverse translate now forces every Taylor coefficient of
+\(F(T+\iota_i(z))\) below degree \(\sum_s e_s\alpha_{y_s}\)
+into the chosen ideal. The \(Q\) different residue classes
+of \(z\) give pairwise coprime monic linear factors, since
+their differences are units. The product of their indicated
+powers divides \(F\) in the quotient ring. Comparison with
+\(D\) gives \eqref{eq:short-smith-excess} with excess at most zero.
+
+\paragraph{Saturation and depth.}
+For a matrix \(T\colon L\to L'\) over a valuation ring \(R\) with maximal
+ideal \(\mathfrak m\), let bars denote reduction. For a nonzero
+scalar \(\tau\) put
+\[
+ S_\tau(T)=\overline{\tau^{-1}T(L)\cap L'},\qquad
+ F_\tau(T)=\overline{\{u\in L:Tu\in\tau\mathfrak m L'\}} .
+\]
+Then \(\dim S_\tau(T)+\dim F_\tau(T)=\rank L\). In Smith
+bases a nonzero diagonal entry \(t_i\) with
+\(v_p(t_i)\le v_p(\tau)\) contributes one to \(S_\tau\);
+every other source direction contributes one to \(F_\tau\).
+The same reduction shows that the saturation
+\(T(L\otimes\operatorname{Frac}(R))\cap L'\) is a direct summand. Smith bases for
+a finite matrix over a valuation ring exist by choosing an
+entry of least valuation and clearing its row and column.
+
+Consider a stack \(A\) with blocks \(D_\omega\rho(g_e)\) from
+the indicated source class to the \(e\)-th edge, where
+\(D_\omega=\diag(\omega^{d_{\rm mon}})\). Assume that
+\((c(e),g_e^{-1}\mathcal P_w)\) runs over all classes and
+parahoric cosets. Multiplication on the left of \(g_e\) by
+the parahoric does not change divisibility of an entire
+block. Indeed \(D_\omega\rho(h)D_\omega^{-1}\) is integral
+invertible for \(h\in\mathcal P_w\): at the variable level a
+negative depth difference forces the entry to be divisible
+by \(p=\omega^2\), also for the odd inverse transpose.
+Thus if the stack on a column is divisible by a scalar,
+the same holds for \(D_\omega\rho(g)\) in every class and
+every frame \(g\).
+
+Use the saturation to write \(A=Q_1D_1\), with \(Q_1\) left
+invertible and \(D_1\) square. By coverage
+\(F_{\omega^d}(A)\subset\prod_{\rm classes} V_{d+1}\): a
+coefficient of depth at most \(d\) is in \(\mathfrak m\)
+in every frame. The frame \(g=1\) bounds all pivot valuations
+\(v_\omega(t_i)\) by \(M=\nu a\). Since
+\(v_\omega(t_i)\le\sum_{0\le d<M}\mathbf1_{v_\omega(t_i)>d}\),
+\[
+ v_\omega(\det D_1)
+    \le |\{\text{source classes}\}|\sum_{0\le d<M}\dim V_d .
+\]
+The primitive factor \(Q_1\) has image in \(W_{2c}((\omega^c))\)
+in every block for every integer \(c\ge0\). In fact any
+vector in its image is \(AF\) for a fraction-field column
+\(F\). For each source component, the minimum of valuation
+plus depth minus \(E_i/2\) over all its frames is attained,
+since the finite set of coefficient functions is continuous
+on the compact group \(\mathrm{GL}_k(O_w)\). If that component
+is zero there is nothing to show. The two variables of the
+distinguished root differ in this weight by a number in
+\([2/5,8/5]\), since the first has depth one and the second
+depth zero. The least-term assertion, applied using all
+frames, implies nonpositive excess at the minimum. But
+valuation plus depth is always nonnegative for \(F\), by
+integrality of \(AF\) and the coset coverage. The minimum
+is therefore nonnegative. This proves divisibility by
+\(\omega^c\) for excess \(>2c\), including after Levi
+translation of a block because that translation commutes
+with \(D_\omega\).
+
+\paragraph{An integral approximation to the pairing.}
+Let \(c_0=(k+k^2)o_p\nu^2\), \(c=2c_0+2\), and suppose
+\[
+ \nu a k(l+2)+a+k<P^l,\qquad y\ge6c+2 .
+\]
+There is an integral diagonal matrix \(B_0\) with \(B_0
+\rho(g^{\mathsf t})=\rho(g)^{\mathsf t}B_0\), and an integral
+matrix \(Z\) such that
+\begin{equation}\label{eq:short-smith-pairing}
+ ZV\subset W_y((\omega^c)),\qquad
+ u^{\mathsf t}B_0 Z F\equiv p^{c_0}u^{\mathsf t} F\bmod\omega^c
+       \quad(u\in W_{y-4c-2}((\omega^c))).
+\end{equation}
+Here \(V\) in the containment denotes the monomial lattice
+over \(\OO_p\). The diagonal entries of \(B_0\) are
+\(\prod_s p^{k o_p\nu}/\binom{a}{\alpha_s}\). They and the
+entries of \(B_1=p^{k o_p\nu^2}B_0^{-1}\) are integral.
+For a multinomial of degree \(D<Q\) in \(v\) variables its
+\(p\)-valuation is at most \(v o_p\nu\), by the digit-sum
+formula for the valuation of factorials. The transpose
+identity is the monomial pairing with diagonal entries
+\(\prod_s 1/\binom{a}{\alpha_s}\), as follows by
+symmetrizing tensor powers of the coordinate pairing.
+
+Give \(X_{j,bc}\) row weight \(\lambda_b\) and column
+weight \(\lambda_c\), with
+\(\lambda_b=(\mathbf1_{b=r'}-\mathbf1_{b=r'-1})/P^l\).
+For either all row weights or those \(>y-2c-1\), we
+construct a Levi-conjugation invariant functional on
+polynomials in \(X_j\) of degree \(D_*\) or less, where
+\(D_*=\nu a k(l+2)P^l\). It kills unequal row and column
+weights, equals \(p^{k^2o_p\nu}\) times evaluation at \(1\)
+on the selected weights, and is a sum of Levi conjugates
+of functionals supported on the selected weights.
+
+In degree \(d_0\) take the \(d_0\)-fold tensor power of the
+block diagonal part of \(X_j^{\mathsf t}\). Its coefficient
+matrices are in the span of evaluations at Levi elements.
+Indeed a homogeneous polynomial annihilated by all
+invertible block-matrix evaluations can be multiplied by
+the block determinant. Its degree is \(\le D_*+k<Q\), so
+finite-field interpolation makes it zero. Lifting gives the
+span integrally by Nakayama. Off-block coefficients are zero.
+The lattice \(N_0\) generated by Levi translates of elementary
+tensors of selected input weights is finitely generated by
+this evaluation span and free by Smith reduction. Every
+coefficient matrix preserves it. Multiply the coefficient
+matrix of \(X_j^\gamma\) by
+\(p^{k^2o_p\nu}/\binom{d_0}{\gamma}\) and take its trace on
+\(N_0\). The scalar is integral by the multinomial bound.
+Covariance follows on pure powers \((\tr(AX_j))^{d_0}\),
+which give the scaled tensor power of the block part of \(A\)
+and span in characteristic zero. For unequal weights the
+matrix maps one weight space into a different one, and its
+square is zero. At a selected weight its trace is the full
+trace, because it kills the complementary input spaces.
+This is the scaled evaluation at \(1\). Express a basis of
+\(N_0\) in translates of selected elementary tensors to write
+the trace as the indicated sum of conjugate functionals.
+
+Form a matrix \(\mathcal F\) on \(V\) using the independent
+generic matrices \(X_j\). In letter \(s\) take the
+degree-\(a\) symmetric power of the following matrix.
+Its row \(b\) is the row of the product
+\[
+  X_{s-h+1}^{[P^{h-1}]}\cdots X_{s-1}^{[P]}X_s,\qquad
+     h=l+\mathbf1_{(b,s)\text{ deep}},
+\]
+on the even side; on the odd side it is the corresponding
+row of the transposed adjugate of that product. Brackets
+indicate entrywise powers. Take the tensor product over
+letters. Its degree in each \(X_j\) is at most \(D_*\).
+For a Levi element \(g\), substitute
+\(\iota_j(g)^{-1}X_j\iota_j(g)\) in \(\mathcal F\) and
+conjugate the resulting operator by \(\rho(g)\). The
+result, \(\mathcal F^g\), is given by the same products,
+with the \(d\)-th factor at \(s\) now
+\[
+ \iota_s(g)
+  \bigl(\iota_{s-d}(g)^{-1}X_{s-d}\iota_{s-d}(g)\bigr)^{[P^d]}
+ \iota_s(g)^{-1}.
+\]
+The conjugations commute with the two row lengths because
+\(g\) is block diagonal; for odd letters use the conjugation
+identity for the transposed adjugate. Each new factor is
+congruent to the original one modulo \(p\).
+
+For a monomial \(\gamma\) of the matrix variables, assume its
+two weights agree in all \(X_j\) except possibly \(X_i\).
+In row \(\alpha\) of \(\mathcal F^g\), its coefficient is
+divisible by \(\omega^c\) whenever
+\begin{equation}\label{eq:short-smith-gap}
+ \left|E_{i+l}(\alpha)-\operatorname{row}_i(\gamma)\right|
+                         >2c+1.
+\end{equation}
+For the calculation let \(\eta\) be the sign of the
+difference and put \(A_d(b)=\eta\lambda_b P^d/(2Q)\).
+Give \(X_{j,bc}\) weight \(A_\nu(b)\) for \(j=i\), and
+\(A_{[j-i]_\nu}(b)-A_{[j-i]_\nu}(c)\) otherwise.
+Put \(\alpha_{s,d}(b)=A_{d+[s-d-i]_\nu}(b)\) and
+\(u_0=(2P^l)^{-1}\). The weight plus valuation of each
+term of the factor in position \(b,c\), \(d\le l\),
+is at least \(\alpha_{s,d+1}(b)-\alpha_{s,d}(c)-u_0\).
+For the original term this follows by canceling the
+cyclic indices, with the discrepancy at \(s-d=i\)
+bounded by \(|A_d(c)|\le u_0\). In the error modulo
+\(p\), each variable weight has absolute value at most
+\(1/P^d\), the degree is \(P^d\), and its coefficient
+has valuation at least \(2\). Thus the sum of weight and
+valuation is at least \(1\), which suffices since
+\(|\alpha_{s,d+1}(b)|,|\alpha_{s,d}(c)|\le1/2\).
+The matrix products telescope. Since \(\sum_b
+\alpha_{s,d}(b)=0\), the odd cofactors contribute the
+negative of the omitted row weight, with error at most
+\(k(l+2)u_0\) per entry. The symmetric powers then have
+row weight at least \(\eta E_{i+l}(\alpha)/2-\nu a
+k(l+2)u_0\), using the two lengths \(l\) and \(l+1\).
+The weight of \(\gamma\) is
+\(\eta\operatorname{row}_i(\gamma)/2\) because the other
+row and column weights cancel. As the error is \(<1/2\),
+\eqref{eq:short-smith-gap} gives the desired valuation.
+
+Write \(\kappa_j^+\) and \(\kappa_j^-\) for the functionals
+with all and with the selected large row weights above,
+respectively. Apply \(\bigotimes_j(\kappa_j^+-\kappa_j^-)\)
+entrywise to \(\mathcal F\) and multiply on the right by
+\(B_1\) to define \(Z\). In any Levi frame the difference
+functional kills the large row weight, so
+\eqref{eq:short-smith-gap} for \(i\) at a letter of
+excess \(>y\) gives the first assertion of
+\eqref{eq:short-smith-pairing}. Here invariance of the
+functionals allows the frame change to be read on
+\(\mathcal F^g\).
+The term with all plus signs reduces to evaluation
+at the identity and gives \(B_0 Z=p^{c_0}\) times
+the identity for that term. In any other term choose
+one \(\kappa_i^-\) and express it as a sum of conjugates
+of functionals supported on its large row weights.
+Move each conjugation to \(\mathcal F^g\) using invariance
+at the other letters. On the left the transpose identity
+for \(B_0\) gives a Levi translate of \(u\).
+Coefficients of this translate above excess \(y-4c-2\)
+vanish modulo \(\omega^c\), and below that excess
+\eqref{eq:short-smith-gap} applies to the large row
+weight. This proves the second assertion.
+
+\paragraph{Counting the residue spaces.}
+Put \(d_V=\binom{a+k-1}{k-1}^{\nu}\), and suppose \(0<2r'\le k\),
+\(3r'<l\), \(0<\kappa\le1\), \(y\ge1\), and
+\begin{equation}\label{eq:short-smith-sizes}
+ \begin{gathered}
+  2(\nu+2)k/y\le\kappa,\qquad
+  (y+\nu(k+1))kP^{3r'}+k+2\le a/y,\\
+  \nu a\left(P^{-2r'}+\frac{(r')^2}{kP}\right)\le z_* .
+ \end{gathered}
+\end{equation}
+We claim
+\begin{equation}\label{eq:short-smith-count}
+ [\mathrm{GL}_k(O_w):\mathcal P_w]\dim W_y
+          \le (1+\kappa)d_V,\qquad
+ \sum_{0\le d<M}\dim V_d \le (1+z_*)d_V .
+\end{equation}
+
+For the first, let \(\mathcal L_w\) be the block diagonal
+group, and \(\mathcal B_w\) the inverse image of the lower
+triangular subgroup over the residue field of \(O_w\).
+Take representatives for
+\((\mathcal B_w\cap\mathcal L_w)\backslash\mathcal L_w\).
+For any power \(U\) of \(Q\), use one form \(f_\delta\in W_y\)
+for each exponent vector \(0\le\delta_{b,s}<U\). Form
+\[
+ \sum_\delta f_\delta(X^U)X^{\gamma(\delta)},\qquad
+ \gamma_{b,s}(\delta)=\delta_{b,s}+
+ U\mathbf1_{b=r'-1}\left(k-\left\lfloor
+                    \frac{\sum_b\delta_{b,s}}U\right\rfloor\right).
+\]
+Distinct residues of exponents modulo \(U\) show that the
+sum determines the family. Its degree in a letter lies
+in \([U(a+k),U(a+k+1)]\). Take a least term, over the
+chosen representatives, for the weight \(b\) on an
+even letter and \(-b\) on an odd letter. A lower triangular
+translate cannot decrease this weight, even on the odd
+side where the action uses the inverse transpose.
+The least-term assertion applies to all adjacent pairs
+inside either block, giving nonpositive excess at these
+pairs. At the distinguished pair the excess is at most
+\(U(y+\nu(k+1))\). In fact the substitution \(X\mapsto X^U\)
+commutes with the residue representation, whose matrix
+entries lie in \(\mathbf F_Q\). A term of the translate
+is the sum of \(U\) times an exponent from a translated
+\(f_\delta\) and an exponent of letter degrees at most
+\(U(k+1)\). Each variable has excess weight at most one.
+
+Let \(\Sigma(D)\) consist of nonnegative real exponent
+vectors with sums in \([D_s-1,D_s]\) in each letter.
+Let \(\mathcal C(h)\) impose all adjacent excess bounds
+zero except \(h\) at the distinguished pair, in every
+letter. The coefficient map at the grid points in
+\(\mathcal C(y+\nu(k+1))\cap\Sigma(a+k+1)\), in the
+chosen frames, is injective by the preceding least-term
+argument. Divide the resulting dimension inequality by
+\(U^{k\nu}\) and let \(U\) tend to infinity. The grid count
+divided by \(U^{k\nu}\) tends to the volume, since this
+bounded polytope has boundary of measure zero. This
+bounds \(\dim W_y\) by that volume times the number of
+chosen frames.
+
+The cone \(\mathcal C(0)\) has a fraction \(1/\#\mathrm{Flags}_k(\F_Q)\)
+of the slab volume. To compute it put
+\(\beta_{b,s}=\epsilon_s(Pv_{b,s+1}-v_{b,s})\) with
+\(\epsilon_s=1\) at even steps and \(-1\) at odd steps.
+The sum in \eqref{eq:short-smith-excess} telescopes to
+\((1-Q^{-1})(\beta_{u_i}-(v_{b,i}-v_{b',i}))\).
+Thus nonnegativity and adjacent excess conditions give
+\(Pv_{b,s+1}\ge v_{b,s}\ge Pv_{b+1,s+1}\) at even steps and
+\(v_{b,s}\ge Pv_{b,s+1}\ge v_{b+1,s}\) at odd steps.
+In particular the letters are in decreasing order. In that
+order the determinant of the comparisons
+\(\mathbf1_{v_{b,s}<Pv_{b',s+1}}\) at an even step (and the
+reversed comparisons at an odd step) is the interlacing
+indicator off the walls, by adjacent subtraction. Sorting
+all letters gives signs that cancel around the cycle.
+
+Expanding the product of determinants permits a permutation
+at each step in the map \(v\mapsto\beta\), replacing
+\(v_{b,s}\) by \(v_{\sigma_s(b),s}\). The letter sums
+are unchanged by these permutations. Eliminating the
+first \(\nu-1\) letters in this map gives determinant in
+absolute value \(\lvert\det(QI-\prod_s\sigma_s)\rvert\).
+Integrating the expanded product and dividing by the
+\((k!)^\nu\) choices of orders therefore gives the ratio
+\[
+ \frac{\operatorname{vol}(\mathcal C(0)\cap\Sigma(D))}
+      {\operatorname{vol}(\Sigma(D))}
+  =\frac{(Q-1)^k}{k!}
+    \sum_{\sigma\in S_k}
+           \frac{\operatorname{sgn}\sigma}{\lvert\det(QI-\sigma)\rvert}.
+\]
+Write \(S_k\) for the signed sum divided by \(k!\), with \(S_0=1\).
+A \(j\)-cycle contributes \((-1)^{j-1}/(Q^j-1)\).
+The cycle-index exponential formula (group permutations by their
+cycle counts) gives
+\[
+ \sum_{k\ge0}S_k t^k
+ =\exp\!\sum_{j\ge1}\frac{(-1)^{j-1}t^j}{j(Q^j-1)}
+ =\prod_{n\ge1}(1+tQ^{-n})=:F(t).
+\]
+Since \(F(Qt)=(1+t)F(t)\), \((Q^k-1)S_k=S_{k-1}\).
+The volume ratio is therefore
+\(\prod_{j=1}^k (Q-1)/(Q^j-1)\), the reciprocal flag count
+(choose successive lines in the quotients).
+
+For the enlarged cone take \(h_b=2P^{2(r'-1-b)}\) for \(b<r'\)
+and zero otherwise, and \(v_{b,s}=h_b,Ph_b\) on even and odd
+letters respectively. Its image \(\sigma\) is \((P^2-1)h_b,0\)
+respectively, with coordinates in \([0,P^{3r'}]\).
+The telescoping expression, \(h_b=P^2h_{b+1}\) for \(b<r'-1\)
+and \(h_{r'-1}=2\), give adjacent excesses \(\le0\), distinguished
+ones \(\le-1\). Translation by \((y+\nu(k+1))\sigma\) therefore
+lands in \(\mathcal C(0)\), with upper letter sums \(\le a+a/y\)
+by \eqref{eq:short-smith-sizes}. Each width-one simplex slab has
+volume \(\le(a+a/y)^{k-1}/(k-1)!\).
+The parahoric index times the Levi frame count is the full flag
+count, cancelling the cone fraction. Dividing by \(d_V\) and using
+\(\binom{a+k-1}{k-1}\ge a^{k-1}/(k-1)!\) leaves at most
+\(e^{\nu(k-1)/y}\le1+\kappa\), as required.
+
+For the depth count, treat the variables of depth zero
+as independent scalars over the residue field. Give
+each deep variable of index \(b<2r'\) cost \(P^{-1}\)
+and each of index \(b\ge2r'\) cost \(P^{-2r'}\).
+Write the cost as \(1/\kappa_v\) at the variable \(v\).
+In the upper off-diagonal block use matrices \(A\) whose
+allowed entries are \((b,b+r')\) and \((b,j)\) for
+\(0\le b<r'\), \(2r'\le j<k\). Read their parameters
+in \(\mathbf F_Q\). Each translate of \(f\in V_d\) is
+in the \(d\)-th power of the ideal of the deep variables.
+In particular \(f\) vanishes to order \(d\) at all the
+points \(z(A)\) obtained by translating that ideal by
+\(\rho((1+A)^{-1})\). These points have coordinates
+\(\sum_b\iota_s(A_{bj})X_{b,s}\) at deep index \(j\)
+of an even letter, and \(-\sum_j\iota_s(A_{bj})X_{j,s}\)
+at deep index \(b\) of an odd letter. This follows from
+\(A^2=0\) and the inverse transpose on odd letters.
+
+We show that in the scalar field each \(z(A)_v^{\kappa_v}\)
+is a polynomial in the coordinates of \(z(A)\) of
+cost strictly below one, with coefficients independent
+of \(A\). Fix an embedding \(i\). For each high
+column \(j\ge2r'\) read the \(j\)-th coordinate in
+even letters \(i-\ell_b\), where
+\(\ell_b\in\{2b,2b+1\}\) is chosen to give even parity.
+Raising these reads to \(P^{\ell_b}\) expresses
+linear combinations of the \(\iota_i(A_{bj})\)
+at cost \(P^{\ell_b-2r'}<1\).
+Their scalar matrix is invertible: specializing
+\(X_{a,i-\ell_b}\) to \(1\) for \(a\ge b\) and
+to \(0\) otherwise makes it triangular with
+unit diagonal. Here \(2r'<\nu\) ensures the
+letters are distinct. The remaining matched entries
+\(\iota_i(A_{b,b+r'})\) are then recovered directly
+from the read at index \(b+r'\) in even \(i\), or at
+\(b\) in odd \(i\) after subtracting the high-column
+entries. These reads have cost \(P^{-1}\).
+This recovers all parameters, so the points are
+distinct. Taking the Frobenius powers in the formulas
+for their coordinates now gives the proposed lower-cost
+polynomials, by using the recovered parameters with
+\(i=s+\log_P\kappa_v\).
+
+There are \(N_z=Q^{r'(k-2r'+1)}=\prod_v\kappa_v\) distinct points:
+every letter has \(r'\) deep costs \(P^{-1}\), and each even one
+has \(k-2r'\) additional costs \(P^{-2r'}\). Write
+\(B_v=X_v^{\kappa_v}-G_v\) for the vanishing polynomials just
+constructed. In the jets of total order \(<d\) at these points,
+the monomials \(X^\alpha B^\gamma\) with
+\(0\le\alpha_v<\kappa_v,\ |\gamma|<d\) span. Indeed divide by
+\(X_v^{\kappa_v}=G_v+B_v\): the remaining \(X\)-cost decreases in
+each branch and all terms with \(d\) factors \(B_v\) vanish.
+By the Chinese remainder theorem the jet dimension is \(N_z\)
+times the number of multiindices of degree \(<d\), exactly the
+size of this spanning set. It is therefore a basis.
+
+Give \(B_v\) cost one. Reduction never increases total cost.
+In cost \(<d\) no term is discarded; independence in the jets
+therefore forces any such vanishing polynomial to be identically
+zero. Thus projection of \(V_d\) to monomials of cost \(\ge d\) is
+injective (trivial for \(d=0\)). Summing over \(d\) counts each
+monomial at most one plus its cost. By symmetry the mean exponent
+per variable is \(a/k\), hence mean cost is at most
+\(\nu a(P^{-2r'}+(r')^2/(kP))\). This proves the second bound in
+\eqref{eq:short-smith-count}.
+
+\paragraph{Pairing the two factorizations.}
+Let \(d_C=\dim C\). Use as the first stack \(A_1\) the
+blocks \(D_\omega\rho(G_e^{-\mathsf t})\) from \(c(e)\)
+and as the second stack \(A_2\) the blocks
+\(D_\omega\rho(\gamma^{-1})\) from \(c\).
+In each stack the other tensor factors are left
+unchanged. The two inverse parahoric labels are
+\(G_e^{\mathsf t}\mathcal P_w\) and \(\gamma\mathcal P_w\),
+so both stacks have the required coverage. Write
+\(A_i=Q_i D_i\) with \(R_i Q_i=1\) by the depth
+factorization. The transpose pairing for \(B_0\) and
+\eqref{eq:short-marked-matrix} give
+\[
+    H_w(1\otimes B_0)=D_2^{\mathsf t}\mathcal B Q_1D_1,
+    \qquad
+    \mathcal B=Q_2^{\mathsf t}\diag_e(U_e\otimes B_0).
+\]
+Put \(\mathcal M=\diag_e(U_e^{-1}\otimes Z)R_2^{\mathsf t}\).
+Since \(y-4c-2\ge2c\), \eqref{eq:short-smith-pairing}
+applied to the columns of \(Q_2\) gives
+\(\mathcal B\mathcal M\equiv p^{c_0}I\bmod\omega^c\).
+Also, if \(Q_1u-\mathcal M v=p^{c_0}\omega F\) with
+\(F\) integral, its reduction is a \(W_y\) vector at
+every edge and each untouched tensor coordinate. Indeed
+both terms on the left are in \(W_y((\omega^c))\)
+and \(p^{c_0}\omega=\omega^{c-1}\).
+
+Set \(\tau=p^{c_0}\omega\) and
+\(T=(1-Q_1R_1)\mathcal M\colon L_p\to\ker R_1\).
+If \(Tv\in\tau\ker R_1\), taking \(u=R_1\mathcal M v\)
+in the preceding assertion puts the reduction of \(Tv/\tau\)
+in the edge spaces \(W_y\). The reduction of \(Q_1L_p\)
+also lies in these spaces and is complementary to \(\ker R_1\).
+By \eqref{eq:short-smith-count} this gives
+\(\dim S_\tau(T)\le\kappa d_C\).
+Lift a basis of \(F_\tau(T)\) and complete it to a basis
+\((v_i)\) of \(L_p\). On these first basis vectors,
+\[
+ \mathcal B Q_1 R_1\mathcal M v_i
+         \equiv p^{c_0}v_i\pmod{\tau L_p}.
+\]
+Use these columns and \(p^{s'}v_i\) on the remaining
+directions. After extracting their respective scalars the
+columns form a basis modulo \(\mathfrak m\), so
+\(\delta_{s'}(\mathcal B Q_1)\le(c_0+\kappa s')d_C\).
+
+Putting \(D_1\) on the right and \(D_2^{\mathsf t}\) on the
+left in the pairing costs at most \(v_p(\det D_1)+v_p(\det D_2)\)
+by the determinantal-ideal inequality.
+Depth factorization and \eqref{eq:short-smith-count}
+bound this added cost by \((1+z_*)d_C\), using
+\(v_p=v_\omega/2\) at each end. The precomposition
+by \(1\otimes B_0\) has image inside \(L_p\), so the
+same upper bound applies to the original operator
+without this precomposition. We have proved the bound
+\((y+z_*+\kappa s')d_C\), since \(c_0+1=c/2\le y\).
+
+In \eqref{eq:short-marked-matrix} take
+\[
+ y=x^{40},\qquad \kappa=x^{-14},\qquad
+ z_*=\frac{128A_w\log b}{mp}.
+\]
+The cyclic length \(\nu\) is even and divisible by \(m\)
+and is at most \(f\), with \(f=O_{q_0}(x^{12})\).
+Also \(k\asymp x^5\), \(o_p\le r'\le1+\log_2 m\),
+and \(a=xb+O(N_1)\). Thus \(6c+2=O_{q_0}(x^{34}\log x)
+<y\) and \(2(\nu+2)k/y\le\kappa\) for large \(x\).
+Since \(p<x_1\),
+\(\log P^{3r'}=O((\log x)^2\log x_1)=o(\log b)\).
+This gives the slab inequality in \eqref{eq:short-smith-sizes}.
+The degree inequality \(\nu a k(l+2)+a+k<P^l\)
+follows from \(\log b=o(m)\) and \(P\ge5\).
+The inequalities \(2r'\le k\) and \(3r'<l\) follow
+from \(r'=O(\log x)\).
+Finally \(A_w=\nu a/2\) and \(P^{-2r'}\le1/(mp)\),
+since \(p^{r'}\ge m\) and \(r'\ge1\).
+Moreover \((r')^2/(kP)=o(1/(mp))\).
+This proves the last inequality in \eqref{eq:short-smith-sizes}.
+In particular, for every integer \(s'\ge0\), the desired
+recombination into \(H_wL(1)+p^{s'}L(1)\) has determinant
+valuation at most
+\begin{equation}\label{eq:short-marked-Smith}
+ \left(\frac{128 A_w\log b}{mp}+
+                 \frac{s'}{x^{14}}+x^{40}\right)\dim C .
+\end{equation}
+
+Truncated determinant costs add under products. Indeed
+\(HL(1)+p^{s'}L(1)\) modulo \(HH'L(1)+p^{s'}L(1)\) is an
+image of \(L(1)/(H'L(1)+p^{s'}L(1))\) under \(H\).
+Add the determinant valuations in the two inclusions.
+For
+\[
+            M=Y^mL(1)+p^{s_p}L(1)
+\]
+the determinant cost is at most
+\[
+ m\left(\frac{128\log b}{mp}\sum_w A_w
+        +|\Lambda|\left(\frac{s_p}{x^{14}}+x^{40}\right)\right)\dim C
+       \ \le\ 3\lambda_p\dim C .
+\]
+Use \(\sum_w A_w\le fa\), \(|\Lambda|\le f\),
+\(f=O_{q_0}(x^{12})\), \(m^2\le4x\), and
+\(a/(mp)\ge x^{60}\) for the last inequality.
+The two preceding kernel bounds give gauge at most
+\(p^{2\lambda_p-G_p}\) on \(M\).
+In particular the asserted recombination and gauge
+comparison concern a single module fixed before the
+twist and its finite data.
+
+\begin{lemma}\label{lem:short-finite-comparison}
+For every \(p,\iota\)
+and integer \(\beta<G_p-c_p+1\) there is a submodule
+\(M\subset C_\iota^{\rm int}\) with determinant cost at most
+\(c_p\dim C\), such that for every allowed twist \(\vartheta\)
+with \(p\nmid q\) and all \(z\in M\cap C_N\) the form
+\(p^{-\beta}\Theta_\vartheta Q_s z\) lies in
+\(\mathcal L_{\vartheta,\iota}\) for every \(s\in\GG\).
+\end{lemma}
+
+\begin{proof}
+At \(N\) use Lemma~\ref{lem:short-N-index} and
+\eqref{eq:short-N-gauge}. Outside \(N\) and the small
+nonsplit primes take \(L(1)\) with cost zero and gauge at
+most one. At a small nonsplit prime use the appropriate
+module just constructed. Its gauge is at most
+\(p^{2\lambda_p-G_p}\), which suffices because
+\(\lambda_p\ge1\) for large \(x\) and
+\(\beta<G_p-3\lambda_p+1\).
+At \(N\), \(\beta<-4mfb+1\le-3mfb\) since \(mfb\ge1\).
+At the other primes \(\beta\le0\) if \(G_p=c_p=0\).
+These bounds apply to the common scaled Poincaré map
+by the seesaw identity.
+
+The integrality of \(|\GG|e_0s\) and its equivariance on the
+receiving Weyl lattices were proved in
+Section~\ref{sec:short-projection}, using \eqref{eq:lift-equivariance}.
+Applying this projection and translation preserves the integral
+bound for each allowed twist, with the same \(M\).
+\end{proof}

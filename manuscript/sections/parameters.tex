@@ -1,0 +1,128 @@
+\section{Choice of the comparison data}
+\label{sec:parameter-choice}
+
+Fix \(q_0,d,\varepsilon\) as in Proposition~\ref{prop:data}. All
+thresholds for \(x\) in this section may depend on these three numbers.
+Set \(\log b=x^\varepsilon\) and \(\log x_1=x^{\varepsilon/6}\).
+Take \(m\) and \(r\) to be the least powers of \(2\) and \(3\) at
+least \(x^{1/2}\) and \(x^5\), respectively. For large \(x\) these
+choices satisfy \eqref{eq:scales}, \((10^6\log x)^2\le\log x_1\),
+and \(6\log\log x_1=\log\log b\). The last quantity grows beyond
+any constant depending only on \(q_0,d\). With \(s=22\log_2 m\)
+and \(c=\lfloor\log_3 s\rfloor+5\), we have
+\[
+ s\le32\log x,\qquad x^{11}\le2^s\le 2^{22}x^{11},\qquad
+ |A|=2^s3^c\le243s\,2^s .
+\]
+The formula for \(|A|\) is the quotient of the two totients,
+using that \(2,3\mid q_0\).
+
+\subsection{The set of places of larger order}
+
+Write \(\phi\colon (\Z/N_1\Z)^\times\to(\Z/2^s\Z)^\times\) for reduction.
+We choose \(B\) in the class \(-1\bmod q_0 3^c\), with
+\(|B|\ge |A|/\log b\) and the following property. For
+\(\sigma,\tau,\rho\in B\) and \(0<i<j\le324s\),
+\begin{equation}\label{eq:three-place}
+ \phi(\tau/\sigma)^j=\phi(\rho/\sigma)^i
+     \quad\Longrightarrow\quad \phi(\tau/\sigma)=1 .
+\end{equation}
+Put \(u=1+q_0 3^c\), a unit modulo \(N_1\). If \(v=v_2(q_0)\),
+then \(v\ge2\) and \(v_2(u^{2^h}-1)=v+h\) for \(h\ge0\).
+At each squaring the factor \(u^{2^h}+1\) has valuation one.
+Since the order of \(\phi(u)\) is a power of two, it is
+\(2^{s-v}\) for large \(x\).
+
+Set \(T=2^{s-v}\), \(J=324s\), \(h=\lfloor\sqrt{\log T/\log(2J)}\rfloor\)
+and \(M=\lfloor T^{1/h}/J\rfloor\). For large \(x\), \(h,M\ge2\).
+In \(\{0,\ldots,M-1\}^h\) some sphere about zero contains at least
+\(M^{h-2}/h\) points, since the squared norm takes at most \(hM^2\)
+values. Encode its points \(a\) by \(e(a)=\sum_{k=0}^{h-1}a_k(JM)^k\)
+and take \(B=\{-u^{e(a)}\bmod N_1\}\) over this sphere.
+The exponents are distinct and below \((JM)^h\le T\), so \(\phi\)
+is injective on \(B\). For \(0<i<j\le J\), a relation
+\(je(b')\equiv ie(c')+(j-i)e(a)\pmod T\) holds digit by digit,
+since both sides have digits at most \(J(M-1)<JM\) and are below \(T\).
+Thus \(b'=(i/j)c'+(1-i/j)a\). All three norms are equal, so strict
+convexity of the squared norm forces \(a=b'=c'\), proving \eqref{eq:three-place}.
+
+Since \(M\ge T^{1/h}/(2J)\) for large \(x\) and \(M\le T^{1/h}\),
+\[
+ \log(T/|B|)\le h\log(2J)+2\log T/h+\log h
+       =O\bigl(\sqrt{\log T\log(2J)}\bigr).
+\]
+For fixed \(q_0\), \(T\asymp_{q_0}x^{11}\), \(J=O(\log x)\) and
+\(|A|/T=2^v3^c=O_{q_0}(\log x)\).
+Hence \(1\le |A|/|B|=x^{o(1)}\) as \(x\to\infty\), and for every
+fixed \(\varepsilon>0\) this ratio is at most \(x^\varepsilon=\log b\)
+for all sufficiently large \(x\).
+
+\subsection{The marked primes and the level}
+
+Set \(Q=M_\omega^2,\ M_\omega=(q_0d)^{s+6}\); then \(N_1d\mid M_\omega\)
+since \(2,3\mid q_0\) and \(c\le s+5\). Every log-interval \((U,U+1]\),
+\(U\ge10\log b\), contains the logarithm of a prime \(1\bmod Q\):
+\(Q=x^{O_{q_0,d}(1)}\le U^{A_0}\) for some fixed \(A_0\), and
+Siegel--Walfisz \cite[Corollary~11.19]{MV} at \(e^U,e^{U+1}\) gives
+main term \((e-1)e^U/\varphi(Q)\) and error \(O_{A_0}(e^Ue^{-c_0\sqrt U})\),
+\(c_0>0\). Proper powers contribute \(O(e^{(U+1)/2}(1+U)^2)\).
+Both errors are uniformly smaller than the main term by a factor tending to zero.
+
+For \(i=0,\ldots,|\operatorname{Cl}(K)|\) take \(U=10\log b+2i\).
+The primes obtained lie in \([b^{10},b^{11}]\) and split in
+\(E\subset\Q(\zeta_{N_1d})\) (the quadratic Gauss sum for \(d\) squares
+to \(-d\)). Two chosen primes of \(K\) above them have the same ideal
+class; call them \(\mathfrak p_i\mid g_i\), \(i=0,1\). Then
+\(\mathfrak p_0\bar{\mathfrak p}_1=(\pi_g)\) and
+\(\pi_g\bar\pi_g=g_0g_1\). The primes of \(E\) over \(g_i\) dividing
+\(\bar\pi_g\) select one from each conjugate pair, \(f\) places with residue size \(g_i\).
+
+Cyclotomic differentiation gives \(\Phi'_{N_1d}(\zeta_{N_1d})\mid N_1d\);
+the discriminant tower thus gives \(\mathrm{rd}_E\le N_1d\).
+As \(a=xb+O(N_1)\) and \(\log x_1=o(\log b)\), uniformly
+\(\log w(\sigma)\sim\log b\). Now
+\((20-o(1))\log b\le G\le(22+o(1))\log b\) and
+\(m\log b\le\lambda\le29m\log b\). Apply the interval result at \(\lambda\)
+to get a different prime \(N\equiv1\bmod Q\) with
+\(\lambda<\log N\le\lambda+1\le\lambda+\sqrt{\log b}\),
+\(\log N\le30m\log b\).
+By the two-squares theorem \(N=\pi_N\bar\pi_N\) with
+\(\pi_N\in\Z[i]\subset\OO_E\). Complete splitting gives valuations
+\(1,0\), in either order, on the two factors at each place over \(N\).
+
+\subsection{The archimedean size at the chosen level}
+\label{sec:archimedean-size}
+
+The elementary bounds give \(f=O_{q_0}(x^{12})\), \(a\le2xb\)
+and \(w_0(\sigma)\le2b\) for large \(x\). For \(0<u\le a\),
+\[
+ 0\le P(u,\tau)\le2u\sum_{n\le a}\frac{\Lambda(n)}n
+                   \le2u\log a(1+\log a).
+\]
+As \(\log(\Omega/g)=O_{q_0,d}(\log b)\), we also have
+\(|J(w_0(\sigma))|=O_{q_0,d}(b\log b)\). In particular
+\[
+ |H|=O_{q_0,d}(mkfb(\log b)^2),\qquad
+ m|\mathcal R|=O_{q_0,d}(mfa(\log b)^2).
+\]
+Both together are \(o(b^2)\), since \(m,k,f\) and \(\log b\)
+are bounded by powers of \(x\).
+
+The archimedean sizes of the long jets and the gain from the
+level enter in the combination
+\[
+ H_N= H+m\sum_{\tau\in A}(J(a)-P(a,\tau))-|A|a\log N.
+\]
+The Laurent expansion of \(\zeta\) at \(1\) in
+\eqref{eq:mean} gives \(c_1=-1-\gamma+L'(1,\chi_d)/L(1,\chi_d)\),
+which is \(-1-\log(\Omega\operatorname{rd}_E/(2\pi))\). Thus
+\(J(a)-P_*=\log(a!)-a\log a+a(1+\overline w+G)\).
+Concavity gives \(\log(a!)-\tfrac12\log a\le\int_1^a\log t\,dt\).
+Since \(\log N\ge\lambda\), we obtain
+\[
+ H_N\le H-m\mathcal R+
+ |A|\bigl(m(1+\tfrac12\log a)+a(G+\tfrac{15}2\log b)\bigr)
+ \le H-m\mathcal R+\calB .
+\]
+In the last step the middle error term is \(O_{q_0,d}(fa\log b)\)
+and \(\calB=fa(\log b)^3\).

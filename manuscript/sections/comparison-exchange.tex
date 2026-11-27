@@ -1,0 +1,368 @@
+\subsection{Residue measures in the comparison of theta kernels}
+\label{sec:comparison-exchange}
+
+We use the lattice-stabilizer measure and the real measure of
+Section~\ref{sec:hermitian-spaces}. For a definite group \(U\) with full
+finite lattice stabilizer \(K_0\), write
+\[
+ \Sigma_K f=\sum_{c\in U(E^+)\backslash U(\A_f)/K}
+                    \frac{f(c)}{|\operatorname{Aut}_K(c)|},
+ \qquad K\subset K_0.
+\]
+The argument of \(f\) in this notation must be invariant at infinity
+and on the right by \(K\). If a character occurs in a kernel, it is the
+product with the vector of opposite character that enters \(\Sigma_K\).
+For any such \(f\) and \(K\subset K'\subset K_0\),
+\begin{equation}\label{eq:exchange-class-level}
+ \Sigma_K f
+ = \frac{1}{\vol K}\int_{[U]}f
+ = \Sigma_{K'}\Bigl(\sum_{k\in K'/K}f(\,\cdot\, k)\Bigr).
+\end{equation}
+In fact the integral of the sum on the right is \([K':K]\) times
+the integral of \(f\). Thus this passage uses a sum, with no further
+division by \([K':K]\).
+
+For a finite set \(S\) containing one place from each of a set of
+split pairs and a character \(\nu\) of the norm-one torus, set
+\begin{equation}\label{eq:exchange-normalized-values}
+ \Pi_S(\nu,d)=
+  \left(\prod_{w\in S}Nw\right)^{d^2}
+  \prod_{a=1}^{d}|L^S(a,\nu)|^2\qquad(d\ge0).
+\end{equation}
+The \(L\)-function is that of \(z\mapsto\nu(z/\bar z)\) on the
+ideles of \(E\), with the factors at \(S\cup\bar S\) omitted.
+In particular \(\Pi_S(\nu,0)=1\). For the use of a negative index
+in a constant term we put \(\Pi_S(\nu,-d)=\Pi_S(\nu,d)^{-1}\).
+If the angular weight of \(\nu\) is positive at every real
+place, these products are nonzero. Absolute convergence applies
+at integers greater than one. At one, the square of the
+base-changed character is nontrivial and the usual Hecke
+nonvanishing on the \(1\)-line applies. Equivalently, for real
+\(s>1\) the Euler products and
+\(3+4\cos\theta+\cos(2\theta)\ge0\) give
+\(\zeta_E^S(s)^3|L^S(s,\nu)|^4|L^S(s,\nu^2)|\ge1\).
+A zero at one contradicts the simple pole of \(\zeta_E^S\) and
+the holomorphy there of the two nontrivial Hecke \(L\)-functions.
+
+\begin{lemma}[Complementary blocks over the residue ring]
+\label{lem:exchange-finite-partners}
+Let \(R=\OO_E/\mathfrak m\), with \(\mathfrak m\) supported on the
+chosen halves of split pairs. Let \(\chi\) be a character of \(R^\times\),
+extended by zero on nonunits. In \(R^{b+a}\) write \(x(k)\) for the
+last \(a\) rows of \(k^{-1}\) and \(y(k)\) for the first \(b\) columns
+of \(k\), for \(k\in\mathrm{GL}_{b+a}(R)\).
+Call \(\Phi,\Psi\) a pair for \(\chi\) if they are supported on
+these respective sets of matrices and satisfy
+\[
+ \Phi(x(k))=\chi(\det k)\Psi(y(k)).
+\]
+Write \(X=(X_1\ X_2)\), \(Y=(Y_1\ Y_2)^{\mathsf t}\), with
+the square blocks \(X_2,Y_1\) of size \(a,b\), respectively.
+For a quotient map \(R\to R_0=\OO_E/\mathfrak n\) and a function
+\(f\) on \(a\)-by-\(b\) matrices over \(R_0\), put
+\[
+ \begin{split}
+ \Phi_f(X)&=\chi^{-1}(\det X_2)f\bigl(\overline{X_2^{-1}X_1}\bigr),\\
+ \Psi_f(Y)&=\chi^{-1}(\det Y_1)f\bigl(-\overline{Y_2Y_1^{-1}}\bigr),
+ \end{split}
+\]
+where the overline denotes reduction to \(R_0\), and each function
+is zero if its displayed inverse is undefined. These functions
+are a pair for \(\chi\).
+\end{lemma}
+
+\begin{proof}
+The last rows of \(k^{-1}k\) give \(X_1Y_1+X_2Y_2=0\).
+Multiplying \(k\) on the left by
+\(\left(\begin{smallmatrix}1&0\\ X_1&X_2\end{smallmatrix}\right)\)
+gives \(\det X_2\det k=\det Y_1\). Thus both factors vanish off
+the common invertibility locus; on it their arguments agree and
+the character ratio is \(\chi(\det k)\). Complete \(X\) above
+by \((1\ 0)\), or \(Y\) on the right by the last \(a\) standard
+columns, to verify the asserted supports.
+\end{proof}
+
+Let \(H_0=\mathrm{GL}_b(R_0)\). If
+\(\Psi(Y)=\chi^{-1}(\det Y_1)f(\bar Y_2)\), define
+\[
+ \Psi^\flat(Y)=\sum_{k\in H_0}\chi(\det\widetilde k)
+                                        \Psi(Y\widetilde k).
+\]
+Lift \(k\) over the local factors of \(R_0\), using the identity
+on the other factors of \(R\). The determinant characters cancel,
+leaving \(\chi^{-1}(\det Y_1)\sum_{k\in H_0} f(\bar Y_2 k)\).
+If \(Y_1\) is invertible the orbit sum is unchanged on replacing
+\(\bar Y_2\) by \(-\overline{Y_2Y_1^{-1}}\). The preceding lemma
+thus gives the partner with \(f\) replaced by that orbit sum.
+Each summand of \(\Psi^\flat\) acts in the integral by right translation
+of \(\operatorname{diag}(\widetilde k,1)\) with the inverse Weil
+determinant character. Its full-stabilizer class sum equals that for
+\(\Psi\); passing back to the unaveraged test divides by \(|H_0|\).
+
+The same finite relation can be written as a kernel. For \(X=x(k)\) and \(Y=y(k)\), put
+\[
+ \mathcal K_\chi(X,Y)=\frac{\chi(\det k)}{|\mathrm{GL}_b(R)|},
+\]
+and put \(\mathcal K_\chi(X,Y)=0\) when there is no such \(k\).
+If \(k'\) gives the same two blocks, \(k^{-1}k'\) has the form
+\(\left(\begin{smallmatrix}1&C\\0&1\end{smallmatrix}\right)\).
+In particular the determinant in \(\mathcal K_\chi\) is well defined.
+For fixed \(X=x(k)\), the possible \(Y\)'s are the bases
+\(y(k)h\) of \(\ker X\), with \(h\in\mathrm{GL}_b(R)\).
+The determinant of the corresponding \(k\) is multiplied by
+\(\det h\). Thus if \(\Psi(Yh)=\chi^{-1}(\det h)\Psi(Y)\),
+\begin{equation}\label{eq:comparison-graph-sum}
+ \sum_Y \mathcal K_\chi(x(k),Y)\Psi(Y)=\chi(\det k)\Psi(y(k)).
+\end{equation}
+This equality also holds for square blocks of size zero, with
+\(\mathrm{GL}_0(R)\) assigned order one. If \(R\) is replaced
+by the product of its local quotients, all the support conditions
+and the graph sum factor over that product. In particular they
+apply over the squared marked modulus as well as over its
+square-free quotient.
+
+\begin{lemma}[Passing from one column test to locally constant tests]
+\label{lem:exchange-column-tests}
+Let \(L\) be the product of the completions at the selected
+split places, \(O\) its ring of integers, and \(\varpi\) a
+tuple of uniformizers. Let \(\chi\) be a tame character on
+\(O^\times\). For \(s\in M_{b,N}(O)\) and \(X\in M_{N,b}(O)\)
+with \(sX=1\), set
+\[
+ p_s(Y)=1_{\{Y\in M_{N,b}(O)\}}\chi^{-1}(\det(sY)).
+\]
+As before the character is zero on nonunits. The span of the
+\(\mathrm{GL}_N(L)\)-translates of \(p_s\) contains every locally
+constant function supported on primitive integral \(N\)-by-\(b\)
+matrices that satisfies
+\(\Psi(Yh)=\chi^{-1}(\det h)\Psi(Y)\) for \(h\in\mathrm{GL}_b(O)\).
+\end{lemma}
+
+\begin{proof}
+Choose \(c\) so that \(\Psi\) factors on its compact integral support
+modulo \(\varpi^c\). Set \(K=\mathrm{GL}_N(O)\) with probability
+Haar measure and \(D=Xs+\varpi^{-c}(1-Xs)\). If \(p_s(DkY)\ne0\),
+then \(A=skY\in\mathrm{GL}_b(O)\) and \(kY\equiv XA\bmod\varpi^c\);
+in particular \(Y\) is primitive. Right covariance gives
+\(\Psi(k^{-1}X)=\chi(\det A)\Psi(Y)\). Hence
+\[
+ \int_K\Psi(k^{-1}X)p_s(DkY)\,dk=\Psi(Y)\int_K |p_s(DkY)|\,dk .
+\]
+The latter integral is constant on the single \(K\)-orbit of
+primitive frames and positive there by \(DX=X\). Both sides
+vanish elsewhere. Compact support and uniform local constancy make the
+left side a finite combination of translates, proving the claim.
+\end{proof}
+
+For the additive Fourier comparison over a residue field \(k\),
+let \(\psi\) be nontrivial and let \(\chi\ne1\) on \(k^\times\).
+The matrix Gauss sum in size \(b\) is
+\[
+ \mathcal G(T)=\sum_{D\in M_b(k)}
+                 \chi^{-1}(\det D)\psi(\tr(TD)).
+\]
+For singular \(T\), choose \(u\) scaling a line in \(\ker T\) with
+\(\chi(\det u)\ne1\) and fixing a complement. Then \(Tu=T\);
+substituting \(uD\) forces \(\mathcal G(T)=0\). For invertible \(T\),
+substitute \(T^{-1}D\) to get \(\mathcal G(T)=\chi(\det T)\mathcal G(1)\).
+Additive Parseval gives
+\(|\mathrm{GL}_b(k)|\,|\mathcal G(1)|^2=|k|^{b^2}|\mathrm{GL}_b(k)|\).
+Both the support and this unnormalized Gauss norm multiply over factors.
+
+\input{sections/comparison-coefficients}
+
+The constant for a change by one hyperbolic plane involves the
+following finite normalization. With \(k_w\) the residue field,
+\(q_w=Nw\), \(\chi_w\) a nontrivial multiplicative character of
+\(k_w^\times\), and \(\psi_w\) a nontrivial additive character
+of \(k_w\), put
+\[
+ g_w=q_w^{-1}\sum_{a\in k_w^\times}\chi_w(a)^{-1}\psi_w(a).
+\]
+The size-one case of the matrix Gauss sum above gives squared
+modulus \(q_w\) for the unnormalized sum. With the original integer
+lattice of volume one, each residue class has mass \(q_w^{-1}\),
+so \(|g_w|^2=q_w^{-1}\). The product over \(S\) has squared
+modulus \(\prod_{w\in S}q_w^{-1}\). At an
+integer \(z\ge1\) the shift of the finite idelic argument to
+valuation \(-1\) at one place of each split pair multiplies the
+squared modulus of its norm power by \(\prod_{w\in S}q_w^{2z}\).
+The finite Mellin factor accompanying a one-plane constant term
+has squared magnitude, up to the fixed Haar and vacuum factors,
+\[
+ \left(\prod_{w\in S}q_w\right)^{2z-1}|L^S(z,\nu)|^2
+ =\frac{\Pi_S(\nu,z)}{\Pi_S(\nu,z-1)}.
+\]
+For \(e\in\Z\), take \(z=e+1\) if \(e\ge0\), and \(z=-e\) if \(e<0\).
+In either case the displayed quotient is
+\(\Pi_S(\nu,e+1)/\Pi_S(\nu,e)\). The cone integral at infinity
+and the determination of its real vector enter separately from
+this finite calculation.
+
+In the next three subsections the tame support \(S\) is nonempty.
+
+\input{sections/comparison-exchange-top}
+\input{sections/comparison-exchange-tower}
+\input{sections/comparison-exchange-global}
+
+\begin{theorem}[Normalized exchange]\label{thm:comparison-normalized-exchange}
+Let \(W,V,U\) be rational sign forms of ranks \(N,a,b\), with
+\(N=a+b\), \(a=b+2d\), \(d\ge0\), and use the adapted
+unimodular finite frames. Suppose the negative index \(q\)
+of \(W\) is the sum of those of \(V\) and \(U\), and
+\(N\ge2q+2\). Let \(\nu\) have weight at least \(N/2-q\)
+and tame support equal to the nonempty set \(S\) underlying
+\(\mathfrak m\).
+Set \(\alpha=\nu^{-1}\upsilon_1^{N/2}\).
+For every fixed rapid real datum \(v\) on
+\(\operatorname{Hom}(U,W)\), there are a rapid real datum \(x\)
+on \(\operatorname{Hom}(W,V)\) and
+a positive real \(C\), both independent of the tame character
+and modulus for the prescribed weights, with
+\begin{equation}\label{eq:comparison-normalized-global-exchange}
+ \begin{split}
+ \int_{[U(V)]}\mathcal K^{W,V}_{\alpha,1}[\Phi,x](g,h)\,dh
+   &= c_{\nu,\mathfrak m}
+        \int_{[U(U)]}\mathcal K^{U,W}_{\alpha,\alpha}
+                                    [\Psi,v](h,g)\,dh,\\
+ |c_{\nu,\mathfrak m}|^2&=C\Pi_S(\nu,d).
+ \end{split}
+\end{equation}
+The functions \(\Phi,\Psi\) are partners for the tame
+character of \(\nu\), extended by zero from the integral
+matrices at \(S\). The finite part of the Weil vector is the
+vacuum away from the indicated test. In particular, the
+integrals in \eqref{eq:comparison-normalized-global-exchange}
+are quotient integrals in the measures of
+Section~\ref{sec:hermitian-spaces}.
+\end{theorem}
+
+\begin{proof}
+Take \(W_0=W\) in \eqref{eq:exchange-implicit-constant}.
+The parameter \(k=N/2-q\) is positive and the required
+weight condition is \(\mu_\tau\ge k\).
+The fixed positive value of \(R_\nu\) in
+Section~\ref{sec:exchange-equal-rank} gives \(C=R_\nu/D_0\).
+\end{proof}
+
+\subsection{The determinant polynomials in the exchange}
+\label{sec:exchange-polynomials}
+
+Let \(W\) have signature \((p+a,q)\), and let \(U\) have
+signature \((p,q)\) and rank \(b=p+q\). Write \(V=I_a\),
+\(N=a+b\), and suppose \(a=b+2d\), \(d\ge0\), \(N\ge2q+2\).
+The \(q\) negative coordinates on \(W\) and \(U\) are ordered
+in the same way. Use a fixed matching of the \(a+b\) finite
+coordinates in the sense of Lemma~\ref{lem:exchange-finite-partners}.
+At each real place \(\tau\), prescribe \(d_\tau\) matrices
+\(E_{\tau k}\) of size \(p\) by \(p+a\). For \(X\) the
+positive variable block on \(\operatorname{Hom}(W,V)\), let
+\(P_V\) be the product of the determinants of the square
+matrices obtained by stacking \(E_{\tau k}\) above \(X_\tau\).
+On \(\operatorname{Hom}(U,W)\) put
+\begin{equation}\label{eq:exchange-matched-polynomial}
+ P_U=\prod_\tau
+       \det(Y_{\tau,--})^{d_\tau+N-2q}
+       \prod_{k=1}^{d_\tau}\det(E_{\tau k}Y_{\tau,++}).
+\end{equation}
+In particular \(Y_{\tau,++}\) has \(p\) columns.
+An empty determinant in this formula is one.
+
+\begin{proposition}[Determinant matching]
+\label{thm:comparison-theta-exchange}
+Let \(\alpha\) have weight \(q-d_\tau\) at
+\(\tau\), let \(\Phi,\Psi\) be partners for the inverse of its
+tame character, and take any second splitting character \(\beta\).
+Then there is \(c'\) such that
+\[
+ c'\,\Sigma_{K_{0,V}}\mathcal K^{W,V}_{\alpha,\beta}
+                       [\Phi,P_V](g,\cdot)
+   = \int_{[U(U)]}\mathcal K^{U,W}_{\alpha/\beta,\alpha}
+                                    [\Psi,P_U](h,g)\,dh ,
+\]
+with
+\[
+ |c'|^2=\frac{C'}{\Pi_S(\alpha^{-1}\upsilon_1^{\,b+d},d)} .
+\]
+The constant \(C'\) depends on the fixed spaces and the counts
+\(d_\tau\). It is independent of the prescribed matrices, the
+point, the tame character, and the modulus.
+\end{proposition}
+
+\begin{proof}
+First take \(\beta=1\). On the large side let \(L_g\) be the
+linear functional in the real oscillator vector defined by
+the indicated integral, with \(g\) in the \(W\)-variable.
+It is continuous in the rapid-vector topology and invariant
+under the real \(V\)-group. Fix all the prescribed rows at
+\(E_0=(1_p\ 0)\), and call the resulting polynomials \(P_0,Q_0\).
+Use \(v=Q_0\) in \eqref{eq:comparison-normalized-global-exchange}.
+
+For \(z\) on the unit circle let \(t_z\) act on the positive
+coordinates of \(W\) by \(z^{-2}1_p,z^{-1}1_a\), and on the
+negative ones by the identity. Let \(o_z=z^{-1}1_a\) on \(V\).
+In the large polynomial model the operation
+\[
+             (\det o_z)^{d_\tau}\omega(t_z,o_z)
+\]
+multiplies by \(z\) every variable outside the last \(a\)
+positive columns, and fixes the remaining variables. In fact,
+on positive columns the substitution is
+\(X\mapsto o_z^{\mathsf t}Xt_z^{-\mathsf t}\), and on negative
+columns the two matrices are inverted. The vacuum factor
+\((\det o_z)^{(q-d_\tau)-q}\) is canceled by the displayed
+power. Averaging over the circle restricts a polynomial to
+its last \(a\) positive columns. Then averaging over \(U(V)\)
+selects the functions of that square block transforming
+under its left group by the determinant power \(d_\tau\).
+These form the single line generated by the corresponding
+factor of \(P_0\). Indeed such a transformation law extends
+from the unitary group to \(\mathrm{GL}_a(\C)\) by Zariski
+density, and evaluation at the identity determines the
+polynomial on invertible matrices and hence everywhere.
+Taking all the real places gives one projection with image
+\(\C P_0\). This calculation extends from polynomials to the
+real datum \(x\) in \eqref{eq:comparison-normalized-global-exchange}.
+The averages are continuous on the oscillator space,
+polynomials are dense, and the final image is a closed
+line. Write its value at \(x\) as \(\kappa P_0\).
+
+On the small side \(\omega(1,t_z)Q_0=z^{a d_\tau}Q_0\).
+The positive determinant in \eqref{eq:exchange-matched-polynomial}
+contributes \(z^{-2p d_\tau}\) and the vacuum contributes
+\(\det(t_z)^{-d_\tau}=z^{(2p+a)d_\tau}\).
+Thus applying \eqref{eq:comparison-normalized-global-exchange}
+at \(g t_z\) and multiplying by \((\det o_z)^{d_\tau}\)
+makes the right side independent of \(z\). The average on
+the left is \(\kappa L_g(P_0)\).
+This proves the required equality for \(E_0\), with
+\(c'=\kappa/c_{\nu,\mathfrak m}\).
+
+For \(k\) unitary on the positive block, translating \(g\) by \(k\)
+replaces every row matrix at this place by \(E_0 k^{\mathsf t}\)
+with the same multiplier \((\det k)^{-d_\tau}\) on both sides.
+Zariski density of the unitary group in \(\mathrm{GL}_{p+a}(\C)\)
+and polynomiality thus give equality for any common row matrix
+(including deficient rank by closure). To allow distinct row
+matrices, identify each with the exterior product of its \(p\) rows.
+Both expressions are linear in their symmetric product; their test
+tensors are pure \(d_\tau\)-th powers of decomposable vectors
+(the complementary wedge of the rows of \(X_\tau\), or the column
+wedge of \(Y_{\tau,++}\) times the independent negative determinant).
+They therefore annihilate the orthogonal complement of the span of
+such powers. This span is conjugation-stable, so the bilinear and
+Hermitian orthogonal complements agree. Equality on the span follows
+from the common-matrix case. Repeat at each real place.
+
+The finite condition on the two data makes the large
+kernel invariant at the full finite stabilizer: its
+left determinant character is canceled by the partner
+transformation law. Both its real and finite class
+conversions at the full stabilizer have volume one.
+Finally replacing the second character \(1\) by \(\beta\)
+on the large side multiplies its kernel by
+\(\beta(\det g)^{-1}\). Replacing the first \(\alpha\)
+by \(\alpha/\beta\) on the small side gives exactly the
+same factor. Since \(N/2=b+d\), the stated modulus of
+\(c'\) follows from \eqref{eq:comparison-normalized-global-exchange}.
+\end{proof}

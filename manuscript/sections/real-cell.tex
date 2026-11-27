@@ -1,0 +1,1750 @@
+\subsection{Bessel integrals at the real places}\label{app:real-cell}
+
+At a fixed infinite place use the scaled frame of
+Section~\ref{sec:open-cell-coordinates}, with Hermitian involution \(J\).
+Its pointwise stabilizer is \(\mathsf U^0H_0\) with \(H_0=U(k)\).
+Use the compact-dual normalization, so
+\(\vol U(d)=\prod_{a=1}^d2\pi^a/(a-1)!\) is the volume before
+normalizing, and \(H_0\) has probability measure. The quotient
+\(d\dot y\) on \(\mathsf U\backslash G\) uses Lebesgue measures
+in the free entries of \(\mathsf U^0\) and the upper triangular
+entries of \(\mathsf U/\mathsf U^0\). Put
+\[
+ R_c=b^{6n+2},\qquad R_B=b^{2n^2},\qquad
+ \sigma(y)=\min_{s\in\mathsf U H_0}(1+\|sy\|).
+\]
+The minimum exists by closedness and properness. Write
+\(\mathcal B_R=\{y:\|y^{-1}F_a\|\le R\text{ for every }a\}\)
+for the frame box.
+
+\subsubsection{The real Bessel functions}\label{sec:real-bessel-existence}
+
+Let \(\lambda\) be the Harish--Chandra parameter of the
+specified discrete series, with \(l=2\lambda\).
+Order the roots by decreasing \(\lambda\) and let
+\(\rho\) and \(\rho_c\) be half the sums of the positive
+roots and the positive compact roots. Put
+\(\mu=\lambda+\rho\), \(\Lambda=\mu-2\rho_c\).
+In the positive block \(X\) of dimension \(k-1\) the
+lowest type has weight zero. On the remaining \(2n\) coordinates
+the signs are \((-1)^i\) and the weights \(\Lambda_i\)
+are strictly decreasing in \([-3B,-B]\).
+The compact type on \(H_0\) has weight \((a,0,\ldots,0)\),
+with \(a\ge0\). We use \(B\ge1\), \(3B+a\le2b^2\), \(b\ge8n\),
+\(|l_i|\le L\), and the same \(L\)-bound on twice the
+Harish--Chandra parameter of the compact type.
+Write \(\beta=b^3\) and \(T_0=(r+k)^2\log\beta\).
+Suppose that \(|\lambda_i-\lambda_j|\ge500r^3+A\) for
+opposite signs, where
+\begin{equation}\label{eq:real-gap}
+                  A\ge\max(3r^3 f,10^{30} T_0^3).
+\end{equation}
+The arguments below use \(r\ge348\), \(r+k+L+1\le b^3\), and
+\(b^3\ge10^{12}\).
+These inequalities specify the range of the real construction.
+
+\paragraph{The coefficient formula.}
+For integral \(w\), let \(m_w(A)\) be the product over integer
+thresholds \(t\) of the principal minor on \(w_i\ge t\),
+dividing a factor by \(\det A\) when \(t\le0\).
+The factors outside the weight range cancel.
+For a unit lowest-type vector the diagonal coefficient is
+\begin{equation}\label{eq:real-FJ}
+ \psi_0(pzq^{-1})=
+ c_\Lambda^{-1}\int_K
+ \frac{m_\Lambda(pk)\overline{m_\Lambda(qk)}}
+      {m_{-\mu}(k^*zk)}\,dk,\qquad
+ c_\Lambda=\int_K|m_\Lambda(k)|^2\,dk .
+\end{equation}
+Here \(p,q\in K,\ z>0\) is in the group and \(dk\) is probability
+Haar. In \cite[Theorem~6.3 and (26)]{SunMatrixCoefficients} take
+the indicated \(\theta\)-stable Borel and character \(\lambda-\rho\).
+The shifts \(2(\rho-\rho_c),2\rho\) give \(\Lambda,\mu\).
+Apply (26) to \(z^{1/2}\) and invert \(k\): for
+\(k^*z^{1/2}=nau\) the trailing minors of \(naa^*n^*\) give the
+inverse \(m_{-\mu}\) factor. The two highest-vector coefficients
+give the numerator, and Schur orthogonality gives \(c_\Lambda^{-1}\).
+For \(v_0=x_0^{\otimes a}\) the compact coefficient is \(h_{00}^a\).
+
+Put
+\[
+ \Phi(d,z)=c_\Lambda^{-1}\int_K
+ \frac{m_\Lambda(dk)\overline{m_\Lambda(k)}}{m_{-\mu}(k^*zk)}\,dk .
+\]
+For block-diagonal \(d\), complementary minors give the integrand
+of \(\Phi(d,d^{-1}g)\) as
+\[
+ m_\Lambda(dk)m_\Lambda(k^{-1})/m_\mu(k^{-1}g^{-1}dk).
+\] Differentiate in direction \(dZ\), writing
+\(A=k^{-1}Zk\). Triangular covariance on \(\lambda_i\ge\lambda_j\)
+leaves the multiplier \(\sum_i(\Lambda_i-\mu_i)A_{ii}\).
+For a same-sign pair with \(\lambda_i<\lambda_j\) the \(E_{ij}\)
+variation is a right \(k\)-derivative (the extra left factors are
+unit triangular). Integrating by parts differentiates \(A_{ij}\)
+to \(A_{ii}-A_{jj}\); including the minus sign, these terms sum
+to \(\sum_i(2\rho_c)_i A_{ii}\), canceling the multiplier.
+The domain \(\Re_{\rm Herm}(g^{-1}d)>0\), equivalently positive
+Hermitian part of \(d^{-1}g\), is convex in \(d\). Thus
+\(\psi_0(g)=\Phi(1,g)\) near the identity. Taking \(d=1-u\) and
+using left triangular covariance gives
+\(\Phi(1,(1-u)g)=\Phi(1,g)\) for \(u\) strictly triangular within
+signs, \(\lambda_i<\lambda_j\). The adjoint symmetry
+\(\Phi(1,z^*)=\overline{\Phi(1,z)}\) gives the opposite right shift.
+
+\paragraph{Decay and the local Gaussian estimate.}
+Write \(D_z\) for the sign-block diagonal of the positive Cartan
+factor. Since \(z^{-1}=JzJ,\det z=1\), Jacobi and Fischer imply
+\(\Delta_{S^c}(z)=\Delta_S(z)\ge1\). Split the weight order into
+equal-sign runs with successive unions \(S_i\). Fischer bounds
+\(\det D_z\) by the product of run minors, each bounded by
+\(\Delta_{S_{i-1}}\Delta_{S_i}\) by applying Fischer on its
+complement. Across each boundary \(\mu\) drops by \(\ge500r^3+A\),
+so \(m_{-\mu}(z)^2=m_\mu(z)^2\ge(\det D_z)^c\) for
+\(0\le c\le500r^3+A\). The same holds after compact conjugation.
+Cauchy--Schwarz in \eqref{eq:real-FJ} gives
+\(|\psi_0(g)|^2\le(\det D_z)^{-c}\).
+For Cartan parameters \(t_i\ge0\), one has
+\(\det D_z=\prod_i\cosh^2t_i\), \(\|g\|=\exp(\max_i t_i)\) and
+\(\|g-D_g\|_{\rm HS}^2=2\sum_i\sinh^2t_i\), hence
+\begin{equation}\label{eq:real-coefficient-decay}
+ |\psi_0(g)|\le(2/\|g\|)^c,\qquad
+ |\psi_0(g)|^4\le(1+\|g-D_g\|_{\rm HS}^2)^{-c}.
+\end{equation}
+
+For either the noncompact or compact coefficient, if
+\(\|g-1\|_{\rm HS}=\delta\) and
+\(\delta T_0\le10^{-12}\), then for some \(0\le u_g\le1\)
+\begin{equation}\label{eq:real-gaussian-coeff}
+ \left|\psi_0(g)
+       e^{-\tr(\diag(\Lambda)\log g)}-u_g\right|
+ \le u_g/10+e^{-100T_0}.
+\end{equation}
+Use Hilbert--Schmidt norms for commutators. For \(X=g-1\)
+put \(y=(1-u)g(1-v)\), where \(u,v\) are the two strictly
+triangular parts of \(X\) within signs, with \(u\) supported
+on \(\lambda_i<\lambda_j\). The shifts give \(\psi_0(g)=\Phi(1,y)\).
+For a lower-segment projector \(P\) put \(A_P=[P,X]\).
+\begin{equation}\label{eq:real-minor-expansion}
+\begin{aligned}
+ \log\Delta_P(k^*yk)&=\tr(P\log g)+\tfrac14\|A_P\|^2+r_P(k),\\
+ |r_P(k)|&\le
+ 2\cdot10^5\delta\bigl(\|A_P\|^2+\|[P,k]\|^2\bigr).
+\end{aligned}
+\end{equation}
+Indeed for any orthogonal projector \(Q\) and
+\(\|H\|_{\rm HS}\le 1/100\), the power series gives
+\[
+\begin{aligned}
+ \log\det(1+QH)
+   &=\tr(Q\log(1+H))-\tfrac14\tr([Q,H]^2)+R,\\
+ |R|&\le16\|H\|_{\rm HS}\|[Q,H]\|^2.
+\end{aligned}
+\]
+In the difference of the degree-\(m\) traces each path crosses
+between \(Q\) and \(1-Q\) twice or more. Its sum is bounded by
+\(2^m\|H\|_{\rm HS}^{m-2}\|[Q,H]\|^2\) for \(m\ge3\), and
+degree two gives the commutator term. For \(H=y-1\),
+\(\|H\|_{\rm HS}\le4\delta\) and
+\(\|[P,H]-(A_P)_{\rm off}\|\le7\delta\|A_P\|\) by multiplication.
+The shifts preserve the determinant and upper-segment minor.
+Subtract the expansion for the upper segment from the determinant
+expansion to obtain the quadratic term
+\(\tfrac14\tr(A_P^2)-\tfrac12\tr((A_P)_{\rm off}^2)\).
+Since \(\|A_P^*-JA_PJ\|\le3\delta\|A_P\|\) by unitarity, this
+is \(\|A_P\|^2/4\) to within \(1000\delta\|A_P\|^2\).
+
+For \(Q=kPk^*\) and \(D=Q-P\), the diagonal blocks of \(D\)
+have total trace norm \(\|D\|^2\), since \(PDP=-PD^2P\) and
+\((1-P)D(1-P)=(1-P)D^2(1-P)\). In the off-diagonal trace
+with \(\log y\), the term \((A_P)_{\rm off}\) pairs to zero
+with \([P,D]\) because \(D\) preserves signs. The error is
+at most \(8\delta\|D\|^2+12\delta\|D\|\|A_P\|\).
+The change in the quadratic term is at most
+\(20\delta(\|D\|^2+\|A_P\|^2)\) by
+\([Q,H]-[P,H]=[D,H]\). This proves \eqref{eq:real-minor-expansion}
+also in the compact case.
+
+Summing \eqref{eq:real-minor-expansion} over the
+thresholds of \(-\mu\) gives
+\[
+\begin{aligned}
+ \psi_0(g)e^{-\tr(\diag(\Lambda)\log g)}
+  &=e^{-q}\,c_\Lambda^{-1}\int_K|m_\Lambda(k)|^2
+                                         e^{-r(k)}\,dk,\\
+ |r(k)|&\le10^6\delta\bigl(q+H_\Lambda(k)/2+r^2\bigr),
+\end{aligned}
+\]
+where \(H_w(A)=\sum_{i,j}|w_i-w_j||A_{ij}|^2\) and
+\(q=H_\mu(X)/4\). In summing, use that \(k\) preserves
+signs and \(|(\mu_i-\mu_j)-(\Lambda_i-\Lambda_j)|\le2r\)
+there. The difference of the two linear phases is
+bounded by \(2r^2\delta\).
+For unitary \(k\) the squared \(P\)-minor is the determinant
+of \(1-Pk(1-P)k^*P\) on \(\im P\). Bounding by the exponential
+of minus the defect trace gives \(|m_\Lambda(k)|^2\le e^{-H_\Lambda(k)/2}\).
+The compact Weyl dimension formula has numerator factors \(\le L+r\),
+so \(c_\Lambda^{-1}\le e^{T_0}\). At \(|r(k)|\le1/20\),
+\(|e^{-r(k)}-1|\le1/10\); elsewhere the preceding bound forces
+\(q+H_\Lambda(k)/2+r^2\ge5\cdot10^4T_0\).
+The resulting exponential tail, even multiplied by \(e^{T_0}\),
+is at most \(e^{-100T_0}\). This gives
+\eqref{eq:real-gaussian-coeff} with \(u_g=e^{-q}\).
+
+\paragraph{A point with uncancelled Bessel integral.}
+Let \(x_0\) denote the distinguished positive unit vector in
+the compact type, and use the sign basis for the noncompact
+group. Put \(t_0=0\), \(t_{i+1}=\Lambda_i-a\)
+for \(0\le i<2n\), and
+\[
+ c_i^2=\prod_{j\ne i}|t_i-t_j|,\quad
+ q_0=c_0\sum_{i=0}^{2n-1}c_{i+1}^{-1}e_i,\quad
+ q_j=\sum_{i=0}^{2n-1}
+            c_{i+1}^{-1}t_{i+1}^{\,j}e_i\quad(j\ge1).
+\]
+The \(e_i\) are the steep coordinates of the sign basis.
+The distinct integral nodes give \(c_i\ge1\). Lagrange
+interpolation yields \(\sum_i(-1)^i P(t_i)/c_i^2=[t^{2n}]P(t)\)
+for \(\deg P\le2n\). Since the sign of \(e_i\) is \(-(-1)^{i+1}\),
+\(q_0\) is positive unit and orthogonal to \(q_1,\ldots,q_n\),
+and \(h(q_j,q_l)=-\mathbf1_{j+l=2n}\) for positive \(j,l\)
+with \(j+l\le2n\). Independence through \(q_n\) follows by
+polynomial evaluation at the nodes. Witt extension gives a
+real isometry \(x\) sending \(X\) to the other positive
+coordinates, \(q_0\) to \(x_0\), and \(q_1,\ldots,q_n\) to
+the ordered frame with \(f_n=z\).
+
+To bound \(\sigma(x)\), let \(M_1=\max_{1\le a<2n}\|q_a\|\)
+with \(\|q_a\|\le\sqrt{2n}(2b^2)^a\). Ordinary Gram--Schmidt
+on \(q_1,\ldots,q_n\) gives residual vectors \(w_j\) of norms
+between \(M_1^{-1}\) and \(M_1\), since \(q_{2n-j}\) pairs
+with \(w_j\) with absolute value one and pairs to zero with
+the earlier columns. The triangular change is realized by
+\(\mathsf U\). The \(Jw_j/\|w_j\|^2\) for the isotropic \(w_j\)
+are paired isotropic duals orthogonal to the last frame
+column and have norms at most \(M_1\). A second Witt extension
+fixing the frame realizes them in the infimum for \(\sigma\).
+The resulting inverse matrix \(T\) has
+\(TT^*=J+T(1-J)T^*\). The \(n\) negative unit directions are
+the differences of paired isotropic columns divided by
+\(\sqrt2\), and the last frame column. Their images have
+norm at most \(M_1\) by orthogonality of the paired columns.
+Thus \(\|T\|^2\le1+2nM_1^2\) and
+\(\sigma(x)\le8nM_1\le b^{5n}\).
+
+Write \(A=x\diag(\Lambda)x^{-1}\) in the original frame,
+including the fixed orthonormal change from the sign basis.
+On \(X\) it is zero, on \(x_0\) it is \(a x_0+c_0 f_1\),
+and \(A f_j=a f_j+f_{j+1}\) for \(j<n\).
+It is self-adjoint for the Hermitian form. For \(s=uh\)
+in the Bessel subgroup write its three blocks relative to
+the two isotropic spans and the middle:
+\[
+ s=\begin{pmatrix} U&B&C\\0&h\oplus1&D\\0&0&U^{-*}\end{pmatrix}.
+\]
+Then
+\begin{equation}\label{eq:real-peak-phase}
+ \tr(A(s-1))-a(h_{00}-1)
+              =\sigma_{\mathsf U}(u)-\overline{\sigma_{\mathsf U}(u)} .
+\end{equation}
+The isotropic blocks of the trace give
+\(\sum_{j<\varrho}(U_{j,j+1}-\overline{U_{j,j+1}})\),
+and the middle block gives \(a(h_{00}-1)\). The remaining
+terms are \(B_{\varrho,z}-D_{z,\varrho}\), with
+\(D_{z,\varrho}=\overline{B_{\varrho,z}}\) by unitarity in the
+last column of \(U^{-*}\). Also \(\tr(s-1)=\tr(h-1)\), and
+\(U(X)\) embeds diagonally in the zero-weight blocks.
+
+\paragraph{Nonvanishing and the size of the peak.}
+Put \(g_s=x^{-1}s x\) in the sign frame, \(h_s=h\), and
+\(\phi(s)=\sigma_{\mathsf U}(u)-\overline{\sigma_{\mathsf U}(u)}\).
+Set
+\(\vartheta(s)=\psi_0(g_s)\overline{(h_s)_{00}^a}e^{-\phi(s)}\).
+We show, with \(R_*=(r+k)^2\),
+\begin{equation}\label{eq:real-peak-laplace}
+ ds\{s:\|g_s-1\|\le1\}\le
+               \beta^{20R_*}\left|\int\vartheta(s)\,ds\right|.
+\end{equation}
+Set \(e_*=10^{-13}/T_0\). If
+\(\|g_s-D_{g_s}\|_{\rm HS}\ge e_*\), then
+\eqref{eq:real-coefficient-decay} and \eqref{eq:real-gap}
+give \(|\vartheta(s)|\le \beta^{-100R_*}\).
+Independently
+\(|\vartheta(s)|\le (2/\|g_s\|)^{16R_*}\).
+The geometric mean of these bounds is
+\(\beta^{-50R_*}(2/\|g_s\|)^{8R_*}\).
+
+On the complementary region we may translate \(s\)
+on the left by the common \(U(X)\) so that both
+\(\|g_s-1\|_{\rm HS},\|h_s-1\|_{\rm HS}\le10e_*\),
+without changing \(\vartheta\). Here are the details.
+Let \(Q\) be the isometric inclusion of the zero-weight
+block in the sign frame, \(P=QQ^*\), and \(c=(1-P)(g_s-1)\).
+The signed row norm identities of \(J\)-unitarity,
+weighted by \(-\Lambda_i\in[B,3B]\) off \(X\), give
+\[
+ B\|c\|_{\rm HS}^2 -2\Re\tr(\diag(\Lambda)(g_s-1))
+              \le6B e_*^2 .
+\]
+The real part of this trace equals that for \(h_s\)
+with its nonnegative compact weight, and is nonpositive.
+So \(\|c\|_{\rm HS}\le\sqrt6 e_*\).
+Let \(W_0=(1+c/2)^{-1}\), \(N_0=(g_s-1)W_0Q\).
+The columns \(W_0Q=Q-(1-P)N_0/2\) and
+\(g_s W_0Q=Q+P N_0+(1-P)N_0/2\) have the same form;
+thus \(R=1+N_0^*Q\) is unitary on \(X\).
+Use \(R\) in the common compact block. For the translated
+matrix \(g_s'=1+T\), the off-sign norm is unchanged,
+\((1-P)T=c\), and \(PTW_0Q=0\).
+Taking the trace after multiplication by \(Q^*\) gives
+\(\tr c-\tr T=\tr((T-c)(W_0-1))\).
+The norm identities now give
+\(\|T\|^2+2\Re\tr T\le2e_*^2\) and
+\(-2\Re\tr c\le\|c\|^2\), with Hilbert--Schmidt norms.
+Since \(\|W_0-1\|_{\rm HS}\le\|c\|_{\rm HS}\), these imply
+\((\|T\|-\|c\|)^2\le2e_*^2+4\|c\|^2\).
+Thus \(\|T\|<8e_*\). The trace identity now gives
+\[
+ \|h_s'-1\|^2=-2\Re\tr T
+ \le \|c\|^2+2(\|T\|+\|c\|)\|c\|<100e_*^2 .
+\]
+Both coefficients and the phase are unchanged by this
+translation because both vectors have weight zero on \(X\).
+
+The trace difference \eqref{eq:real-peak-phase} holds for
+\(\log g_s',\log h_s'\). Indeed the phase is additive, so its
+\(m\)-th finite difference at integer powers of \(s'\) is zero
+for \(m\ge2\). The weighted traces of \((g_s'-1)^m\) and
+\((h_s'-1)^m\) therefore agree. Sum the logarithm series and
+apply \eqref{eq:real-gaussian-coeff} to both coefficients.
+After phase cancellation their product is nonnegative real
+up to relative error \(1/4\) and absolute error \(4e^{-100T_0}\).
+Hence in both regions
+\[
+ 4|\vartheta(s)|\le
+ 8\left(\Re\vartheta(s)+
+           16\beta^{-50R_*}(2/\|g_s\|)^{8R_*}\right).
+\]
+For the absolute error in the second region one can use
+\(\|g_s\|\le2\), since the rotation is unitary.
+
+Let \(\mathfrak b=ds\{\|g_s-1\|\le1\}\).
+A maximal \(\beta^{-8}/2\)-separated set there in the two
+matrix spaces has cardinal at most
+\((1+8\beta^8)^{2(r^2+k^2)}\le\beta^{18R_*}\).
+Each covering ball lies in a right translate of
+\(\max(\|g_s-1\|,\|h_s-1\|)\le\beta^{-8}\), since the
+inverse norms at its center are at most two. Thus the smaller
+neighborhood has measure at least \(\beta^{-18R_*}\mathfrak b\).
+Both coefficients have modulus at least \(1/2\) there.
+In fact for \(\|g-1\|\le(200(r+L+1)^5)^{-1}\) each
+compressed logarithm in \(\Phi(1,g)\) is bounded by twice
+its dimension times \(\|g-1\|\), so the summed inverse
+minor product is within \(1/2\) of \(1\). This also applies
+to the compact coefficient, or use \(h_{00}^a\).
+Hence \(\int|\vartheta|\,ds\ge\beta^{-18R_*}\mathfrak b/4\).
+The same packing gives
+\(ds\{\|g_s\|\le u\}\le(1+4u^2)^{2r^2}\mathfrak b\) for
+\(u\ge1\), and layer integration bounds
+\(\int(2/\|g_s\|)^{8R_*}\,ds\) by \(16^{8R_*}\mathfrak b\).
+Integration of the preceding pointwise bound gives
+\[
+ \Re\int\vartheta\,ds
+ \ge \mathfrak b\bigl(\beta^{-18R_*}/8
+                    -16^{8R_*+1}\beta^{-50R_*}\bigr)
+ \ge\mathfrak b\beta^{-20R_*}>0.
+\]
+This is \eqref{eq:real-peak-laplace}.
+
+\begin{proposition}\label{prop:real-peak-supplier}
+For the indicated real parameter and compact type there is
+a reproducing \(Y\) with \(\sigma(x)\le b^{5n}\), \(Y(x)\ne0\),
+and the estimates used in Lemma~\ref{lem:real-cutoff}, with
+\(\eta=8r^2+1+60(r+k)^2\).
+\end{proposition}
+
+\begin{proof}
+Set \(M=8r^2+1\) and, with \(ds=du\,dh\), take
+\[
+ Y(y)=\int_{\mathsf U H_0}\psi_0(x^{-1}sy)
+          e^{-\phi(s)}\operatorname{Sym}^{a}(h_s)^{-1}v_0\,ds .
+\]
+Right translation gives the required type and
+\(\langle Y(x),v_0\rangle=\int\vartheta\ne0\).
+If \(\|x^{-1}s_0y\|\le u\), right translation by \(s_0^{-1}\) sends
+the \(u\)-sublevel into \(\|g_s\|\le u^2\). Its volume is therefore
+\(\le5^{2r^2}u^{8r^2}\mathfrak b\); layer integration and
+\eqref{eq:real-peak-laplace} give
+\[
+ \int(2/\|x^{-1}sy\|)^M\,ds\le16^M\mathfrak b
+ \le b^M\beta^{20R_*}\|Y(x)\|.
+\]
+This uniform bound and \eqref{eq:real-coefficient-decay} imply absolute
+convergence. Continuity follows by domination on compact \(y\)-sets
+using \(\|x^{-1}sy\|^{-1}\le\|y^{-1}x\|/\|g_s\|\).
+Fubini with the integrable \(d\psi_0\) and Schur orthogonality
+\(d\int_G\psi_0(t^{-1})\psi_0(ut)\,dt=\psi_0(u)\) yield
+\(Y*(d\psi_0)=Y\). Finally \(2M+3r^3f\le500r^3+A\) gives both
+decay inputs, with \(\eta=M+60R_*\), \(\eta+99r^2\le r^3\)
+and \(b\ge2000\) by the standing bounds.
+
+\end{proof}
+
+\subsubsection{The Bessel cutoff}
+
+The hypotheses on the discrete-series coefficient used for the
+cutoff are as follows. Let \(\psi_0\) be the diagonal coefficient of a
+unit lowest-type vector, with formal degree \(d>0\). Its reproducing
+idempotent for convolution is \(e=d\psi_0\). Suppose \(Y\) is a bounded
+continuous Bessel function of the specified type, \(Y*e=Y\), with a
+point \(x\) satisfying \(\sigma(x)\le b^{5n}\) and \(Y(x)\ne0\).
+The right convolution is \((Y*e)(y)=\int_G e(t^{-1})Y(yt)\,dt\).
+Put \(M=8r^2+1\). For every \(y\) the peak estimates are
+\begin{equation}\label{eq:real-peak-input}
+\begin{aligned}
+ \|Y(y)\|&\le\int_{\mathsf U H_0}|\psi_0(x^{-1}sy)|\,ds,\\
+ \int_{\mathsf U H_0}(2/\|x^{-1}sy\|)^M\,ds
+       &\le b^\eta\|Y(x)\|.
+\end{aligned}
+\end{equation}
+Here and below \(ds=du\,dh\) in the graph of the
+unitary type and character. Suppose also that
+\begin{equation}\label{eq:real-decay-input}
+ |\psi_0(t)|\le(2/\|t\|)^{2M+j}\quad(j=0,\ 3r^3 f),\qquad
+ \eta+99r^2\le r^3.
+\end{equation}
+Proposition~\ref{prop:real-peak-supplier} supplies the two inputs.
+
+\begin{lemma}\label{lem:real-cutoff}
+Let \(I\) be the coordinate set of \(Y\). Under
+\eqref{eq:real-peak-input}--\eqref{eq:real-decay-input}, and with the
+coefficient parameter bounded in absolute value by \(L\), assume
+\(b\ge2000\) and \(r+L+1\le b^4\). The coordinates of
+\(W=|I|^{1/2}Y/\|Y\|_{L^2(d\dot y)}\) are orthonormal,
+and its cut \(V=\min(1,(R_c-\sigma)_+)W\) satisfies
+\[
+ \|W\|_2^2=|I|,\quad
+ \|V\|_2^2\le |I|,\quad
+ \|W-V\|_2^2\le |I|b^{-10r^2}.
+\]
+There are a left \(\mathsf U\)-invariant majorant \(A\) and a finite
+measure \(\mu_0\) on \(G\) such that
+\begin{equation}\label{eq:real-majorant}
+\begin{gathered}
+ \max(\|W(y)\|,\|V(y)\|)\le A(y)
+ \le \mu_0\{t:\sigma(yt)\le R_c\},\\
+ \mu_0(G)\int A\,d\dot y\le b^{2r^3}|I|.
+\end{gathered}
+\end{equation}
+On the set \(W\ne V\) the first inequality improves to
+\(\max(\|W\|,\|V\|)\le b^{-3r^3 f}A\).
+\end{lemma}
+
+\begin{proof}
+Put \(\omega_j(g)=(2/\|g\|)^j\),
+\(B=\{g:\|g-1\|\le1\}\), \(C=16^M\), and
+\[
+ \Phi(y)=\int_{\mathsf U H_0}\omega_{2M}(x^{-1}sy)\,ds,\qquad
+ d\mu(g)=\frac{C b^\eta\|Y(x)\|}{\vol B}\omega_M(g)\,dg.
+\]
+For \(t=x^{-1}sy,\ tg\in B\) one has
+\(\sigma(yg)\le\sigma(x)\|tg\|\le R_c\) and
+\(\omega_M(g)\ge C^{-1}\omega_M(t)\). Integrating over
+\(g\in t^{-1}B\) bounds \(\mu\{\sigma(yg)\le R_c\}\) below by
+\(b^\eta\|Y(x)\|\omega_M(t)\). Multiply by \(\omega_M(t)\),
+integrate over \(s\), and apply \eqref{eq:real-peak-input} to obtain
+\(\Phi(y)\le\mu\{\sigma(yg)\le R_c\}\).
+Unfolding gives \(\int\Phi\,d\dot y=I_0:=\int_G\omega_{2M}\)
+since \(dh\) has mass one. Put \(\epsilon=1/(200(r+L+1)^5)\).
+The small-ball estimate of \eqref{eq:real-peak-laplace} and Schur
+orthogonality give \(\vol\{\|g-1\|\le\epsilon\}\le4/d\).
+For \(u\ge1\), a maximal \(\epsilon/u\)-separated set in
+\(\|g\|\le u\) has size \(\le(1+2u^2/\epsilon)^{2r^2}\);
+its right translates of this small ball cover since
+\(\|g^{-1}\|=\|g\|\). Layer integration, also with \(\epsilon=1\),
+yields
+\begin{equation}\label{eq:real-volume-inputs}
+ \int_G\omega_M\le C\vol B,\qquad
+ dI_0\le8(2000(r+L+1)^6)^{2r^2}2^{2M}.
+\end{equation}
+In particular \(\mu(G)\le C^2b^\eta\|Y(x)\|\). The peak and
+decay bounds give \(\|Y\|\le\Phi\in L^1\cap L^\infty\).
+Reproduction, Cauchy--Schwarz and unfolding give
+\(\|Y(x)\|^2\le d^2 I_0\int\|Y(y)\|^2\Phi(y)d\dot y
+\le d^2 I_0\mu(G)\|Y\|_2^2\).
+The positive matrix \(\int YY^*\) commutes with the irreducible
+\(H_0\)-type and has positive trace \(\|Y\|_2^2\), so the stated
+scaling makes the coordinates orthonormal. For
+\(a=|I|^{1/2}/\|Y\|_2\), take \(A=a\Phi,\ \mu_0=a\mu\).
+The product in \eqref{eq:real-majorant} is at most
+\(|I|(dI_0 C^2b^\eta)^2\le |I|b^{2r^3}\). On \(W\ne V\)
+all \(\|x^{-1}sy\|>2b\) (otherwise \(\sigma(y)+1\le R_c\)),
+hence the stronger decay gives the factor \(b^{-3r^3f}\).
+Since \(A\le\mu_0(G)\), the squared error is at most
+\(|I|b^{2r^3-6r^3f}\le |I|b^{-10r^2}\).
+
+\end{proof}
+
+\subsubsection{Class cutoffs and absolute convergence}
+
+For the class \(c\) let \(\mathsf U_c(g)\) be its rational principal
+level subgroup, and let \(\mathsf U^0_c(g)\) be the subgroup fixing
+the frame pointwise. There is a measurable
+\(0\le\omega_c\le1\) on the real group, invariant under
+\(\mathsf U^0H_0\) at infinity, with sum one over
+\(\mathsf U^0_c(g)\backslash\mathsf U_c(g)\) and such that on
+\(\sigma\le R_c\) its support belongs to \(\mathcal B_{R_B}\) at
+every real place. To obtain it, use the normalized indicator of the
+frame bounds
+\begin{equation}\label{eq:real-frame-indicator}
+ \bigl\|y_v^{-1}u_v F_a\bigr\|
+       \le b^{60\varrho+92}\sigma(y_v)\qquad(v,\ a).
+\end{equation}
+Only the upper triangular frame matrix of \(u\) enters these
+bounds. Its entries are discrete on rational cosets, and the bounds
+enclose a compact set of such matrices for fixed \(y\). There is
+always a qualifying matrix. To see this, choose a real unipotent
+putting \(y\) in the norm box and reduce the strict upper
+triangular entries of its frame matrix by rational elementary
+unipotents, successively from the lower rows upwards. In the
+\((a,d)\)-entry the principal-level elementary transformation
+adds a conjugate of an element in the ideal \(gN\OO_E\) with real
+scale \(\lambda_{v,d}/\lambda_{v,a}\). The trace-dual basis gives
+a representative with real absolute values at most
+\(b^{60\varrho+91}\), by the bound on \(\varpi\), the inequalities
+\(g\le b^{23}\), \(N\le b^{60n}\), and the frame scales.
+A right elementary step in row \(a\) affects only the rows at or
+above \(a\), and affects no other entry of that row, so the
+reduction proceeds without changing a reduced entry. The sum over
+at most \(n\) triangular entries in each column yields
+\eqref{eq:real-frame-indicator}. Since \(n\) satisfies the standing
+rank bound, \(b^{60\varrho+92}R_c\le R_B\). Invariance follows since
+left multiplication by \(\mathsf U^0H_0\) fixes the
+frame columns and \(\sigma\).
+Combine \(\omega_c\) with a measurable cutoff for the discrete
+group \(\mathsf U^0_c(g)\) to obtain the cutoff \(\beta_c\) of
+\(\mathsf U_c(g)\). Both cutoffs take values in \([0,1]\). For a
+product \(\prod_v a_v\) of left unipotent-invariant functions,
+unfolding gives
+\begin{equation}\label{eq:real-class-unfold}
+ \int \beta_c(y)\prod_v a_v(y_v)\,dy
+      =\nu\prod_v\int a_v\,d\dot y_v .
+\end{equation}
+
+\begin{lemma}\label{lem:real-near-packing}
+Fix \(c,s\), real points \(y,y'\), and distinct labels
+\((c'_i,\delta_i)\). Suppose that for every label of positive weight
+one can choose \(\gamma_i\in\delta_i\mathsf U_{c'_i}(g)\) over
+\((c,s,c'_i)\) such that \(\gamma_{i,v}^{-1}y_v\) is both in the frame
+box \(\mathcal B_{R_B}\) and in \(\sigma\le R_c\) at every
+infinite place. Suppose the frames \((y_v^{-1}\gamma_{i,v}F)_v\)
+have differences in a real subspace of dimension \(D\).
+For \(0\le w_i\le a\beta_{c'_i}(\delta_i^{-1}y')\),
+\begin{equation}\label{eq:real-near-packing}
+                         \sum_iw_i\le a b^{6n^2 D}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Distinct frames are \((NR_B)^{-1}\)-separated in maximum column
+norm. Indeed, at smaller distance their pairings against the first
+frame agree: after rational rescaling by at most \(N\), each
+difference is integral with all conjugates \(<1\), hence zero.
+The negative middle and opposite-isotropic coordinates coincide,
+and the Gram identities then give zero squared length for the
+positive-middle differences. Only the first isotropic block remains.
+Put the first relative point in its \(R_c\) norm box by a real
+unipotent. The resulting difference is at most \(R_c/(NR_B)\).
+In the last isotropic row the unitriangular action leaves the
+difference unchanged, and the integral rational entry costs at
+most \(b^{23\varrho}\) in rescaling. Since \(b^{23\varrho}R_c\le R_B\),
+the product formula gives equality there. Induct up the rows.
+
+Equality puts the relative isometry in the pointwise stabilizer;
+its compact component identifies the definite classes and is trivial
+at principal level by Section~\ref{sec:spanning}. It is therefore in
+\(\mathsf U^0_{c'_i}(g)\). Each frame fiber has weight at most \(a\)
+by the cutoff identity on the distinct labels, since
+\(\gamma_i^{-1}\delta_i\in\mathsf U_{c'_i}(g)\). In the translated
+\(D\)-space the frames lie in a radius-\(2R_B\) ball, so disjoint
+half-separation balls bound their number by
+\((1+4NR_B^2)^D\le b^{6n^2D}\).
+
+\end{proof}
+
+\begin{corollary}\label{cor:real-absolute-tail}
+For fixed \(c,s\) the sum in the unfolding formula
+\eqref{eq:unfold} is absolutely convergent. For any stable set of
+rational terms the sum over \(c'\) of the integrals of the norms
+of the differences between the full and cut kernels is at most
+\(\nu b^{-k^3 f}/2\). The same bound holds with any measurable
+nonnegative weight on the real points and rational terms whose
+sum over each left-right class-unipotent orbit is one.
+\end{corollary}
+
+\begin{proof}
+Write \(A_v,\mu_v\) for \eqref{eq:real-majorant} at \(v\).
+For fixed \(y\), apply \eqref{eq:real-near-packing} after inserting
+right translations by \(t=(t_v)\) of law \(\prod_v\mu_v\). If a
+term contributes, its relative point translated by \(t\) is in
+the cut, and a right class-unipotent representative puts it in
+the frame box by \eqref{eq:real-frame-indicator}. The frame
+dimension is at most \(2rnf\). Tonelli and the second inequality
+in \eqref{eq:real-majorant} give
+\[
+ \sum_{c',\gamma}\beta_{c'}(\gamma^{-1}y)
+       \prod_v A_v((\gamma^{-1}y)_v)
+ \le b^{12rn^3f}\prod_v\mu_v(G).
+\]
+Integrating with weight \(\beta_c(y)\prod_v A_v(y_v)\) and applying
+\eqref{eq:real-class-unfold} bounds the result by
+\[
+ \nu b^{(12rn^3+2r^3)f}\prod_v|I_v|.
+\]
+On a nonzero kernel difference some local full and cut factors
+differ, so the integrand has the extra factor \(2b^{-3r^3 f}\).
+Use \(\prod_v|I_v|\le b^{2kf}\), \(f\ge k\), and \(r\ge20n^2\).
+In particular \(r^3-k^3=(2n-1)(r^2+rk+k^2)\ge
+20rn^3\), so
+\(2b^{(12rn^3+2r^3)f+2kf-3r^3 f}\le b^{-k^3f}/2\).
+For a different orbit cutoff, insert its partition identity
+under the original integrals, use invariance of the kernel and
+of Haar measure, and sum by Tonelli. This proves both equality
+of the integrals and the unchanged bound for the difference.
+\end{proof}
+
+\subsubsection{The real frame matrix and its density}
+
+Put \(Z(g)=F^*JgF\), and write \(D_\varrho(Z)\) for the leading
+minor of order \(\varrho\). Set
+\[
+ \Delta(Z)=|\det Z|^2-|D_\varrho(Z)|^2,\qquad
+ c_G=\frac{\vol U(k)}{\vol U(r)}\frac{2\pi^k}{(k-1)!}.
+\]
+For \(\Delta(Z)>0\) let \(h=e_n^{\mathsf t}Z^{-1}\), let
+\(d_Z=(1-|h_n|^2)^{1/2}\), and put \(D_Z=\diag(1,\ldots,1,d_Z)\).
+Complete the frame by \(F'=(e_1^*,\ldots,e_\varrho^*,x_0)\)
+with \(x_0\) a fixed positive unit vector. In the basis \((F,F')\)
+and with identity on its orthogonal complement, choose the section
+\(\gamma_Z\) with matrix \(Y_Z X_Z^{-1}\), where
+\[
+\begin{gathered}
+ X_Z=\begin{pmatrix} Z^{-1}&B_{Z^*}D_Z^{-1}\\0&1\end{pmatrix},
+ \qquad
+ Y_Z=\begin{pmatrix} B_Z&(Z^*)^{-1}D_Z^{-1}\\D_Z&0\end{pmatrix},\\
+ B_Z=-\begin{pmatrix}h_{<n}^*h_{<n}/2&h_{<n}^*h_n\\0&1\end{pmatrix}.
+\end{gathered}
+\]
+The first block column sends \(F\) to
+\((FB_Z+F'D_Z)Z\). Substitution in the two forms gives the unitary
+identity and \(Z(\gamma_Z)=Z\). The analogous next column of the
+inverse is
+\begin{equation}\label{eq:real-inverse-section}
+                 \gamma_Z^{-1}F=(FB_{Z^*}+F'D_Z)Z^* .
+\end{equation}
+Witt extension applied to the two independent frames gives
+\(g=a_L\gamma_{Z(g)}a_R^{-1}\) with \(a_L,a_R\in\mathsf U^0H_0\).
+The independence follows from the block Gram matrix of \((F,gF)\):
+its determinant is nonzero when \(\Delta(Z(g))>0\).
+
+\begin{lemma}\label{lem:real-cell-Haar}
+On \(\Delta(Z)>0\) Haar measure is
+\begin{equation}\label{eq:real-cell-Haar}
+ c_G\Delta(Z)^{k-1}\,dZ\,du_L\,du_R\,dh_R\,d\dot h_L
+\end{equation}
+in the coordinates \(u_Lh_L\gamma_Z(u_Rh_R)^{-1}\).
+Here \(d\dot h_L\) is the invariant probability measure on
+\(U(k)/U(k-1)\), using representatives in \(H_0\).
+The law in \eqref{eq:real-cell-Haar} is independent of those
+representatives.
+\end{lemma}
+
+\begin{proof}
+The orbit \(C=gF\) has stabilizer \(\mathsf U^0H_0\). Its Gram
+constraint \(C^*JC=F^*JF\) is submersive since \(C^*J\) is onto.
+The coarea measure is \(G\)-invariant (\(|\det g|=1\)); at \(F\)
+its factor in skew and free coordinates is \(2^{-n}\), from the
+doubled diagonal real derivatives and unit off-diagonal shears.
+The group and stabilizer identity densities are \(1/\vol U(r)\)
+and \(1/\vol U(k)\), so quotient Haar multiplies coarea by
+\(2^n\vol U(k)/\vol U(r)\).
+
+Write \(CZ^{-1}=FA+E^*(1_\varrho,0)+PB\), with opposite frame
+\(E^*\), positive middle basis \(P\), and last row of \(A\) equal
+to \(-e_n^{\mathsf t}\). Write \(A_0,A_1\) for its upper left and
+upper right blocks, \(B=(B_0,B_1)\). The Gram equations are
+\[
+ A_0+A_0^*=-h_{<n}^*h_{<n}-B_0^*B_0,\quad
+ A_1=-h_{<n}^*h_n-B_0^*B_1,\quad \|B_1\|^2=d_Z^2.
+\]
+The \(k+\varrho\) free rows and the Hermitian constraint under
+congruence contribute \(|\det Z|^{2(k+\varrho)-2n}\).
+Solving the diagonal equations and integrating the last radius
+contribute \(2^{-\varrho}d_Z^{2k-2}/2\) times sphere area, canceling
+\(2^n\). Thus the density is proportional to
+\((|\det Z|^2d_Z^2)^{k-1}=\Delta^{k-1}\).
+Translations of \(B_0,\operatorname{skew}A_0\) are triangular
+shears of unit Jacobian, giving unipotent Haar; the direction of
+\(B_1\) has the invariant probability law, with area
+\(2\pi^k/(k-1)!\). Together these give \eqref{eq:real-cell-Haar}.
+
+\end{proof}
+
+\subsubsection{A mean square on one open cell}
+
+The proof uses the following right-derivative bounds for the same
+reproducing function as in Lemma~\ref{lem:real-cutoff}.
+If \(D_w W\) is the right derivative indexed by a word \(w\) in
+complexified matrix units and \(|w|\le2n^2\), then
+\begin{equation}\label{eq:real-derivative-Schur}
+ \int_{\mathsf U\backslash G}
+   \left\|\int a(y)D_wW(ty)\,dy\right\|^2d\dot t
+ \le P^{2|w|}\frac{|I|}{d}\int |a|^2\,dy
+\end{equation}
+for \(P\ge(r+1)^4(L+r+1+2n^2)\).
+Indeed \(e\) cuts out the lowest-vector line in each copy of the
+discrete series, so \(W=v_0\otimes u\) with \(\|u\|^2=|I|\).
+Schur orthogonality and Cauchy--Schwarz bound the squared integral
+of \(a(y)\langle\pi(y)d\pi(w)v_0,h\rangle\) by
+\(\|a\|_2^2\|d\pi(w)v_0\|^2\|h\|^2/d\). In degree \(j\)
+the compact weights shift by at most \(j\), so the compact Casimir
+is at most \(r(L+r+j)(L+2r+j)\), the full Casimir at least \(-r^3/4\).
+By \(E_{ab}^*=\epsilon_a\epsilon_b E_{ba}\) the sum of all
+matrix-unit squared derivative norms is bounded by twice the former
+Casimir plus \(r^3/4\) on unit vectors. Each derivative through the
+stated degrees thus costs at most \(P\); iteration gives
+\eqref{eq:real-derivative-Schur}.
+
+\begin{lemma}\label{lem:real-cell-contraction}
+Let \(R\ge b\), let \(\Delta=\Delta(Z(\gamma))>0\), and suppose
+\(y,\gamma^{-1}y\in\mathcal B_R\) for some \(y\).
+There are a compact set \(A_\gamma\), a probability law of
+\(t\in\mathsf U^0H_0\), and a finite measure \(m_\gamma\)
+supported on \(A_\gamma\) such that for every bounded measurable
+scalar \(a\)
+\begin{equation}\label{eq:real-cell-mass}
+\begin{aligned}
+ {\bf E}_t
+ \left\|\int_{A_\gamma}a(y)W(\gamma t y)\otimes W(t y)^*\,dy
+ \right\|^2&\le\int |a|^2\,dm_\gamma,\\
+ m_\gamma(G)&\le
+ \left(\frac{R^{9n}}{\Delta}\right)^{10^5n^4}
+ \frac{|I|^2}{d\,c_G(\Delta/2)^{k-1}} .
+\end{aligned}
+\end{equation}
+Almost surely, \(y\in\mathcal B_R\) with \(\sigma(\gamma t y)\le R\)
+implies \(y\in A_\gamma\).
+\end{lemma}
+
+\begin{proof}
+Write \(M_1=R^{9n}/\Delta\), \(Q=M_1^{9n}\),
+\(T=Q^5\), \(P=T^n\). From the two bounded frames,
+\(|Z_{ab}|\le R^2\); Hadamard gives \(\Delta\le R^{6n}\).
+In particular \(M_1\ge R\). On the \(P^{-6}\)-neighborhood
+of \(Z=Z(\gamma)\) the determinant formula and the adjugate
+give \(\Delta(Z')\ge\Delta/2\) and
+\(\max(\|Z'\|,\|(Z')^{-1}\|,d_{Z'}^{-1})\le P\).
+For instance, the derivative of each last or next-to-last
+minor with respect to one entry is bounded by
+\(n!(2M_1^2)^{n-1}\) throughout the neighborhood.
+The formulas for \(Y_{Z'},X_{Z'}^{-1}\) then give
+\(\|\gamma_{Z'}\|\le P^{12}\) and
+\(\|\partial\gamma_{Z'}\|\le4P^{18}\) in each real coordinate.
+
+Write \(\gamma=a_L\gamma_Za_R^{-1}\).
+We use a compact tube \(A_\gamma=\Omega\{\|z\|\le T\}\) where
+\(\Omega\subset\mathsf U^0\) has positive finite measure, with
+\[
+ \|y\|\le P^{20}\ (y\in A_\gamma),\qquad
+ \int_{\mathsf U^0}{\bf1}_{A_\gamma}(uy)\,du\le T|\Omega|.
+\]
+To construct the tube, use a diagonal isometry dilating the
+isotropic frame relative to its opposite. This gives \(d_0\) with
+\(\|d_0\|\le T^{6\varrho}\) and
+\(\|d_0^{-1}ud_0-1\|\le r^2\|u\|/T^6\) for \(u\in\mathsf U^0\).
+Set \(\Omega_i=\{u:\|d_0^{-1}ud_0\|\le i+2\}\).
+The packing estimate for a Haar ball in the matrix group
+gives \(|\Omega_{10r^2}|\le T^{10r^2}|\Omega_0|\);
+this follows by packing translates of the unit ball in
+the ambient real matrix space of dimension \(2r^2\).
+Some \(i<10r^2\) therefore has
+\(|\Omega_{i+1}|\le T|\Omega_i|\).
+For two decompositions \(u_0y=s_0z_0\), \(uy=sz\) in the tube,
+the element \(s^{-1}uu_0^{-1}s_0=zz_0^{-1}\) has norm at
+most \(T^2\) and belongs to \(\mathsf U^0\).
+The dilation then puts \(uu_0^{-1}s_0\) in \(\Omega_{i+1}\).
+The tube with \(\Omega=\Omega_i\) has the required orbital volume
+and norm at most \(T^{12\varrho+3}\le P^{20}\).
+
+Take \(t=a_R(uh)^{-1}\), with \(u\) uniform in \(\Omega\) and
+\(h\) uniform in \(H_0\). To see the support assertion set
+\(w=(uh)^{-1}y\). Its inverse frame is bounded by \(R\).
+The cut condition supplies \(v\in\mathsf U\) with
+\(\|v\gamma_Z w\|\le R\). The frame matrix \(L_v\) on \(F\)
+is upper unitriangular and
+\[
+ Z'=Z(v\gamma_Z)=L_v^{-*}Z,\quad
+ \Delta(Z')=\Delta,\quad |Z'_{ab}|\le R^2 .
+\]
+Thus \(\|(Z')^{-1}\|\le Q\). Equation
+\eqref{eq:real-inverse-section} and this transformation of \(Z\)
+give
+\[
+ w^{-1}F'D_Z
+  =(v\gamma_Z w)^{-1}F\,(Z'^*)^{-1}
+       -w^{-1}F B_{Z^*}.
+\]
+This bounds the opposite isotropic columns of \(w^{-1}\) by
+\(4\sqrt n RQ^2\). The operator \(1-J\) is supported on the
+span of the frame and its opposite. Unitarity, in the form
+\(w^{-1\,*}Jw^{-1}=J\), bounds \(\|w\|+1\) by \(8n\) times
+the largest norm of one of these columns or a frame column.
+Hence \(\|w\|\le Q^5=T\), and \(y\in A_\gamma\).
+
+For the mean square, apply the one-dimensional Sobolev inequality
+successively to the \(2n^2\) real coordinates of a cube of side
+\(P^{-8}\) based at \(Z\). The cube lies in the \(P^{-6}/2\)-ball.
+For \(g(Z')=\gamma_{Z'}(uh)^{-1}\),
+\(P^{40}\|g^{-1}\partial g\|\le P^{112}\)
+when \(\|u\|\le P^{20}\). Right differentiation of \(W(g y)\)
+conjugates the derivative by \(y\). Its two entry factors are
+absorbed into the test through
+\(|(y^{-1})_{ad}y_{cb}|/P^{40}\le1\) on the tube.
+There are at most \(r^4\) such terms at each derivative.
+Including the reciprocal side of the cube, the total Sobolev
+factor is at most \(P^{482n^2}\). For each averaged term use
+Lemma~\ref{lem:real-cell-Haar} in the cube, with
+\(\Delta(Z')\ge\Delta/2\). In taking the quotient by
+\(\mathsf U\), the allowed frame entries of two orbit points
+are bounded by \(P^2\) since their frame Gram matrices have
+norm and inverse norm at most \(P\). Thus the quotient costs
+at most \((2P^2)^{2n^2}\) in triangular Haar volume.
+Equation~\eqref{eq:real-derivative-Schur} for the derivatives
+of length at most \(2n^2\) now gives the bound
+\[
+\begin{split}
+ &c_G(\Delta/2)^{k-1}\int_{\Omega\times H_0}
+       \left\|\int a_0(y)W(\gamma_Z(uh)^{-1}y)\,dy\right\|^2du\,dh
+       \\
+ &\hspace{4em}\le P^{2000n^2}\frac{|I|}{d}\int |a_0(y)|^2\,dy
+\end{split}
+\]
+for any test \(a_0\) supported in the tube. The quotient
+calculation divides by the \(\mathsf U^0\)-fiber mass using a
+measurable function with integral one on each fiber.
+The bound on the triangular frame entries is independent of this
+choice.
+
+Apply this estimate with \(a_0=a\,\overline{W_j}\) and sum in
+\(j\). Bessel covariance accounts for \(a_L\) and \(t\) by
+constant unitary factors on the two tensor components. Thus
+\(m_\gamma\) has Haar density
+\[
+ \frac{P^{2000n^2}|I|}{|\Omega|d\,c_G(\Delta/2)^{k-1}}
+                   {\bf1}_{A_\gamma}\|W(y)\|^2 .
+\]
+The tube orbital bound and the triangular
+frame bound \((2P^{40})^{2n^2}\) give
+\[
+ \int_{A_\gamma}\|W\|^2\le|\Omega|T(2P^{40})^{2n^2}|I|.
+\]
+This is \eqref{eq:real-cell-mass}, since
+\(P^{2000n^2}T(2P^{40})^{2n^2}\le M_1^{10^5n^4}\).
+\end{proof}
+
+\subsubsection{Classes with large frame discriminant}
+
+Let \(\delta(\gamma)=\prod_v|\Delta_{\rm rat}(\gamma)_v|\),
+where \(\Delta_{\rm rat}\) is the rational invariant in
+Appendix~\ref{app:local}. A nonzero invariant has
+\(\delta(\gamma)\ge1\), since it is the norm of an algebraic
+integer in the real subfield. The real matrix discriminant at
+each \(v\) is positive on this locus and satisfies
+\[
+ \Delta_v=
+  \left(\prod_{a=0}^{\varrho}\lambda_{v,a}^2\right)^2
+             |\Delta_{\rm rat}(\gamma)_v|,\qquad
+ \lambda_{v,a}^2=|\kappa_v|^{2(\varrho-a)}/N.
+\]
+For a term of level \(n\) with
+\(\delta(\gamma)>N^fN_n^{\min}(\gamma)\)
+the row indices in \(F_\gamma\) equal one, so \(F_\gamma=\delta(\gamma)\).
+Here \(N_j^{\min}(\gamma)=
+ |N_{E/\Q}(D_j)|/N^{2f(j-\varrho)_+}\).
+
+\begin{proposition}\label{prop:real-large-class}
+Consider a stable set of level-\(n\) terms with discriminant
+greater than \(N^fN_n^{\min}\).
+For fixed \(c,s,c'\) the norm of its cut amplitude is at most
+\(\nu\sum_\gamma\alpha_n(\gamma)\), with the sum over the
+chosen near representatives in Appendix~\ref{app:local}.
+\end{proposition}
+
+\begin{proof}
+Represent each \(\mathsf U_c(g)\)-\(\mathsf U^0_{c'}(g)\) double orbit
+by a near \(\gamma\) when possible. Assign weight
+\(\omega_{c'}(\gamma^{-1}y)\) to that term only. The left stabilizer
+intersection with \(\gamma\mathsf U^0_{c'}(g)\gamma^{-1}\) fixes
+\(\gamma F\) and is trivial: its opposite-isotropic projection has
+rank \(\varrho\), forcing the middle then top shears to vanish.
+Thus each right coset modulo \(\mathsf U^0_{c'}(g)\) contributes once
+and the cutoff sums to one. An orbit meeting the cut has a near
+representative, by the right \(\omega_{c'}\) bound and left class
+reduction to the frame box.
+
+On a near term substitute \(y\mapsto\gamma t y\) at each place,
+with \(t\) from Lemma~\ref{lem:real-cell-contraction}, \(R=R_B\).
+Since \(R_B\ge R_c\) and \(\omega_{c'}(ty)=\omega_{c'}(y)\),
+the cut is supported in \(\prod_v A_{\gamma,v}\). Fubini tensors
+the squared-norm contractions, including for the common test
+\(\omega_{c'}\le1\); some translations therefore bound the compact
+full-function integral by \((\prod_vm_{\gamma,v}(G))^{1/2}\).
+Corollary~\ref{cor:real-absolute-tail} bounds the total error in
+replacing the cuts, since the substitution preserves measure and
+uses that same orbit weight.
+
+We verify the two necessary scale inequalities. Write
+\(d_I=\prod_v|I_v|\), \(q=10^5 n^4\),
+\[
+\begin{gathered}
+ S_0=\prod_{v,a}\lambda_{v,a}^2,\quad
+ S_1=\prod_{v,a}(\lambda_{v,a}^2)^{k+2(\varrho-a)},\\
+ m_E=2/\operatorname{rd}_E,\qquad
+ c_*=\left(\frac{\pi^k m_E^k\operatorname{rd}_E^{1/2}}
+                  {(k-1)!N^k}\right)^f .
+\end{gathered}
+\]
+The numerical hypothesis on the packet is
+\[
+ M_0 g^{f\varrho(2k+2\varrho+1)}N^{kf}c_*
+ \le (1+b^{-9})E_0d_\infty c_G^f m_E^{-nf}
+                     (\nu S_1/d_I)^2 .
+\]
+Substituting it in the product in \eqref{eq:real-cell-mass} gives
+\[
+ \frac{4\prod_v m_{\gamma,v}(G)}
+      {\nu^2\alpha_n(\gamma)^2}
+ \le
+ \frac{4(1+b^{-9})2^{(k-1)f}R_B^{9nqf}\,
+       \delta^{2-q}S_1^2 S_0^{-2(k-1+q)}N^{-kf}}
+      {b^{kf}g^{f\varrho(2\varrho+1)}c_* m_E^{nf}}.
+\]
+Here \(S_1^2S_0^{-2(k-1+q)}\le b^{120qn^2f}\), since
+\(\lambda_{v,a}^2\ge N^{-1}\) and
+\(q>2\varrho+1\). After substituting \(c_*\), the remaining
+factorial and discriminant factors are at most
+\(b^{(k+n)f/1000}\), using
+\((200fk\operatorname{rd}_E)^{1000}\le b\) and \(2\le\pi\).
+The ratio is at most
+\(8 b^{f(-k+18qn^3+120qn^2+(k+n)/1000)}\le1\).
+Finally \(\delta\le b^{11n^3f}\) by the frame box and Hadamard.
+The energy comparison \(E_0\ge \tau^{44}E_1\) gives
+\[
+ \alpha_n(\gamma)^2
+ \ge b^{-46\varrho kf-11n^3f(k+1)}
+ \ge b^{-2k^3f}.
+\]
+Thus the full compact integral is bounded by
+\(\nu\alpha_n/2\) per chosen term and the total tail
+is at most the sum of the other halves. If there are no
+near terms the cut integral is zero directly.
+\end{proof}
+
+\subsubsection{The complementary class bound}
+
+For \(y\in G\) define the frame volume
+\[
+              v(y)=|\det(((1-J)F)^* y^{-1}F)|.
+\]
+It is positive since a nonzero vector in the span of \(y^{-1}F\)
+has nonpositive Hermitian square and hence a nonzero projection
+onto the maximal negative subspace. It is invariant under
+left multiplication by \(\mathsf U^0\).
+We need an integrable real majorant for the quotient
+\((v(y)/v(\gamma^{-1}y))^{k+n}\).
+
+\begin{lemma}\label{lem:real-volume-kernel}
+Let \(\sigma(y)\le\theta\) with \(\theta\ge1\).
+Fix the frame Gram matrix \(Z\) and a normal form of level \(j\)
+as in Appendix~\ref{app:local}. Write \(z_0=Z_{\le j,\le j}\).
+Let \(E_\sigma\colon \C^a\longrightarrow\C^j\) be a coordinate
+inclusion, and \(D\in{\rm GL}_a(\C)\). Suppose the positive middle
+block of the first \(j\) columns of \(\gamma F\) has the form
+\(V_0 + A D E_\sigma^* z_0\) with \(A\in\C^{k\times a}\).
+There is a nonnegative function \(K\) of \(A\) majorizing the
+volume quotient for all such \(\gamma\), with
+\begin{equation}\label{eq:real-volume-kernel}
+ \int K(A)\,dA\le
+ \left(\frac{(2\theta^2)^j}{|\det z_0|}\right)^{k+n}
+ \left(\frac{\pi^a}{a!\,\theta^{2a}|\det D|^2}\right)^k .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let \(F_j\) be the first \(j\) columns of \(F\), \(E_j\) its
+coordinate inclusion, and \(B=((1-J)F)^*y^{-1}\) normalized on
+the left so that \(BF=1\). Put
+\[
+  t=\gamma F_j z_0^{-1},\quad P_0=Z_{*,\le j}z_0^{-1},
+  \quad T=\theta L_{\le j,\le j},\quad C=T P_0^* B,
+\]
+where \(L\) is the unitriangular frame matrix of \(\omega\)
+with \(\|\omega y\|\le\theta\). The normal form gives triangular
+column relations \(\gamma F Y_b=F X_b\) for \(b>j\), with both
+diagonal coefficients of modulus one. Since \(P_0^*X_b=0\)
+by orthogonality to \(\gamma F_j\), these relations, together
+with the first \(j\) columns, show
+\[
+ |\det(B\gamma F)|
+   =|\det(1+(Bt z_0-E_j)P_0^*)|
+   =|\det z_0|\,\theta^{-2j}|\det(CtT^*)|.
+\]
+The same calculation for \(j=n\) uses just the first \(j\)
+columns. The case \(j=0\) has volume quotient one.
+
+Set \(Y=JtT^*-C^*\). Then \(F^*Y=0\), so if \(Y_+\)
+is its positive middle projection, \(Y^*JY=Y_+^*Y_+\).
+Also \((Cy)(Cy)^*=-CJC^*\), since \((1-J)F\) is negative.
+The matrix \(Q_0=\theta^{-1}(\omega y)^{-1}F_j\) is a
+contraction and \((Cy)Q_0=1\). Thus
+\(-CJC^*\succeq1\). Expanding \(Y^*JY\) and using \(t^*Jt\preceq0\)
+gives
+\(-CtT^*-(CtT^*)^*\succeq1+Y_+^*Y_+\).
+The determinant of a complex matrix with positive Hermitian
+part has modulus at least the determinant of that part:
+conjugating by the positive square root reduces this to
+\(|\det(1+S)|\ge1\) for \(S\) skew-Hermitian.
+Hence \(|\det(CtT^*)|\ge2^{-j}\det(1+G_0^*G_0)\), where
+\(G_0=Y_+E_\sigma=A D E_\sigma^*T^*E_\sigma+C_0\) and
+\(C_0\) is fixed. The coefficient of \(A\) has determinant
+of modulus \(|\det D|\theta^a\). This supplies the majorant.
+For its integral, integrate the rows of \(G_0\) one at a time.
+If the accumulated positive matrix is \(B_0\), the next
+row changes its determinant by \(1+xB_0^{-1}x^*\).
+Changing to \(xB_0^{-1/2}\) contributes the Jacobian
+\(\det B_0\). The exponents of the one-row integrals are
+\(k+n,k+n-1,\ldots,n+1\); all are at least \(a+1\).
+Each integral of \((1+\|x\|^2)^{-a-1}\) on \(\C^a\)
+equals \(\pi^a/a!\) by polar coordinates. The change of
+matrix variable from \(A\) to \(G_0\) gives the determinant
+factor of \eqref{eq:real-volume-kernel}.
+\end{proof}
+
+\begin{proposition}\label{prop:real-thin-class}
+Let \(\gamma\) be a near term of level \(j\) whose discriminant
+is at most \(N^fN_j^{\min}(\gamma)\).
+The sum of the absolute cut integrals in its double coset
+under \(\mathsf U^0_c(g),\mathsf U^0_{c'}(g)\) is at most
+\(\nu\alpha_j(\gamma)\) of Appendix~\ref{app:local}.
+\end{proposition}
+
+\begin{proof}
+Write \(\beta_c^0\) for \(\beta_c\) restricted to points in
+the frame boxes and in the cut. Let \(m=\min(j,\varrho)\),
+\(D_j^*=N_j^{\min}(\gamma)\), and \(i_L\)
+be the index of the first \(m\) conjugate rows in the full
+isotropic row lattice. For a term \(\delta\) in the class,
+put
+\[
+ \mathcal S(\delta)=\int
+  \beta_c^0(y)\beta_{c'}^0(\delta^{-1}y)
+  \prod_v\left(
+      \|V_v(y_v)\|^2
+      \left(\frac{v(y_v)}{v(\delta_v^{-1}y_v)}\right)^{k+n}
+          \right)dy.
+\]
+The sum of the \(\mathcal S(\delta)\) is bounded by
+\begin{equation}\label{eq:real-one-sided-thin}
+ \nu d_I\,\tau^2(b^4g)^{-mkf}
+                       (i_L/\sqrt{D_j^*})^{k+1}.
+\end{equation}
+Partition by middle blocks. Right frame-fixing translations preserve
+the columns; left ones change their middle coordinates by integral
+multiples of \(g\) times the full isotropic rows. The Gram matrix
+and reductions agree. Color the \(k+1\) middle rows modulo the
+first \(m\) rows at cost \(\le i_L^{k+1}\). Within a color the
+difference is \(gLP_j\), where \(P_j\) is the matrix of these rows
+and the positive parts of \(L\) are integral class-lattice columns.
+
+Average over positive middle shears \(A_v D_v\) with \(A_v\) in
+the unit polydisc and \(D_v=\diag(\pi g/(b\lambda_{v,a}))_{a<m}\).
+The sum of Schur weights is left \(\mathsf U_c^0(g)\)-invariant.
+Insert the sum-one identity of its cutoff \(\chi_c\) in
+\(\beta_c=\omega_c\chi_c\) on each real \(\mathsf U^0\)-orbit,
+then right translate Haar by the shear; the other factors are
+unchanged and the averaging polydisc has volume at least one.
+After the inner estimate \eqref{eq:real-class-unfold} contributes
+\(\nu d_I\).
+
+Within a color the variables translate by \((b/\pi)v(L)\)
+(the frame scale cancels \(\lambda_{v,a}^{-1}\)), giving the
+same majorant of Lemma~\ref{lem:real-volume-kernel} with
+\(a=m,\ \theta=R_c,\ D=D_v\). Over any translated point the
+positive \(L\) is unique: each difference column would have a
+totally integral Hermitian square \(\le k(2\pi/b)^2<1\) in all
+conjugates. The remaining first-isotropic differences span real
+dimension at most \(2\varrho n f\); Lemma~\ref{lem:real-near-packing}
+bounds their weights by \(b^{12\varrho n^3 f}\le\tau\).
+
+The product of the local absolute values of the scaled
+leading determinants is
+\[
+                   \sqrt{D_j^*}\prod_{v,a<m}\lambda_{v,a}^2.
+\]
+Consequently the product of the right sides of
+\eqref{eq:real-volume-kernel} is bounded by
+\[
+ (D_j^*)^{-(k+n)/2}
+ \left(\prod_{v,a<m}\lambda_{v,a}^2\right)^{-n}
+ \left(\frac{(2\theta^2)^{j(k+n)}}{\theta^{2mk}}
+                  \left(\frac{b^2}{\pi g^2}\right)^{mk}\right)^f.
+\]
+Use \(\lambda_{v,a}^2\ge N^{-1}\),
+\(D_j^*\ge N^{-2f(j-m)}\), and \(N\le b^{60n}\).
+The factors with exponent independent of \(k\), after removing
+\((D_j^*)^{-(k+1)/2}\), cost at most \(b^{140fn^3}\).
+If \(j=m\), the remaining \(2^{jk}\) is absorbed by
+\((g/b^6)^{mk}\). If \(j=m+1=n\), the additional factor
+\(\theta^{2k}=b^{(12n+4)k}\) is also absorbed, since
+\(g/b^6\ge b^{14}\) and \(n\) satisfies the standing rank bound.
+The factor \(b^{140fn^3}\) is at most \(\tau\).
+With the colors and the packing bound this proves
+\eqref{eq:real-one-sided-thin}.
+
+The volume weights are reciprocal on swapping the two classes.
+Cauchy--Schwarz in the integral, then in the sum over \(\delta\),
+bounds the total by the geometric mean of \eqref{eq:real-one-sided-thin}
+and its reverse with index \(i_R\), namely
+\[
+ \nu d_I\tau^2(b^4g)^{-mkf}(i_Li_R/D_j^*)^{(k+1)/2}.
+\]
+Using \(F_\gamma=N^fD_j^*/(i_Li_R)\), \(b^{kf}=\tau^4\) and
+\(M_0N^{kf}d_I=E_1\), comparison with \(\nu\alpha_j\) reduces to
+\(N^f\tau^{8-32m}E_1\le V_j\), by \(N^f\le\tau^5\) for
+\(j\le\varrho\) and \(E_0\ge\tau^{44}E_1\) for \(j=n\).
+
+\end{proof}
+
+\subsubsection{Fourier bounds along the real flag}
+
+Use Section~\ref{sec:open-cell-coordinates}, with \(G_a=G^{(a)}\),
+\(Q_a=\mathsf Q_a\), and \(m_j=M_j\). Write \(N_{<j}=\mathsf U_{<j}\)
+and \(N_a\) for the Heisenberg group of pair \(a\).
+The real character is \(\psi(z)=\exp(z-\bar z)\).
+The bound on \(u^{-1}(n_a(v,\beta)-1)e_a^*\) rescales the
+vector variable by \(u^{-1}\) and intersects a disk of radius
+proportional to \(|u|\) with the affine skew line. Its
+coordinate-measure factor is
+\[
+                   \operatorname{fl}_a(u)=|u|^{2d_a+1}.
+\]
+The last quotient \(\theta_\varrho\) is the law of \(t(c)^{-1}h\)
+with \(h\) of compact Haar probability and density
+\(2\pi^k(|c|^2-1)_+^{k-1}/(k-1)!\) against \(dc\), by polar
+integration in the positive \(k\)-space.
+
+To fix its normalization,
+write the floor product as the law of
+left and right unipotents times the inverse of
+\(\gamma_c=(\prod_{a<\varrho}w_a(c_a))t(c_\varrho)\)
+and compact probability. Decompose the two unipotents
+into their frame-fixing parts and their upper triangular
+frame matrices. In Gauss coordinates
+\(Z=L_-^*\diag(c)L_+\) the Jacobian for the complex
+matrix entries is \(\prod_{a<\varrho}|c_a|^{4(\varrho-a)}\),
+by successive elimination of the first row and column, and
+\(\Delta(Z)=\prod_{a<\varrho}|c_a|^2(|c_\varrho|^2-1)\).
+Thus \((\vol U(k)/\vol U(r))m_{n+1}\) has the
+\(Z\)-density in \eqref{eq:real-cell-Haar}. To compare the
+remaining integrals it suffices to test a compact norm ball,
+which is bi-\(H_0\)-invariant and invariant under inversion.
+Use Witt extension to replace the Gauss section by \(\gamma_Z\).
+Unipotent translations and conjugation by \(H_0\) preserve
+the unipotent Haar of the pointwise stabilizer, and the
+compact probabilities are invariant under the shifts.
+By \eqref{eq:real-cell-Haar} the integral on this norm ball
+is at most its Haar measure after multiplying by
+\(\vol U(k)/\vol U(r)\). Hence \(m_{n+1}\) is locally finite,
+and it is nonzero since the floor densities have positive
+mass. It follows that \(m_{n+1}=\lambda\,dg\), with \(\lambda>0\)
+and
+\begin{equation}\label{eq:real-haar-ratio}
+                \lambda\frac{\vol U(k)}{\vol U(r)}\le1 .
+\end{equation}
+The identity \(m_{n+1}=\eta_{<\varrho}*\theta_{<n+1}\)
+then gives \(\int f\,d\theta_{<n+1}=\lambda\int f\,d\dot y\)
+for nonnegative left \(\mathsf U\)-invariant \(f\).
+
+For the cut \(V\) use the averages \(K_l^d\) of
+Section~\ref{sec:open-cell-coordinates}, also allowing a second
+bounded Bessel function \(V'\) of the same character. These
+averages are invariant under common left multiplication by
+\(Q_l\cap G_i\) when \(i\le l\) and \(d\) centralizes \(G_i\),
+and transform on the lower unipotent by the difference of the
+two Bessel characters, by absorption in the upper averages.
+Their absolute convergence follows from the quadric-mass bound
+below on the points whose first argument is brought into the
+norm box by the unipotent. Call \(y\) near at \(a\) when \(Q_a y\)
+meets that box. Set
+\begin{equation}\label{eq:real-floor-form}
+ \mathcal J_j^\phi(p,q)=
+  \frac{\vol U(k)}{\vol U(r)}\,
+  \frac{\mathcal I_j^{\rm loc}(p,q;\phi)}{(\lambda |I|)^2},
+ \qquad J_j=\mathcal J_j^1.
+\end{equation}
+Here \(\kappa_j=\prod_{a<j}|p_aq_a|^{d_a}\) is the head factor
+and the group variable \(x\) in \(\mathcal I_j^{\rm loc}\) is measured
+by \(\lambda\,dx\).
+
+The proof of absolute convergence and of the oscillatory
+estimates uses a close-pair weight on each floor.
+
+\paragraph{Weights and one-floor estimates.}
+Fix \(L\ge R_c\) and use disks of radius \(L^i\) for size \(i\)
+and \(\Lambda=L^2\). For a pair \(g,gx\), let \(U_a(g,x)\)
+be the \(e_a^*\)-coordinate range of vectors \(z'\) with
+earlier \(e_i^*\)-coordinates zero such that
+\[
+ \|g^{-1}z'\|<1/4,\qquad
+        \|g^{-1}z'-(gx)^{-1}z'\|<1/4.
+\]
+Put \(s=k-3n-2\) and \(P_j(g,x)=\prod_{a<j}|U_a(g,x)|^s\),
+where the bars are additive volume. Each range is open,
+bounded, and contains zero. For a kernel \(K\) put
+\[
+ \begin{split}
+ C_a(g,x)&=P_a(g,x)|K_{a+1}(g,gx)|^2,\\
+ B_a(g,x)&=\int(C_a+B_{a+1})(\sigma g,x)\,d\theta_a(\sigma),
+            \qquad B_{\varrho+1}=0,\\
+ Z_a(K,x)&=\int B_a(g,x)\,d\theta_{<a}(g).
+ \end{split}
+\]
+In these formulas \(U_a,P_j,C_a\) are used for interior
+hyperbolic floors and \(P_\varrho\) at the last floor.
+One has \(Z_a\le Z_0\) by expansion of the nonnegative sum,
+and
+\(\int |K_{a+1}(\sigma g,\sigma gx)|^2\,d\theta_a
+ \le B_a(g,x)/P_a(g,x)\), since the earlier ranges are invariant
+under \(\sigma\in G_a\).
+
+We record the real fiber estimates explicitly. In coordinates
+\((a,t,u,w,u')\) on a floor, the form is
+\(2\Re(\bar a t+\bar u\cdot u')+\|w\|^2\),
+where \(w\in\C^{k-1}\).
+Disintegrate with base \((p,w)\), \(p=(t,u)\), and residual
+variables \(a,u'\). On the quadric solve
+\(a=\bar t^{-1}(\gamma-h(u,w,u'))/2+it\beta\) for real
+\(\beta\), where \(\gamma\) is the required square.
+On a polydisc of radius \(B\) the fiber mass is bounded by
+\((2B/|t|)(\pi B^2)^d\) for \(|t|,\|u\|_\infty\le B\),
+with \(d\le\varrho\). Its integral over \(p\) is at most
+\(4\pi B^2(\pi B^2)^{2d}\). The \(t=0\) set is null in
+the defining chart. For ambient volume, integration over the
+disk in \(a\) gives the bound \((\pi B^2)^{2d+2}\).
+Thus both measures on vectors of size \(i\)
+have integrated fiber cap at most \(\Lambda^{99n(i+6)}\),
+including the at-most-four powers of \(L\) for the basis
+change. This estimate is independent of the dimension of
+the orthonormal block in its exponent.
+
+For the inverse-volume bound with dimension-free exponent, work
+in the positive orthonormal block \(e\C^{k-1}\). There impose at most \(\varrho\) specified linear equations and
+require \(g^{-1}ew,(gx)^{-1}ew\) to lie in the positive
+eigenspace of \(J\). The negative projection has rank \(n\),
+so the common nullspace contains an \((s+1)\)-plane.
+On it those two norms are exactly \(\|w\|\). In particular all
+\(\|w\|\le1/9\) in the plane give close pairs.
+For the orthogonal projection \(P\) to this plane,
+the range of \(v^*w\) contains the disk of radius
+\(\|Pv\|/9\). Conversely, if \(c\,v^*w\) is a difference
+of the Hermitian pairings of two close pairs for all such
+\(w\), then \(|c|\le3/\|Pv\|\), by expanding the difference
+into two terms each with one close-pair difference.
+The inverse volume and the volume of this capped range
+are therefore both bounded by \(\phi(v)=36/\|Pv\|^2\).
+On a size-\(i\) polydisc choose an enclosing Euclidean ball
+of radius \(L^{i+3/2}\). Polar integration gives
+\(\int_{\|w\|\le B} (36/\|w\|^2)^s\,dw
+ =36^s\pi^{s+1}B^2/s!\) on the \((s+1)\)-plane.
+The complementary dimension is at most \(3n\), and
+\((36\pi)^s/s!\le e^{144}\).
+It follows that \(\int_{\text{size }i}\phi^s\le
+\Lambda^{99n(i+1)}\).
+
+These estimates give three weighted integrals used below.
+On the support near the next floor, the \(\theta_a\)-integral
+of \(P_a/P_{a+1}\) is at most \(\Lambda^{10^4 n}\).
+Indeed test \(U_a(\sigma g,x)\) with \(\sigma ew\).
+Its \(a\)-th opposite coordinate is \(h(\sigma^{-1}e_a,ew)\),
+so its inverse volume is bounded by the inverse-volume
+estimate just proved. The orbit vector \(\sigma^{-1}e_a\)
+has size at most \(7\) after taking \(g\) in its near box.
+Quadric fibers contribute \(\Lambda^{99n(13)}\)
+and beam integration \(\Lambda^{99n(12)}\).
+
+Second, for fixed \(g\) near at \(a\), the integral of
+\(P_a(g,g^{-1}vy)\) over \(v\in N_{<a}\) with \(g^{-1}vy-1\)
+of size one is at most
+\(\prod_{i<a}( \pi^{2(k-1)}\Lambda^{4600n})\).
+Choose \(s\in Q_a\) with \(sg\) in the near box and replace
+\((g,y,v)\) by \((sg,sy,svs^{-1})\). The position \(g^{-1}vy\)
+is unchanged. The triangular action of \(Q_a\) leaves each earlier
+opposite coordinate on its successive quotient unchanged, so it
+preserves \(P_a\). Conjugation on \(N_{<a}\) by the lower unipotent
+and the residual isometry preserves Haar measure. We may thus take
+\(g\) boxed. In the \(i\)-th integration, absorb one support point
+\(\nu_0\) into \(y_0=\nu_0 y\) by right invariance of Haar measure.
+Write another point as \(\nu n_i(v',\beta)y_0\), with
+\(\nu\in N_{<i}\). For the positions \(x_0=g^{-1}y_0\) and
+\(x'=g^{-1}\nu n_i(v',\beta)y_0\), the relative matrix
+\((gx_0)(gx')^{-1}=n_i(v',\beta)^{-1}\nu^{-1}\) is a lower
+unipotent times \(n_i(v',\beta)^{-1}\).
+For a vector of opposite coordinate \(c\) in the new close
+pair and a beam vector in the original close pair,
+\eqref{eq:real-heis} gives the difference of their pairings
+as \(\bar c (v')^*ew\): the lower unipotent changes the
+first vector by earlier isotropic vectors, which pair to
+zero with the beam. Hence the cap for \(U_i\) is
+\(\phi(e^*v')\). The relative matrix of the two positions
+bounds the relevant opposite column
+of the shift by size \(14\). The central coordinate then
+costs \(\Lambda^{16}\), the volume fibers
+\(\Lambda^{99n(20)}\), and the beam integral
+\(\Lambda^{99n(19)}\). Iterating proves the assertion,
+with room for the factor \(\pi^{2(k-1)}\).
+
+Third, take a head \(w_p\) and a point \(g\) near at \(j\).
+Integrate \(P_j(w_p v g,x)^{-1}\) over the \(v\in N_{<j}\)
+for which \(w_pvg\) is near at \(j\). The result is at most
+\begin{equation}\label{eq:real-inverse-weight}
+ \Lambda^{10^6n^3}\prod_{a<j}\operatorname{fl}_a(p_a^{-1}).
+\end{equation}
+At each floor set the earlier isotropic entries of the
+translated beam to zero. This imposes at most \(\varrho\)
+linear conditions. The \(a\)-th opposite entry after the Weyl
+step is \(-p_a(v')^*ew\) by \eqref{eq:real-heis}.
+This gives the inverse bound on the scaled beam
+\(-\bar p_a e^*v'\) and the column-measure factor
+\(\operatorname{fl}_a(p_a^{-1})\).
+To bound the scaled opposite column, first put the base
+point in the box. A near-point translation factors as a
+residual isometry followed by a lower unipotent. The
+residual isometry commutes with the head and its conjugation
+preserves the lower Haar, so this change of base is allowed.
+On floor \(a\), let \(y=(n_a(v',\beta)\nu)g\) with
+\(\nu\in N_{<a}\), and take
+\(s=(n_a(v',\beta)\nu)^{-1}\), so \(sy=g\) is boxed.
+Write \(\bar p\) for the conjugate head through \(a\).
+The second boxed point is \(s'w_{\bar p}^{-1}y\) for
+\(s'\in Q_{a+1}\), since \(w_{\bar p}^{-1}\) is the
+original head through that floor. Set
+\(C=(sy)(s'w_{\bar p}^{-1}y)^{-1}\).
+Its first \(a+1\) frame columns are the columns
+\(s e_i^*\) multiplied by \(\diag(\bar p_0,\ldots,\bar p_a)\)
+and then an upper unitriangular matrix. For each entry \(u\)
+of the last column, the minor on the opposite rows through
+\(a-1\) and row \(u\) therefore equals
+\[
+               \left(\prod_{i\le a}\bar p_i\right)(s e_a^*)_u .
+\]
+Indeed the first \(a\) opposite rows of the columns
+\(s e_i^*\) are lower unitriangular with zero last column.
+The entries of \(C\) have size at most \(7\), so these
+minors and the principal products have size at most \(9n\).
+Division by the preceding principal product, whose
+inverse has size one, bounds \(\bar p_a s e_a^*\) and
+\(\bar p_a\) by size \(10n\). Subtracting the unit column
+gives size \(10n+1\) for
+\(-\bar p_a(s-1)e_a^*\). Here \(s=\nu^{-1}n_a(v',\beta)^{-1}\),
+which is the earlier lower translation allowed in the
+column estimate.
+The central coordinate, volume fiber and beam estimates
+with this size have total exponent less than \(10^6n^2\).
+The earlier factors are invariant under the current
+residual group. Multiplying proves \eqref{eq:real-inverse-weight}.
+
+\paragraph{Plancherel and the two different phases.}
+In the coordinates used for the fiber bound, consider
+\[
+             T(v)=\int\psi(\xi h(v+y,z))F(z)\,d\delta(z).
+\]
+The measure \(\delta\) is the quadric law of the actual
+orbit point of the floor, and the scalar amplitude
+\(F(z)\) is well defined since the averaged kernel is
+invariant under the stabilizer of that point.
+In the two copies of the coordinates
+\((a,t,u,w,u')\), keep the fixed variables \(p=(t,u)\) and
+\(p'\) fixed. The phase terms involving the residual
+variables \(a,u'\) of \(v\) depend only on \(p'\) in the
+second copy and can be dropped in absolute value before
+integrating in \(p'\). The remaining dependence on \(w\)
+is exactly the Euclidean Fourier transform in the
+orthonormal coordinates of \(z\). Cauchy--Schwarz first in
+the residual \(z\)-variables and then in \(p'\), with the
+fiber cap as weight, gives
+\begin{equation}\label{eq:real-floor-Plancherel}
+ \int |T(v)|^2 d\nu_0(v)
+ \le M_{\nu_0}M_\delta
+       (\pi^2/|\xi|^2)^{k-1}\int |F(z)|^2d\delta(z)
+\end{equation}
+on the respective boxes. Here \(M_\delta,M_{\nu_0}\)
+are the integrated fiber caps. The factor is
+\(\pi^2/|\xi|^2\) per complex coordinate since
+\(\psi(z)=\exp(2i\Im z)\) and the measure is ordinary
+Lebesgue measure. If a translated argument has size \(i\),
+an orbit vector of a nonzero integrand has size \(i+6\):
+write it using a representative in the next near box and
+apply the inverse of that representative to the fixed
+frame vector. Thus its cap in \eqref{eq:real-floor-Plancherel}
+is at most \(\Lambda^{99n(i+12)}\).
+
+For the Heisenberg phase at level \(a\) one also uses
+\[
+ \sigma_{\mathsf U}(h n_a(v,\beta)h^{-1})
+          =-h_{\rm Herm}(v,h^{-1}f_{a+2})\qquad(h\in G_{a+1}),
+\]
+where \(\sigma_{\mathsf U}\) is the sum of the simple
+superdiagonal entries. This is the \(a\)-th simple entry
+in \eqref{eq:real-heis}; the other simple entries vanish.
+Center a nonempty support at one of its points.
+If the first transformed argument there has size \(i\),
+and the difference of opposite columns after scaling
+by \(u^{-1}\) has size \(l\), the linear variable in the
+above pairing after centering is \(-\bar u\xi v\) for
+character difference \(\xi\sigma_{\mathsf U}\).
+The central coordinate integrates with its column bound.
+Applying \eqref{eq:real-floor-Plancherel} in the remaining
+variables costs at most
+\begin{equation}\label{eq:real-Heis-Plancherel}
+ (\pi^2/|\xi u|^2)^{k-1}
+ \operatorname{fl}_a(u)\Lambda^{100n(i+l+31)}
+\end{equation}
+times the squared norm of the next upper average
+integrated against \(\theta_{a+1}\).
+Indeed the vector fiber caps are
+\(\Lambda^{99n(i+12)}\) and \(\Lambda^{99n(l+6)}\),
+and the central width costs \(\Lambda^{l+2}\).
+All centering translations preserve \(\eta_a\).
+
+For \(j\le\varrho\), define
+\[
+ \mathfrak D_j(x)=
+ \Lambda^{3\cdot10^6 n^3}
+ \left(\prod_{a<j}\operatorname{fl}_a(p_a^{-1})\right)^2
+          Z_0(K^1,x)Z_j(K^{w_q^{-1}w_p},x).
+\]
+For a scalar weight \(|\omega|\le1\), let
+\(F_j(x)=\int|\mathcal F_j^\omega(x,g)|\,dm_j(g)\);
+let \(F_j^+(x)\) have the absolute values inside both
+floor integrations. The same notation includes the
+mixed kernel \(V,V'\) when needed. The relevant inequalities
+are
+\begin{equation}\label{eq:real-two-phases}
+ \begin{array}{ll}
+ F_j(x)^2\le(\pi^2/|\xi|^2)^{k-1}\mathfrak D_j(x)
+   & \omega(z)=\psi(\xi Z(z)_{jj}),\\
+ F_j(x)^2\le(\pi^2/|\xi|^2)^{k-1}\mathfrak D_j(x)
+   & \omega=1,\quad j=i+1,\quad \xi=p_i^{-1}-q_i^{-1}\ne0 .
+ \end{array}
+\end{equation}
+In the first case use
+\(Z(\sigma\tau^{-1})_{jj}=h(\sigma^{-1}f_{j+1},\tau^{-1}f_{j+1})\).
+A common residual element puts \(g,w_p^{-1}g\) in sizes
+\(60n^2,99n^2\), respectively, whenever the two upper
+averages are nonzero. For this assertion write a near
+representative as a residual isometry times a lower
+unipotent. The leading minors are bounded by \(L^{9n}\)
+by expanding the corresponding minors of the product of
+the two boxed matrices. Inserting a single other row in
+these minors bounds each partial head product times the
+corresponding opposite column by \(L^{9n}\) as well.
+Multiplication by the inverse partial products costs \(L\).
+Back substitution on the opposite columns, followed by
+the adjoint identity for the inverse, gives the two stated
+sizes. The residual element acts on both quadric measures
+without changing their pairing. The quadratic estimate
+\eqref{eq:real-floor-Plancherel} and Cauchy--Schwarz now
+bound the double average by the product of its two
+one-floor squared norms, with squared factor
+\((\pi^2/|\xi|^2)^{k-1}\Lambda^{10^6n^3}\).
+Integrate over \(m_j\) by Cauchy--Schwarz against the
+weights \(P_j(g,x)^{-1}\) and \(P_j(w_p^{-1}g,x)^{-1}\).
+After translating the second factor by the head, apply
+\eqref{eq:real-inverse-weight} to both. The translation
+preserves the quotient of \(m_j\) by the residual group:
+disintegrate the invariant Haar \(m_{n+1}\) along its upper
+factors, which commute with the head. This proves the
+first inequality.
+
+In the second case \(d=w_q^{-1}w_p\) scales \(e_i\) by
+\(p_i/q_i\). On \(N_i\) the difference of characters is
+\(-\xi p_i\sigma_{\mathsf U}\). Expand \(m_j\) along
+\(\eta_i\) and apply \eqref{eq:real-Heis-Plancherel} with
+\(u=p_i^{-1}\); the frequency then has modulus \(|\xi|\).
+Here are the weights in this step. Put \(w_{p,<i}\) for
+the head through \(i-1\). On the twisted side retain
+\[
+ {\bf1}_{\{w_pg\ {\rm near\ at}\ j\}}\,
+ \frac{P_j(g,x)}{P_i(w_{p,<i}g,x)}\,
+                 |K_j^{d}(g,gx)|^2.
+\]
+The two weights are unchanged by the current \(N_i\).
+On its support, both \(g\) and \(w_pg\) are near at
+\(j\). Choose the size-\(60n^2\) representative above
+for one support point and for each of the others.
+The residual matrices fix \(e_i^*\), so comparing two
+representatives bounds the centered \(i\)-th opposite
+column by size \(200n^2\), including the factor \(p_i\)
+from the head. Thus the exponent in
+\eqref{eq:real-Heis-Plancherel} is at most \(10^6n^3\).
+After that inequality the numerator \(P_j\) cancels
+against the one-floor bound \(B_j/P_j\).
+Apply \eqref{eq:real-inverse-weight} at \(i\) to the
+remaining denominator. On the untwisted side the
+Cauchy--Schwarz integrand is
+\(C_i(g,x)/P_j(w_p^{-1}g,x)\), with \(C_i\) a term of
+\(Z_0(K^1,x)\) after integrating against \(\theta_{<j}\).
+Apply \eqref{eq:real-inverse-weight} at \(j\) there.
+The factor \(\operatorname{fl}_i(p_i^{-1})\) from
+\eqref{eq:real-Heis-Plancherel} completes the product
+over \(a<j\) on the twisted side, proving the second
+inequality.
+
+\paragraph{Integration in the position.}
+We give the integrated bound needed for the tails in
+\(x\), since a bounded box estimate alone gives a
+nonintegrable loss in the positive middle dimension.
+For an unaveraged kernel put
+\[
+ \mathfrak N(K)=\iint |K(g,y)|^2
+              \,d\theta_{<n+1}(g)d\theta_{<n+1}(y).
+\]
+For a size bound \(L'\ge R_c\) on \(x-1\), with
+\(\Lambda'=(L')^2\), one has
+\begin{equation}\label{eq:real-position-self}
+ \int_{\text{size}(x-1)\le L'} Z_j(K,x)\,d(\lambda x)
+ \le n\,\pi^{2(k-1)\varrho}(\Lambda')^{4600n\varrho}
+                     \mathfrak N(K).
+\end{equation}
+Disintegrate \(M=\lambda dg\) as \(\eta_{<a}*\rho_a\), with
+\(\rho_a=\eta_a*\cdots *\eta_{\varrho-1}*\theta_{<n+1}\),
+and \(K_i=\pi^{2(k-1)}(\Lambda')^{4600n}\).
+In summand \(a\), set \(y=gx\) and disintegrate in \(y\).
+The modulus of \(K_{a+1}(g,\nu y)\) is invariant under
+\(\nu\in N_{<a}\); nonvanishing gives nearness at \(a+1\), hence
+at \(a\). The preceding positive-weight estimate therefore leaves
+\((\prod_{i<a}K_i)D_a\), where
+\[
+ D_a=\iint |K_{a+1}(g,y)|^2{\bf1}_{m_a(g,y)>0}\,
+        d\rho_a(y)d\theta_{<a+1}(g).
+\]
+Here \(m_a(g,y)\) is the volume of \(\nu\in N_{<a}\) for which
+\(g^{-1}\nu y-1\) has size one in base \(L'\). For \(a<\varrho\) expand \(\rho_a=\eta_a*\rho_{a+1}\). Fix one
+contributing \(n_0\in N_a\); for another \(n'\) choose
+\(\nu_0,\nu'\in N_{<a}\) putting \(x_i=g^{-1}\nu_i n_i y\)
+in the box. Take \(g_0=tqg\) boxed, \(t\in Q_{a+1}\cap G_a,\ q\in N_{<a}\).
+Normalization of \(N_{<a}\) by \(N_a,G_a\) then gives
+\((g_0x_0)(g_0x')^{-1}=\nu\,tn_0(tn')^{-1}\) for \(\nu\in N_{<a}\).
+Subtracting one gives \(g_0(x_0-x')(g_0x')^{-1}\), of size
+\(\le4+8+1\le14\) by the box bounds and adjoint inversion.
+This is the centered-column hypothesis of \eqref{eq:real-Heis-Plancherel};
+\(d\) commutes with \(N_a\) as \(a\ge j\), so the relative
+character is \(\sigma_{\mathsf U}\) and \(\xi=u=1\), sizes \(1,14\),
+cost \(K_a\). Positive-measure support implies \(m_{a+1}>0\).
+A simultaneous \(G_{a+1}\)-translate preserves that indicator and,
+by disintegration and preservation of \(N_{<a+1}\)-Haar, the
+\(\rho_{a+1}\)-integral of invariant functions. Its first-variable
+average adds \(\theta_{a+1}\), giving \(D_a\le K_aD_{a+1}\).
+At the last floor drop the indicator and apply Jensen to the compact
+probability average, absorbed in \(y\) by left invariance. Thus
+\(D_\varrho\le\mathfrak N(K)\); summing at most \(n\) terms proves
+\eqref{eq:real-position-self}.
+
+Let \(f_0(x)\le F_j^+(x)\) and suppose \(f_0^2\le e_0^2\mathfrak D_j\)
+on a given size-\(L'\) band in \(x-1\).
+Apply Cauchy--Schwarz and \eqref{eq:real-position-self}.
+The change of the second kernel under \(w_q^{-1}w_p\)
+on the upper measure has factor
+\(\prod_{a<j}|p_a/q_a|^{2(k+2(\varrho-a))}\):
+in a Weyl law it is precisely the change of its scalar
+pivot in the density and \(dc\). In the square root,
+this factor times
+\(\kappa_j\prod_{a<j}\operatorname{fl}_a(p_a^{-1})\)
+equals \(\prod_{a<j}|q_a|^{-1}\le L\).
+It follows that
+\begin{equation}\label{eq:real-position-band}
+\begin{split}
+ &\kappa_j\int_{\mathrm{band}}f_0\,d(\lambda x)\\
+ &\qquad
+ \le e_0\pi^{2(k-1)\varrho} L^{3\cdot10^6n^3+2}
+    (L')^{10^5n^2}
+                 \sqrt{\mathfrak N(K^1)\mathfrak N(K^{1}_{V,V'})}.
+\end{split}
+\end{equation}
+In the second factor the kernel on the right is untwisted,
+since its change-of-variables factor was included on the left.
+
+Set \(T_i=tL^{11ni}\), \(t\ge1\), and take the successive shells
+cut out by \(\max|(x-1)_{ab}|\le T_{i+1}^{99n}\). For \(i\ge1\)
+a contributing pair must have some close-pair range at or above \(j\)
+of area \(\le\pi/T_i^2\). Otherwise each supplies a coordinate
+\(|c|\ge1/T_i\); divide its vector by \(c\) and box both arguments.
+These normalized opposite columns and their relative-unipotent
+differences have size \(\le6\) in base \(T_i\), as do earlier columns
+by the head minors (\(T_i\ge L^{11n}\)). Triangular substitution
+and adjoint inversion bound the relative unipotent difference and
+its inverse difference by size \(6+4+20\varrho\). The two box
+changes then bound \(x-1\) by size \(99n\), contradicting the shell.
+
+At the first capped floor weighted Cauchy--Schwarz inserts its
+area to power \(s\) in the squared estimate, via \(P_a/P_{a+1}\)
+and \(C_a\). Expanding \(B_a\) to reach that floor costs at most
+\(\Lambda^{10^4n\varrho}\) in inverse integrals, included in
+\(\mathfrak D_j\). Unweighted floor mass is at most
+\(R_c^{24(k-1)+2574n}\) by the size-seven quadric and \(k-1\)
+beam coordinates. Thus on shell \(i\),
+\(F_j^+(x)^2\le e_i^2\mathfrak D_j(x)\) with
+\(e_i=(\pi R_c^{24})^kR_c^{9999n}T_i^{-s}\); this uses no cap at
+\(i=0,t=1\). For \(i=0,t>1\) assume the bound for \(f_0\) with
+\(e_0=(\pi R_c^{24})^k t^{-s}\).
+Set \(L'=T_{i+1}^{99n}\) in \eqref{eq:real-position-band}. The sum
+is at most twice its first-term majorant since \(s>10^9n^3\).
+When \(\|V'\|_2\le\epsilon |I|^{1/2}\), the quotient measure and
+Cauchy--Schwarz bound the geometric kernel norm there by
+\(\epsilon(\lambda|I|)^2\). With
+\(\Theta=(\vol U(k)/\vol U(r))\pi^{(2\varrho+1)k}\) this gives
+\begin{equation}\label{eq:real-shell-estimate}
+ \frac{\vol U(k)}{\vol U(r)}
+ \frac{\kappa_j\int f_0\,d(\lambda x)}{(\lambda |I|)^2}
+ \le\Theta L^{10^9n^4}R_c^{24k}t^{9.9\cdot10^6n^3-s}\epsilon .
+\end{equation}
+Indeed the remaining \(L\)-exponent is at most
+\(3\cdot10^6n^3+2+11n(9.9\cdot10^6n^3)+9999n+1\).
+Taking \(t=1\) proves absolute integrability also for mixed kernels.
+
+Apply \eqref{eq:real-shell-estimate} to either phase in
+\eqref{eq:real-two-phases}, with
+\(t=\max(1,R_c^{24}|\xi|)\). The first-shell assumption
+follows from \((\pi/|\xi|)^{k-1}\le
+(\pi R_c^{24})^k t^{-s}\) if \(t>1\).
+The form vanishes unless the absolute values of all
+head partial products of \(p,q\) are at most \(R_c^{9n}\),
+by the minor bound on the support.
+Choose \(L\) to be the maximum of \(R_c\) and the
+inverse absolute values of the head partial products.
+Put \(\ell_K(a)=a^K\min(1,a^6)\) and
+\(H_j(p)=\prod_{i<j}\ell_{n^6}(|p_0\cdots p_i|^{-1})\).
+Then \(L^{10^9n^4}\le L^{n^6}
+\le R_c^{9n(n^6+6)(2j+1)}H_j(p)H_j(q)\).
+Since \(s-9.9\cdot10^6n^3\ge k-n^7+6\) and
+\(R_c^{24}/t\le|\xi|^{-1}\), the estimate gives
+\begin{equation}\label{eq:real-band-bound}
+ |\mathcal J_j^\omega(p,q)|\le
+   \Theta b^{2000n^9}\ell_{k-n^7}(|\xi|^{-1})H_j(p)H_j(q)
+\end{equation}
+in both cases. The exponent \(2000n^9\) contains
+\((6n+2)(24n^7+9n(n^6+6)(2j+1))\),
+and is independent of \(k\).
+
+\paragraph{The common pivot and the bottom energy.}
+For a common final entry of absolute value greater than one set
+\begin{equation}\label{eq:real-top-vector}
+\begin{split}
+ \mathcal C_V(g)&=\int_G V(y)\otimes V(g^{-1}y)^*\,dy,\\
+ \Xi(p)&=
+ \frac{\sqrt{c_G}}{|I|}
+ (|p_\varrho|^2-1)_+^{(k-1)/2}
+ \prod_{a<\varrho}|p_a|^{k-1+2(\varrho-a)}
+                  \mathcal C_V(w_p t(p_\varrho)).
+\end{split}
+\end{equation}
+Set \(\Xi(p)=0\) when \(|p_\varrho|\le1\).
+On \(|c|>1\) take \(t(c)\) on the plane spanned
+by \(x_0,z\) to have diagonal entries \(-\bar c,-c\)
+and off-diagonal entries \(\sqrt{|c|^2-1}\), acting as
+the identity on its orthogonal complement. Thus its
+last frame pairing is \(c\).
+The top form is \(J_{\varrho+1}(p,q)=
+\langle\Xi(p),\Xi(q)\rangle\), hence is positive
+semidefinite on a fixed last pivot. It is continuous.
+To verify the local compact support in \(y\), move each
+of the two cut points into the norm ball \(R_c\) by a
+Bessel unipotent. The two inverse frames now have norm
+at most \(R_c\) in every column. Their cross Gram matrix is
+\(L^*\diag(p_0,\ldots,p_{\varrho-1},c)L'\), where \(L,L'\)
+are the two upper unitriangular frame matrices.
+Elimination in the leading \(\varrho\)-square block bounds
+the leading blocks of \(L,L'\), because the pivots \(p_a\)
+are locally bounded away from zero. The last row and column
+of the cross Gram matrix bound the last columns of
+\(L,L'\) by two triangular systems with those same pivots.
+Thus the original two inverse frames are bounded.
+Their isotropic columns include \(y^{-1}e_a\)
+and nonzero multiples of \(y^{-1}e_a^*\), since \(t(c)\)
+fixes these coordinates. The first frame includes \(y^{-1}z\).
+The norm estimate for the negative directions used above
+bounds \(\|y\|\) from these columns.
+The argument uses only the first \(\varrho\) pivots, so it
+also bounds the integrals as \(|c|\) tends to one.
+The prefactor then tends to zero. If \(t(c)\) is replaced by
+any \(t\in G_\varrho\) with last frame pairing \(c\),
+the top inner product is unchanged. The compact
+Cartan decomposition writes \(t=h\,t(c)\,h'\) with
+\(h,h'\in H_0\) when \(|c|>1\). They commute with the heads,
+and covariance of \(V\) and a Haar change of variables
+act unitarily on the tensors in both slots. When \(|c|\le1\)
+the prefactor vanishes.
+
+The substitutions in Section~\ref{sec:open-cell-coordinates}
+apply by \eqref{eq:real-shell-estimate}. At the last step
+the compact translates act unitarily on both correlation
+tensors. In their Gram product the two Haar factors
+\(\lambda\) cancel \(\lambda^2\) in \eqref{eq:real-floor-form}.
+The last quotient density times \(\vol U(k)/\vol U(r)\) is
+\(c_G(|c|^2-1)_+^{k-1}\), giving precisely
+\eqref{eq:real-top-vector}. Thus for \(j\le\varrho\),
+\begin{equation}\label{eq:real-pivot-recurrence}
+ \mathcal J_j^{\,\psi(\xi Z_{jj})}(p,q)
+ =\int_{\C}\psi(\xi c) J_{j+1}((p,c),(q,c))\,dc .
+\end{equation}
+
+It remains to estimate \(J_0\). Write
+\[
+ \delta_{AB}(x)=\lambda\int_{\mathsf U\backslash G}
+                            \langle A(y),B(yx)\rangle\,d\dot y .
+\]
+Duality and \eqref{eq:real-derivative-Schur} at the
+empty word give
+\(\int_G|\delta_{VW}(x)|^2\,dx\le
+ \lambda^2 |I|^2/d\).
+Multiplication by the normalization of \eqref{eq:real-floor-form}
+and by the factor \(\lambda\) in the level measure gives at
+most \(1/d\) by \eqref{eq:real-haar-ratio}.
+Pointwise,
+\[
+ |\delta_{VV}|^2\le|\delta_{VW}|^2+
+                    2|\delta_{VV}|\,|\delta_{V,V-W}|.
+\]
+For the error use the positive mixed majorant in
+\eqref{eq:real-shell-estimate}, with \(j=0\), \(t=1\),
+\(L=R_c\), and \(\epsilon=b^{-5r^2}\) from
+Lemma~\ref{lem:real-cutoff}. The contribution is bounded by
+\[
+ 2\Theta R_c^{10^9n^4+24k}b^{-5r^2}\le b^{-10}/d,
+\]
+since \(d\Theta\le b^{4r^2}\) and
+\((6n+2)(10^9n^4+24k)+11\le r^2\).
+Here the degree condition follows from the
+compact-dual degree formula: the factorials in the
+ratio of the compact-dual volumes cancel the
+corresponding factors of \(d\), and the remaining
+power of \(\pi\) is nonpositive. Bounding the weight
+differences by \(L\) in the doubled-parameter convention
+gives \(d\Theta\le L^{r(r-1)/2}\le b^{2r^2}\).
+We have proved
+\begin{equation}\label{eq:real-band-bottom}
+                         |J_0|\le (1+b^{-10})/d .
+\end{equation}
+Equations \eqref{eq:real-band-bound},
+\eqref{eq:real-top-vector}, \eqref{eq:real-pivot-recurrence}
+and \eqref{eq:real-band-bottom} are the real-place input
+to the additive summation in Appendix~\ref{app:poisson}.

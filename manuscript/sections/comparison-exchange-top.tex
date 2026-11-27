@@ -1,0 +1,211 @@
+\subsection{The exchange above the given spaces}
+\label{sec:exchange-top}
+
+Let an adapted splitting of \(X\) have middle space \(W_1\)
+of even rank \(n=2j\) and isotropic columns of rank \(b\).
+The large receiver is \(T=V'\oplus W_1\) and the small
+receiver is \(V'\) of rank \(b\). Let \(e=\binom{1_b}{0}\).
+The two standard real Gram matrices of the blocks are
+\(J_0,J_1\), with \(J=J_0\oplus J_1\). In Fock coordinates
+the additive Haar measure on \(\C^d\) is \(\pi^{-d}\)
+times Lebesgue measure. The Weil scale idele \(\mathbf a\)
+has finite part \(\alpha\) of Section~\ref{sec:hermitian-spaces}
+and components \((2\pi\operatorname{Im}\tau(j_E))^{-1/2}\)
+at infinity.
+
+\paragraph{Constructing the two real data.}
+
+Take fixed rapid reduced data \(v\) for \((W_1,V')\) and \(v_1\) for \((W_1,W_1)\), and write \(\mu_\tau\ge0\) for the archimedean weights of \(\nu\). Choose a smooth extension \(\Gamma(A)\) of the matrix inverse near \(J_0\), in each real factor. For a tuple of complex frames \(x\) define \(\zeta(x)=x\Gamma(x^*Jx)x^*Je\). If \(x^*Jx\) is near \(J_0\), this is the \(J\)-orthogonal projection of \(e\) onto the column space of \(x\).
+
+Choose a nonnegative smooth bump \(\sigma\) supported in a small compact neighborhood of \(e\) and positive at \(e\). There is a smooth unitary matrix \(k(y)\) for \(y\) in this neighborhood, carrying the standard subspace to \(\operatorname{im}y\). In fact write that subspace as \(\operatorname{graph}C\) and set
+\[
+ k(y)=
+ \begin{pmatrix}1&-C^\dagger\\ C&1\end{pmatrix}
+ \begin{pmatrix}(1+C^\dagger C)^{-1/2}&0\\0&(1+CC^\dagger)^{-1/2}\end{pmatrix},
+ \qquad C^\dagger=J_0^{-1}C^*J_1 .
+\]
+The binomial series converges after shrinking the neighborhood. The Gram matrix of the first factor is block diagonal with entries \(1+C^\dagger C,1+CC^\dagger\), in the adjoint defined by \(J\). This gives unitarity. A cutoff on \(C\) extends \(k\) smoothly outside the neighborhood, taking values in the same group.
+
+In the small mixed model prescribe the section
+\begin{align*}
+  v_{\mathrm{s}}[B]&=\kappa_0\,\sigma(eB)
+       \prod_\tau|\det B_\tau|^{2(j+\mu_\tau)}v,\\
+  \kappa_0^{-1}&=\int \sigma(eB)\prod_\tau|\det B_\tau|^{2(j+\mu_\tau)}
+                           \prod_\tau \pi^{-b^2}\,dB_\tau .
+\end{align*}
+This compact integral is positive. In the opposite zero slice
+\(Z=(A^{-1}\otimes I_b)U\) introduces the same factor
+\(|\det A|_{\A}^b\) and finite mixed vacuum as for the real Gaussian.
+The Gaussian has integral one in the stated measure, so the normalization
+\(\kappa_0\) makes the slice exactly \(v\).
+
+Prescribe the large mixed section, writing \(k=k(\zeta(x))\), by
+\[
+ v_{\mathrm{l}}[x]=\kappa_0\,\sigma(\zeta(x))\,\sigma(k^{-1}x)
+ \prod_\tau\overline{\det((k_\tau^{-1}x_\tau)_{\rm top})}^{\,2\mu_\tau}
+       \ \Omega_{j-\mu,0}(1,k)(v\boxtimes v_1).
+\]
+Both sections are smooth, compactly supported in their mixed variables
+(on the large support \(x=k(y)w\) with \(y,w\in\operatorname{supp}\sigma\)),
+and uniformly Schwartz in the others. Indeed each seminorm of a
+Heisenberg-translated Gaussian grows polynomially in the translation,
+so all rapid coefficient moments suffice. Weil transformations on compact
+parameter sets preserve these bounds by linear substitution, quadratic
+phases and Fourier transform, as does passage back from the mixed model.
+
+\paragraph{The real fiber calculation.}
+
+Put \(y_0=\zeta(h^{-1}e)\), \(\rho(h)=\sigma(y_0)\) for real \(h\in U(T)\).
+Where \(\rho\ne0\), the frames \(k(y_0)e,h^{-1}e\) of the same subspace
+differ by \(u\in U(J_0)\), say \(k(y_0)eu=h^{-1}e\).
+Then \(hk(y_0)\diag(u,1)=\diag(1,q_0)\) for \(q_0\in U(W_1)\).
+With \(p=\diag(u,q_0^{-1})\) one has \(x=(ph)^{-1}eB=k(y_0)eB\).
+Whenever either section contributes, its bump puts \(x^*Jx\) near
+\(J_0\) by unitarity, so \(\zeta(x)\) is the actual projection \(y_0\).
+Thus the real Weil operators for \(ph,k(y_0)\) cancel and the scalar ratio is
+\[
+ \prod_\tau \frac{\overline{\det B_\tau}^{\,2\mu_\tau}}
+                  {|\det B_\tau|^{2(j+\mu_\tau)}}=
+      \tau_\infty(\det B_\infty)^{-1}
+                    |\det B_\infty|_{\mathbb A}^{-n/2},
+ \qquad \tau=\nu^{\rm BC}.
+\]
+Here \(\tau(z)=\nu(z/\bar z)\) and \(|\,\cdot\,|_{\mathbb A}\) at a complex place is the square of the ordinary complex absolute value. If \(\rho(h)=0\), use \(p=1\). Any nonzero slice at \(h^{-1}eB\) would imply that \(\zeta\) is the actual projection and is \(y_0\), contradicting its first \(\sigma\) factor.
+
+The theta kernel factors on these tensors and the additive
+translation acts on the \(V'\) factor. By
+Lemma~\ref{lem:exchange-equal-rank-constant}, integration in the
+\(W_1\) variable gives the constant
+\(\lambda_\nu=J_{W_1}(v_1,\nu;1)\). The scalar in the remaining
+integrand is
+\[
+ \rho(h)\lambda_\nu\,\tau_\infty(\det B_\infty)^{-1}
+                         |\det B_\infty|_{\A}^{-n/2}.
+\]
+The replacement of \(h\) by \(ph\) preserves the integral
+by right invariance in its subgroup variables.
+
+\paragraph{The Fourier orbit and its measure.}
+
+Write \(G=U(T)(\A)\), \(L=U(V')(\A)\), \(H=U(W_1)(\A)\),
+\(P=L\times H\subset G\), and \(S_0=U(W_1)(F)\subset H\).
+On the upper parabolic of \(X\) write the argument as
+\(n(c,Z)m(q,g)\). Fourier averaging on the full matrix
+quotient uses probability measure, with the matrix \(M\)
+acting by the radical coordinate \(-2j_E M\).
+The half-trace character of a mixed term at the rational
+frame \(D\) becomes \(\psi(-\tr(j_E D^*J_T D\,M))\).
+Thus the \(j_ET_0\)-coefficient retains exactly
+\(D^*J_TD=T_0\). For \(T_0=J_{V'}\), Witt extension makes
+the frames one rational orbit. Its representative is \(e\)
+on the large side and \(1_b\) on the small side. Their
+rational stabilizers are \(S_0\) and the trivial group.
+
+With quotient Haar on \(P\backslash G\) from \(dk=d\ell\,dy\,d\dot k\)
+in Weil's formula, disintegration then counting \(S_0\subset H\) gives
+\[
+ \int_{S_0\backslash G}F(k)\,d[k]=
+ \int_{P\backslash G}\int_L\int_{[H]}F(\diag(y,\ell)k)\,d[\ell]\,dy\,d\dot k .
+\]
+This follows first by periodizing compact test functions, then for all
+absolutely integrable \(F\). The small orbit has Haar measure on \(L\)
+(trivial rational stabilizer); the \(H\)-integral already uses the
+quotient defining \(\lambda_\nu\).
+
+Write \(q=(\mathbf a A)Y\) with the fixed adelic frame \(A\) of \(V'\).
+For a unimodular index \(Y_fk_0\) is unitary for some integral unit
+\(k_0\). A contributing frame
+\(k_f^{-1}\diag(y_f,\ell_f)^{-1}eY_f\) is integral, and becomes
+orthonormal after multiplication by \(k_0\). Integral Witt extension
+takes it to \(e\), whose stabilizer is \(H_f\); hence \(k_f\in P_fK_{0,G}\).
+Choose its representative in \(K_{0,G}\): the determinant character
+of the marked standard rows cancels the Weil character, and all
+other vacua are fixed. The remaining common test requires
+\(x=y_f^{-1}Y_f\) integral, hence a unit since \(xk_0\) is unitary,
+with the same residual oscillator test. Applying Weil's formula to
+\(1_{K_{0,G}}\) shows this finite orbit has mass one, since
+\(P_f\cap K_{0,G}=K_{0,L}\times K_{0,H}\) also has mass one.
+At infinity \(\rho\) descends to \(P_\infty\backslash G_\infty\)
+because the projection depends only on the subspace; its compact
+graph support and positivity near the identity give the fixed factor
+\[
+   R=\int_{P_\infty\backslash G_\infty}\rho(h)\,d\dot h_\infty\in(0,\infty),
+\]
+where \(d\dot h_\infty\) is induced by the fixed real Haar measures.
+
+\paragraph{The determinant factors on the two sides.}
+
+Put \(\gamma=\nu^{-1}\upsilon_1^j\), \(\beta=\upsilon_1^b\). The two full source splitting characters are \(\gamma\beta\) on the large side and \(\beta\) on the small side. Recall that for the second splitting character \(\xi\) the source Levi acts on an \(s\)-row slice by
+\[
+  (\xi^{\rm BC}\upsilon^{-s})(\det q)^{-1}|\det q|_{\mathbb A}^{s/2}.
+\]
+Since \(\upsilon_1^{\rm BC}=\upsilon^2\) and \(n=2j\), the large and small Levi characters before inversion are respectively \(\tau^{-1}\upsilon^b\) and \(\upsilon^b\). In particular their full scalar ratio is \(\tau(\det q)|\det q|_{\mathbb A}^{n/2}\). The same additive radical phase occurs in both terms, because the Gram matrix is \(T_0\).
+
+With \(a=\det(\mathbf a A)\), \(B=y^{-1}Y\), \(u=\det(B_f)\), the determinant identity is
+\(\det q=a\det y\det B_\infty\,u\). Both \(u\) and \(\det y\) have idelic norm one. The standard large row test in this adapted frame is \(\varepsilon {\bf1}_{\rm int}\chi^{-1}(\det[D_K\,D_I])\), with \(|\varepsilon|=1\). At \(D_K=(x;0)\) the determinant is \(\det x\) times the determinant of the remaining \(W_1\) block. Thus the residual large data are the same vacuum \(f\) as on the small \(V'\) block and the standard determinant test on \(W_1\), multiplied by \(\varepsilon\chi(\pi u)^{-1}\). The small column test is read after transpose on the conjugate half, so its scalar is \(\chi(\pi\bar u)^{-1}\). For the finite unit \(u\),
+\[
+  \frac{\chi(\pi u)^{-1}\tau_f(u)}
+       {\chi(\pi\bar u)^{-1}}=1,
+\]
+since \(\tau_f(u)=\chi(\pi(u/\bar u))\). This accounts for every finite determinant character depending on \(x\). The real slice ratio cancels \(\tau_\infty(\det B_\infty)|\det B_\infty|^{n/2}\). The remaining factor \(\tau(\det y)=\nu(\det y)^2\) changes the first reduced splitting character from \(\gamma\) to \(\gamma\nu^2=\nu\upsilon_1^j\), precisely the small-side first reduced character; by definition the first character multiplies by its value on \(\det y\). The same additive translation in the \(V'\) block remains. The exact top coefficient identity is therefore
+\[
+ (\theta_{\rm large})_{j_E T_0}
+       =c_\nu(\theta_{\rm small})_{j_E T_0},\qquad
+ c_\nu=R\,\frac{v_{\rm vac,l}}{v_{\rm vac,s}}\,
+      |a|_{\mathbb A}^{n/2}\,\varepsilon\,\tau(a)\,\lambda_\nu .
+\]
+The two \(v_{\rm vac}\) are the fixed mixed-vacuum factors of the adapted Hom splittings, independent of \(\nu\). Both \(\varepsilon\) and \(\tau(a)\) have modulus one. If either mixed slice can be nonzero, its real Gram is congruent to \(J_0\) at every infinite place by the choice of \(\sigma\); applying \(q\), the fixed scale, and the unitary point does not change that inertia. Thus both coefficients vanish on the parabolic for an invertible index of any other real signature.
+
+\paragraph{Absolute Fourier unfolding.}
+
+Let \(H_{\min}\ge1\) be the truncated reciprocal first minimum in
+the product Euclidean norm of the moved receiving lattice. On
+translated vacua the absolute mixed sum is uniformly bounded:
+discreteness bounds the lattice count in each translated compact box,
+the finite test has compact support, and the translated real Gaussian
+is uniformly summable over unit boxes against the bounded reduced
+vacuum. Gaussian reconstruction extends this to its coefficient
+\(L^1\) norm.
+
+Suppose \(H_{\min}\le2\). At fixed covolume Minkowski's second
+theorem supplies independent vectors of bounded lengths and index. Passing among
+the finitely many superlattices in these coordinates gives bounded
+integral bases and bounded inverses. Multiplication by an integral
+generator of \(E\) and the trace-Hermitian pairing then have integral
+matrices in a bounded set. Identical matrices give a rational unitary
+identification by trace nondegeneracy. Thus the receiving points are
+compact modulo rational changes. In general, vectors shorter than one
+span an isotropic space (their integral pairings have all conjugates
+of modulus \(<1\)). With \(P_0\) its Euclidean orthogonal projection,
+\(1+P_0-\tfrac12J_TP_0J_T\) doubles the space, halves its \(J_T\)-image
+and fixes their orthogonal complement, preserving \(J_T\). Thus the
+minimum becomes at least \(\min(2/H_{\min},1/2)\). After
+\(O(1+\log H_{\min})\) steps in a fixed compact set one reaches
+the compact case. Uniform boundedness of the oscillator action there
+gives norm \(O(H_{\min}^A)\) for all finite mixed sums \(F_h\) with
+coefficients of modulus \(\le1\); rational changes only reindex them.
+
+If \(H_{\min}>2\), take a rational isotropic lattice column \(d\)
+of real length \(\le2/H_{\min}\) and the adapted source columns
+\(C=(K,I)\). Rational Heisenberg shifts \(dzC^*J_X\), \(z\in E^{b+n}\)
+a row, fix each mixed evaluation: \(C^*J_XK=0\), the rational phase is
+trivial, and the residual theta distribution is rationally invariant.
+Isotropy makes these shifts additive. Average over the compact adelic
+quotient in \(z\) in the moved frames. At a selected split place the
+conjugate-half character pairs with \(d_f'^*DC_f'\), nonzero on the
+compact support because \(d'_f\ne0\) and the determinant test makes
+\(DC_f'\) onto (parabolic changes preserve this). Some compact dual
+subgroup therefore kills the test, so the quotient average is zero
+under \(F_h\).
+
+Choose compact representatives of the quotient and multiply by an
+integer clearing finite shifts into the test stabilizer; this
+preserves probability and uses integrality of \(d_f'\).
+The real shifts are \(O(H_{\min}^{-1})\). Subtracting the average from
+the identity \(N\) times preserves the value under \(F_h\), while its
+coefficient norm is \(O(H_{\min}^{-N})\) times a fixed moment: integrate
+each Heisenberg directional derivative of the translated Gaussian,
+bounded by its direction length times a polynomial in the translation.
+Thus each finite sum is \(O(H_{\min}^{A-N})\), uniformly in its phases.
+With \(N>A\), optimizing the phases bounds the full absolute sum on
+the finite-volume quotient.

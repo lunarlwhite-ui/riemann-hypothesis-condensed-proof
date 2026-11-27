@@ -1,0 +1,463 @@
+\section{Introduction}
+\label{page:opening}
+
+\begin{theorem}\label{thm:grh}
+For every Dirichlet character \(\chi\), every zero of \(L(s,\chi)\)
+in \(0<\Re s<1\) lies on \(\Re s=1/2\). In fact,
+\(L(s,\chi)\ne 0\) for \(\Re s>1/2\), except that for the principal
+character this statement excludes its pole at \(s=1\).
+\end{theorem}
+
+The proof bounds the squared covolume of one nearly spanning family of
+theta lifts twice. Divisibility supplies the upper bound. For the
+lower bound, at each finite embedding one twist serves every one of
+its first \(m\) powers, at the original level. Selmer lengths bound
+the denominators on the original Hecke lattice; Hecke values and the
+weighted volume identity bound the individual lifts. Completing the
+same family lets the product formula cancel the common main term.
+The remaining prime-power error gains \(1/m\asymp x^{-1/2}\).
+The fixed-modulus prime number theorem clears the auxiliary scale;
+a quadratic twist, Landau's lemma and the functional equation then
+give the assertion. Section~\ref{sec:assembly} assembles the four
+propositions proved below.
+
+\section{The prime-power remainder and the spaces of forms}
+\label{sec:data}
+
+Let \(q_0\) be a positive multiple of \(18480\) and let \(d\) be
+a prime congruent to \(q_0/2-1\) modulo \(q_0\). Then \(d\equiv7
+\pmod 8\) and \(d\) is prime to \(q_0\). Indeed,
+\((q_0/2-1)^2\equiv1\pmod{q_0}\) and \(8\mid q_0/2\).
+Write \(K=\Q(\sqrt{-d})\) and \(\chi_d(n)=(n/d)\), with the
+Legendre symbol extended by zero on multiples of \(d\).
+
+For \(q=1\) or \(q=q_0\), let
+\[
+ \lambda_q(n)=\mathbf 1_{n\equiv1\ (q)}\Lambda(n)(1-\chi_d(n)).
+\]
+Here \(\Lambda\) is von Mangoldt's function. We use the entire
+function
+\[
+ L^\natural(s,\psi)=
+ \begin{cases}(s-1)L(s,\psi),&\psi\text{ principal},\\
+ L(s,\psi),&\psi\text{ nonprincipal}.
+ \end{cases}
+\]
+For fixed \(q,d\) put
+\begin{equation}\label{eq:mean}
+ \begin{split}
+ G_q(s)&=\frac{1}{\varphi(q)}\left(
+  \sum_{\psi\bmod q}\left(
+   \frac{(L^\natural)'(s,\psi\chi_d)}{L^\natural(s,\psi\chi_d)}
+   -\frac{(L^\natural)'(s,\psi)}{L^\natural(s,\psi)}
+  \right)-1\right),\\
+ c_q&=\Re G_q(1).
+ \end{split}
+\end{equation}
+The product \(\psi\chi_d\) is a character of modulus \(qd\). Dirichlet
+nonvanishing at \(1\) and the simple pole in the principal case
+ensure that the displayed logarithmic derivatives are regular there.
+The remainder, for \(y\ge1\), is
+\begin{equation}\label{eq:remainder}
+ R_q(y)=\sum_{n\le y}\lambda_q(n)
+   \left(\frac1n-\frac1y\right)-\frac{\log y}{\varphi(q)}-c_q .
+\end{equation}
+
+We describe the data needed for the covolume comparison. Fix \(q_0,d\).
+The three real scales \(x,x_1,b>1\) and the integer \(m\) satisfy
+\begin{equation}\label{eq:scales}
+ (\log b)^{100}\le x,\qquad x^{10^6}\le x_1,\qquad
+ x_1^{10^6}\le b,\qquad \sqrt{x}\le m\le2\sqrt{x}.
+\end{equation}
+If \(m=2^u\), put \(s=22u\), \(N_1=q_0\,2^s3^{\lfloor\log_3 s\rfloor+5}\)
+and \(E=K(\zeta_{N_1})\), with \(\zeta_{N_1}\) a primitive root.
+The complex embeddings extending a fixed embedding of \(K\) index the
+infinite places \(\Phi\) of \(E\); \(f=|\Phi|\).
+Since \(d\nmid N_1\), \(K\) is disjoint from \(\Q(\zeta_{N_1})\)
+over \(\Q\), and \(\Phi\) is identified with
+\((\Z/N_1\Z)^\times\) by action on \(\zeta_{N_1}\).
+Set \(A=\{\tau\in\Phi:\tau\equiv1\bmod q_0\}\).
+The reduction to \((\Z/q_0\Z)^\times\) is onto, so
+\(f=\varphi(q_0)|A|\). The data include a nonempty set \(B\) of
+places in the class \(-1\bmod q_0\), with \(|A|\le |B|\log b\).
+Let \(a\) be the least multiple of \(N_1\) at least \(xb\).
+Define the nominal order at \(\sigma\in\Phi\) by
+\[
+ w(\sigma)=
+ \begin{cases}a/x,&\sigma\in B,\\ a/x_1,&\sigma\notin B.\end{cases}
+\]
+In labels on \(\Phi\), an integer prime to \(N_1\) denotes its unit
+class, and an integer not prime to \(N_1\) denotes the identity
+class. Write \([n]\) for this label. For \(u>0\), set
+\[
+ P(u,\tau)=
+  \sum_{n\le a}\Lambda(n)(1-\chi_d(n))
+   \left(\frac{u}{n}-w([-n]\tau)\right)_+ ,
+ \qquad z_+=\max(z,0).
+\]
+Every prime dividing \(N_1\) splits in \(K\), so a term with
+\(\Lambda(n)(1-\chi_d(n))\ne0\) has \((n,N_1)=1\).
+To see the splitting, put \(c=(1+\sqrt{-d})/2\), of norm
+\((d+1)/4\). A prime dividing \(N_1\) divides this norm, and
+\((c)+(\overline c)=\OO_K\). An inert prime dividing \((c)\) would
+also divide \((\overline c)\). No prime dividing \(N_1\) ramifies,
+since the discriminant of \(K\) is \(-d\).
+
+Let \(c_1\) denote \(c_q\) at \(q=1\). The common subtraction
+in the sum of derivatives of order \(a\) is
+\[
+ P_* = a\left(\log a+c_1-\frac1f\sum_{\sigma\in\Phi}\log w(\sigma)\right),
+ \qquad
+ \mathcal R=\sum_{\tau\in A}\bigl(P(a,\tau)-P_*\bigr).
+\]
+The following is the exact distribution identity needed below.
+\begin{lemma}\label{lem:distribution}
+With the prime-power weights just defined, one has
+\begin{equation}\label{eq:distribution}
+ \mathcal R=a\left\{|B|\bigl(R_{q_0}(x)-R_{q_0}(x_1)\bigr)
+                  +|A|R_1(x_1)\right\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Put \(S_q(y)=R_q(y)+\log y/\varphi(q)+c_q\).
+For contributing \(n\), multiplication by \([-n]\) maps \(A\)
+bijectively to the fiber of \(-n\bmod q_0\). Hence exactly
+\(|B|\mathbf1_{n\equiv1\bmod q_0}\) of its elements see the cutoff
+\(x\); the rest see \(x_1\). Both lie below \(a\), so summing gives
+\[
+ a^{-1}\sum_{\tau\in A}P(a,\tau)
+   =|A|S_1(x_1)+|B|\bigl(S_{q_0}(x)-S_{q_0}(x_1)\bigr).
+\]
+The non-remainder terms sum to
+\(|A|(\log x_1+c_1)+|B|\log(x/x_1)/\varphi(q_0)=|A|P_*/a\),
+since \(f=|A|\varphi(q_0)\).
+
+\end{proof}
+
+\subsection{Covolume and index}
+
+The automorphic part uses \(k=r+1-m\), with \(r\) a power of \(3\)
+in \([x^5,3x^5]\). The source is a space of algebraic forms on a
+definite unitary group of rank \(k\). There are two split level
+primes \(g_0,g_1\) and a split prime \(N\). We write \(g=g_0g_1\).
+At the chosen places \(v\) of \(E\) over \(g\), reduction of the
+principal level in rank \(r\) gives
+\(\GG=\prod_v\mathrm{GL}_r(\F_v)\).
+The target \(W\), of dimension \(D\), is the image of the
+orthogonal central idempotent \(e_0\) on the principal-level
+forms of the first group \(U(Y_0)\), of rank \(r\),
+in the real rank-one projections specified in
+Section~\ref{sec:spanning}. The projector \(e_0\) is a sum over tuples of finite
+types, indexed by square-free monic polynomials of degree \(r\)
+with nonzero constant term. Over each level prime at least one
+label is irreducible with a primitive root. None of the labels
+may have a root in the residue field killed by the tame exponent
+\(M_\omega=(q_0d)^{s+6}\).
+The rank-\(r\) group at the first step is the one on
+\(\varrho=m/2-1\) hyperbolic planes and the middle space of
+rank \(k+1\), with the split prime \(N\) on its negative line.
+The Poincaré map starts in the column space. Its restriction to
+the \(N\)-ramified columns, scaled by the same nonzero seesaw
+constant in all translates, is followed by \(|\GG|e_0 s\),
+\(s\in\GG\). Thus the two comparisons concern one target
+space at level \(g\).
+
+The twist \(\vartheta\) is an anticyclotomic character of weight zero
+tamely ramified only at split places away from \(gN\). Select one
+place of each ramified pair in \(E\) to form \(Q\), so
+\(Q\cap\overline Q=\varnothing\). The corresponding Hecke character on
+\(E\) has ramification support \(Q\cup\overline Q\). Throughout the chain use the level at the
+original selected places of \(\vartheta\), including when a power
+of its residue character is trivial there. The trivial character
+is allowed. The composite \(\Theta_\vartheta\) of the \(m\) lifts
+is defined on the principal-level space \(V\), using
+\(\vartheta^j\) in the \(j\)-th lift. The comparisons use its
+restriction to \(W\). Let \(W_\vartheta\) be the space receiving
+the lift.
+
+The spaces \(W_\vartheta\) have the Petersson products in the class-sum
+normalization. In this normalization a level class with stabilizer
+of order \(a_c\) occurs with weight \(1/a_c\). Its value is a vector
+in the polynomial representation of the indicated weight, with
+its fixed rational Weyl Gram form. Let \(\C_\ell\) be the completion
+of \(\overline{\Q}_\ell\), with \(|\ell|_\ell=\ell^{-1}\). At an embedding
+\(\iota\colon \C\hookrightarrow\C_\ell\) the integral module in
+\(W_\vartheta\) consists of forms whose values in each class belong
+to the local Weyl lattice, transported by that class's finite
+adelic representative. It is denoted by \(\mathcal L_{\vartheta,\iota}\),
+with scalar ring \(\OO_\iota=\iota^{-1}(\OO_{\C_\ell})\).
+For a tuple \(y\) and \(\sigma\in\operatorname{Aut}(\C)\), write
+\[
+ \mathcal V_\sigma(y)=\det\!\bigl[
+  \langle(\Theta_1y_i)^\sigma,(\Theta_1y_j)^\sigma\rangle
+ \bigr]_{i,j}.
+\]
+The automorphism is applied to the coordinates in the finite class
+sum before taking the Hermitian products. This description of the
+conjugate form makes its positivity immediate from the positive
+Weyl Gram form.
+
+The tuple has index at most \(\delta\) if there are real
+\(e_\ell\) satisfying \(\sum_{\ell\in T}e_\ell\le\delta\)
+for every finite set \(T\) of primes, with the following property.
+Given \(\ell,\iota,\vartheta\) with \(\ell\) prime to the conductor
+of \(\vartheta\), there is a matrix \(U=(u_{ij})\) over
+\(\OO_\iota\) such that
+\begin{equation}\label{eq:index}
+ |\iota(\det U)|_\ell\ge e^{-e_\ell},
+ \qquad
+ \sum_j u_{ij}\Theta_\vartheta y_j\in\mathcal L_{\vartheta,\iota}
+ \quad\text{for every }i .
+\end{equation}
+The exponent \(e_\ell\) is common to the embeddings and twists
+at \(\ell\). The matrix is chosen separately for each of them.
+
+To specify the common main term, put
+\[
+ \Omega=\frac{2\pi}{\operatorname{rd}_E}
+           \exp\!\left(\gamma-\frac{L'(1,\chi_d)}{L(1,\chi_d)}\right),
+ \qquad
+ J(j)=\log(j!)-j\log(\Omega/g),
+\]
+where \(\operatorname{rd}_E=|\operatorname{disc}(E)|^{1/[E:\Q]}\)
+and \(\gamma\) is Euler's constant.
+Write \(w_0(\sigma)\) for \(w(\sigma)\) rounded up to a multiple
+of \(N_1\), plus \(r^8\). Define
+\[
+ H=mk\sum_{\sigma\in\Phi}
+   \bigl(J(w_0(\sigma))-P(w(\sigma),\sigma)\bigr),\qquad
+ \calB=fa(\log b)^3 .
+\]
+The error allowance in the covolume bounds is
+\(\mathcal B_{\mathrm{cov}}=\calB\log b\).
+Let \(\overline w=f^{-1}\sum_\sigma\log w(\sigma)\) and
+\(G=\log(g\,\operatorname{rd}_E/(2\pi))\). The level prime \(N\)
+is congruent to \(1\bmod M_\omega^2\), and its logarithm is
+chosen in the interval of length \(\sqrt{\log b}\) starting at
+\[
+ \lambda=m(\overline w+G)-G-\tfrac{15}{2}\log b.
+\]
+
+\subsection{Normalizations}\label{sec:notation-conventions}
+In all limits \(q_0,d,\varepsilon\) are fixed. Finite stabilizers have
+volume one, real measures use compact-dual normalization, rational
+points use counting measure, and each theta integral is divided by
+the volume of its source level (Section~\ref{sec:hermitian-spaces}).
+We normalize \(v_\ell(\ell)=1\). Over the integers \(O\) of a finite
+extension of \(\Q_\ell\), write
+\(\operatorname{len}_\ell=\length_O/e(O/\Z_\ell)\); thus \(O/\ell O\)
+has normalized length one.
+
+\section{The four propositions and their application}\label{sec:assembly}
+
+The existence and comparison statements below are joint statements
+about the construction just described. In particular the upper
+and lower estimates refer to the same maps and integral modules
+attached to the data in the existence statement.
+
+\begin{proposition}[Existence of the comparison data]\label{prop:data}
+Fix \(q_0,d\) as above and \(0<\varepsilon<1/100\).
+For each sufficiently large real \(x\) the construction yields
+data with \eqref{eq:scales} and with
+\begin{equation}\label{eq:scales-exact}
+ \log b=x^\varepsilon,\qquad
+ \log x_1=x^{\varepsilon/6},\qquad
+ |A|\le |B|\log b .
+\end{equation}
+The ranks, level, twist family of maps, and real numbers defined
+above belong to one such datum, with
+\((10^6\log x)^2\le\log x_1\). Its target dimension is positive
+and its common main term satisfies
+\begin{equation}\label{eq:crude-main}
+ |H|+m|\mathcal R|\le b^2x^{99}.
+\end{equation}
+\end{proposition}
+
+\begin{proposition}[A family of short lifts]\label{prop:short}
+For the data of Proposition~\ref{prop:data}, some independent
+tuple \(y_1,\ldots,y_n\) in \(W\) has index at most \(\delta\) and
+satisfies
+\begin{align}
+ n&\ge(1-4/b^2)D,
+ &
+ \delta&\le5D\log(1+b^2)\calB,\label{eq:short-index}\\
+ \mathcal V_\sigma(y)&\le
+     \exp\{n(H-m\mathcal R+\mathcal B_{\mathrm{cov}})\}
+     &&(\sigma\in\operatorname{Aut}(\C)).
+     \label{eq:short-vol}
+\end{align}
+\end{proposition}
+
+\begin{proposition}[Lower bound for the covolume]\label{prop:long}
+For the same data,
+let \(y_1,\ldots,y_n\) be independent in
+\(W\), with \(n\ge(1-4/b^2)D\) and index at most \(\delta\).
+If \(\mathcal V_\sigma(y)\le e^{V_{\mathrm{up}}}\) for every \(\sigma\),
+then
+\begin{equation}\label{eq:long}
+ D(H-3\mathcal B_{\mathrm{cov}})\le V_{\mathrm{up}}+2\delta .
+\end{equation}
+\end{proposition}
+
+\begin{proposition}[The one-sided zero criterion]\label{prop:zeros}
+Let \(8\mid q_0\), let \(a_0\) be a unit class modulo \(q_0\)
+with \(a_0\equiv7\bmod 8\), and let \(\beta>1/2\).
+Suppose, for every prime \(d\equiv a_0\bmod q_0\), that
+\(R_{q_0}(x)\le x^{\beta-1}\) for all sufficiently large real \(x\),
+where the threshold may depend on \(d\).
+Then \(L^\natural(\rho,\psi)\ne0\) for every \(\psi\bmod q_0\)
+and every \(\rho\) with \(\Re\rho>\beta\).
+\end{proposition}
+
+\subsection{The choice of the ramification prime}
+
+Section~\ref{sec:archimedean-size} uses the lower endpoint \(\lambda\)
+for \(\log N\) to bound the row exponent
+\(H_N=H+m\sum_{\tau\in A}(J(a)-P(a,\tau))-|A|a\log N
+\le H-m\mathcal R+\calB\). It also gives
+\(|H|+m|\mathcal R|=o(b^2)\), hence \eqref{eq:crude-main};
+\(a\ge xb\) gives \(b\le\mathcal B_{\rm cov}\).
+
+\subsection{Cancellation of the main term}
+Write \(L=\log b\), so \(\calB=faL^3\) and
+\(\mathcal B_{\rm cov}=faL^4\). Take the very tuple of
+Proposition~\ref{prop:short} in Proposition~\ref{prop:long} and put
+\(h=H-m\mathcal R+\mathcal B_{\rm cov}\).
+Since \(0\le D-n\le4D/b^2\) and \(-h\le b^2x^{99}\) by
+\eqref{eq:crude-main}, one has \(nh\le Dh+4Dx^{99}\), even for
+negative \(h\). Subtracting \(DH\) in the two bounds gives
+\begin{equation}\label{eq:star-reduction}
+ m\mathcal R\le4faL^4+4x^{99}+10\log(1+b^2)faL^3\ll faL^4 .
+\end{equation}
+Here \(a\ge xb=x\exp(x^\varepsilon)\). The term \(2\delta\) in the
+lower comparison pays for the two arguments of the Gram pairing.
+
+\subsection{The estimate at the second scale}
+For \(q=1,q_0\), let \(E_q(t)=\sum_{n\le t}\lambda_q(n)-t/\varphi(q)\).
+The prime number theorem in fixed progressions modulo \(qd\)
+\cite[Corollary~11.19]{MV} gives, for each \(J>0\),
+\begin{equation}\label{eq:pnt-error}
+ E_q(t)\ll_{q,d,J}t(\log t)^{-J}\quad(t\ge2).
+\end{equation}
+Indeed the average of \(1-\chi_d\) on the units modulo \(d\) is one,
+and the powers of \(d\) cost \(O(\log t)\). Orthogonality and the Euler
+products give \(G_q(s)=s\int_1^\infty E_q(t)t^{-s-1}\,dt\)
+for \(\Re s>1\). Dominated convergence at \(1\) gives
+\(c_q=\int_1^\infty E_q(t)t^{-2}\,dt\). Integrating the step function
+in the definition of \(E_q\) now yields, for every \(K>0\),
+\begin{equation}\label{eq:pnt-smoothed}
+ R_q(y)=-\int_y^\infty E_q(t)t^{-2}\,dt
+       \ll_{q,d,K}(\log y)^{-K}\quad(y\ge2)
+\end{equation}
+by \eqref{eq:pnt-error} with \(J=K+1\).
+Put \(r_B=|A|/|B|\le L\). Dividing \eqref{eq:distribution} by \(a|B|\)
+and using \(f=\varphi(q_0)|A|\) in \eqref{eq:star-reduction} gives,
+with positive constants \(C_{q_0},C_{q_0,d,\varepsilon}\),
+\[
+ \begin{aligned}
+ R_{q_0}(x)&\le C_{q_0}r_BL^4/m+|R_{q_0}(x_1)|+r_B|R_1(x_1)|\\
+           &\le C_{q_0,d,\varepsilon}(x^{-1/2+5\varepsilon}+x^{-2}).
+ \end{aligned}
+\]
+Here \(\log x_1=x^{\varepsilon/6}\), \(K\ge18/\varepsilon\) suffices,
+and \(m\ge\sqrt x\). All thresholds may depend on \(d\).
+The choice in Section~\ref{sec:parameter-choice} in fact gives
+\(r_B=x^{o(1)}\), hence the first error is
+\(O_{q_0}(x^{-1/2+4\varepsilon+o(1)})\) for that choice.
+
+\subsection{Passage to all characters}
+Induce any character modulo \(q\) to modulus \(q_0=18480q\).
+The extra factors \(1-\chi(p)p^{-s}\) are nonzero for \(\Re s>0\).
+Given \(\Re\rho>1/2\), fix \(1/2<\beta<\min(1,\Re\rho)\) and then
+\(0<\varepsilon<\min(1/100,(\beta-1/2)/5)\). The preceding bound
+is eventually \(\le x^{\beta-1}\) for each eligible \(d\).
+Proposition~\ref{prop:zeros} excludes a zero at \(\rho\), with the
+principal pole understood. In the open strip the primitive completed
+\(L\)-function has the same zeros as \(L\), and its functional equation
+sends a zero at \(\rho\) to one for the conjugate character at \(1-\rho\).
+This also excludes the left half of the strip, including for conductor
+one. An imprimitive character differs from its primitive inducer by
+Euler factors nonzero throughout the strip, proving Theorem~\ref{thm:grh}.
+
+\subsection{Proof of the one-sided criterion}
+Euler products settle \(\beta\ge1\). Fix \(1/2<\beta<1\), a height
+\(H_0\ge0\) and the progression of Proposition~\ref{prop:zeros}, with
+\(q=q_0\). We first choose a prime \(d\) there for which no twist
+\(L(s,\psi\chi_d)\), \(\psi\bmod q\), vanishes in
+\(\Re s\ge\beta,\ |\Im s|\le H_0\). It suffices to treat the
+primitive inducers \(\psi_0\), since the omitted Euler factors are
+nonzero there. Their twists have coprime constituent conductors.
+
+Take \(T=\sqrt{qX}\), let \(j\in\{0,1\}\) be the common parity of
+the twists of a fixed \(\psi_0\) in the progression, and put
+\(g(u)=u^j e^{-\pi u^2}\).
+For \(|c(n)|\le1\) write
+\(\theta_{d,c}(t)=\sum_{n\ge1}c(n)(\frac{-d}{n_{\rm odd}})g(nt)\),
+with the Jacobi symbol and the odd part \(n_{\rm odd}\) of \(n\).
+Quadratic reciprocity identifies the symbol with \(\chi_d(n)\) at the
+chosen primes, including the factor at \(2\). For \(t\ge T^{-1}\),
+\begin{equation}\label{eq:theta-mean}
+ \sum_{d\le X,\ d\ge1}|\theta_{d,c}(t)|^2
+ \ll_\eta T^2t^{-1-2\eta}\qquad(\eta>0).
+\end{equation}
+In the expanded square the pairs with \(nm\) or \(2nm\) square cost
+\(O_\eta(Xt^{-1-2\eta})\): use \(g(u)\ll_\eta u^{-1/2-\eta}\) and
+write the two square parts as \(av^2,aw^2\) with common squarefree
+kernel (use \(2n,m\) in the second case). Otherwise the symbol in \(d\)
+is nonprincipal and P\'olya--Vinogradov \cite[Theorem~9.18]{MV}
+costs \(O(\sqrt{nm}\log(2nm))\). Using
+\(g(u)\ll_\eta u^{-3/2-\eta}\) makes the sum
+\(O_\eta(t^{-3-2\eta})\), which is admissible.
+
+By Cauchy--Schwarz and integration with \(dt/\sqrt t\), the sum over
+\(d\le X\) of the tail integrals of \(|\theta_{d,c}|\) from \(1/T\)
+is \(O_\eta(T^{2+\eta})\). Apply this to \(c=\psi_0,\mu\psi_0\),
+where \(\mu\) is the M\"obius function.
+Except for \(O_{q,\eta}(X^{1-\eta/2})\) candidates, the sum of the two
+tails is at most \(T^{2\eta}\). Write \(\chi=\psi_0\chi_d\) for such a
+prime, \(Q=\operatorname{cond}\chi\le T^2\), and
+\(\theta_\chi(t)=\sum\chi(n)g(nt)\). Poisson summation gives
+\(|\theta_\chi(t)|=(\sqrt Q\,t)^{-1}|\theta_{\bar\chi}(1/(Qt))|\).
+The change \(u=1/(Qt)\) bounds its initial integral up to \(1/T\)
+by its tail, since \(T/Q\ge1/T\) and
+\(|\theta_{\bar\chi}|=|\theta_\chi|\).
+
+Let \(G(s)=\tfrac12\pi^{-(s+j)/2}\Gamma((s+j)/2)\) and
+\(M(s)=\int_{1/T}^\infty\theta_{\mu\chi}(t)t^{s-1}\,dt\).
+The full Mellin transform of \(\theta_\chi\) is \(G(s)L(s,\chi)\).
+On \(1/2\le\Re s\le2\), the analytic function
+\(F=G^2-GL(s,\chi)M\) is bounded by the integral formulas. On the
+left edge the tail bounds give \(|F|\ll T^{4\eta}\). On the right,
+the full Mellin transform of \(\theta_{\mu\chi}\) is \(G/L(s,\chi)\),
+so only its omitted integral remains, of size \(O(T^{-1})\) after
+multiplication by the bounded \(GL(s,\chi)\), since
+\(\sum_n|g(nt)|\ll t^{-1}\) near zero.
+Three-lines interpolation thus gives \(|F|\ll T^{-2\eta}\) for
+\(1/2+9\eta\le\Re s\le2\). Take \(0<9\eta<\beta-1/2\).
+At a zero in the rectangle \([\beta,1]\times[-H_0,H_0]\) we would
+have \(F=G^2\), whose modulus there has a positive minimum.
+For large \(X\) this is impossible. The progression contains
+\(\gg_q X/\log X\) primes, more than the union of the finitely many
+exceptional sets. This proves the choice of \(d\).
+
+Now take a putative untwisted zero \(\rho\), \(\Re\rho>\beta\), and
+use \(H_0=|\Im\rho|\). The point \(1\) is regular and nonzero for
+\(L^\natural\) by Dirichlet nonvanishing and the principal residue.
+The Mellin transform (with weight \(x^{-s}dx\)) of the eventually
+nonnegative \(x^{\beta-1}-R_q(x)\) equals
+\[
+ \frac1{s-\beta}-\frac{G_q(s)/s-c_q}{s-1}.
+\]
+Termwise integration for \(\Re s>1\) gives the identity and the right
+side continues it. It is regular at \(1\) because \(G_q(1)=c_q\).
+At real \(z\in(\beta,1)\) any pole has negative residue: the twists
+have no zero, and the residue is
+\(-\sum_\psi\ord_z L^\natural(\cdot,\psi)/(\varphi(q)z(1-z))\).
+If the real abscissa of convergence exceeded \(\beta\), Landau's
+lemma \cite[Lemma~15.1]{MV} would force a singularity there.
+A negative residue makes the transform tend to minus infinity from the
+right, contrary to positivity of its tail and boundedness of its
+initial integral. Hence the integral is holomorphic for \(\Re s>\beta\).
+At \(\rho\ne1\) the same residue formula has nonzero numerator, since
+all twisted orders vanish and some untwisted order is positive. This
+contradiction proves Proposition~\ref{prop:zeros}.

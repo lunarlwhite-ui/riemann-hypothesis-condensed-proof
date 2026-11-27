@@ -24,7 +24,7 @@ def compare(a, b):
     return sha256(a).hexdigest(), sha256(b).hexdigest(), blocks
 ~~~
 
-The upstream normalized inputs were checked against the Git blobs at the pinned commit. For both local source sets, substituting the recorded ranges in each direction reproduced every normalized file byte for byte. A reader with the upstream alone can check the upstream hashes and identify the affected passages. Checking the revised hashes, comparing individual wordings, or auditing every rewritten argument requires access to the corresponding revised sources.
+The upstream normalized inputs were checked against the Git blobs at the pinned commit. For both local source sets, substituting the recorded ranges in each direction reproduced every normalized file byte for byte. Use the [published 293-page source files](manuscript/) to verify the revised hashes and compare the wording at each listed interval.
 
 ## PDF fingerprints
 
@@ -33,4 +33,4 @@ These SHA-256 hashes cover the complete PDF bytes without normalization. A types
 | PDF | Pages | SHA-256 |
 |---|---:|---|
 | [Upstream manuscript](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/blob/163ad1f1289299b14dad7f48aa292cd5f85c69ca/proof-of-GRH.pdf) | 322 | `f9e9f3aba9486d1ace2c5a073c4abe9d47f443ac36bf74e55f26ef986ba7b546` |
-| 293-page revision (reference fingerprint) | 293 | `f23c93162130fbc8c0ad94be04de036234a5936304a93b0f4d57452c24251587` |
+| [293-page revision](manuscript/dirichlet-grh-293.pdf) | 293 | `f23c93162130fbc8c0ad94be04de036234a5936304a93b0f4d57452c24251587` |

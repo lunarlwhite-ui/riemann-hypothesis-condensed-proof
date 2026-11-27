@@ -1,0 +1,159 @@
+\subsection{The equal-rank period and the exchange constant}
+\label{sec:exchange-equal-rank}
+
+For an even-rank space \(Z\) admitting an adapted hyperbolic
+plane, write \(J_Z(v,\nu;g)\) for the equal-rank theta integral
+at \(g\), with both splitting characters
+\(a_Z=\nu^{-1}\upsilon_1^{\dim Z/2}\). Its finite test is the
+inverse determinant character on integral unit matrices at
+the selected halves and the standard vacuum elsewhere.
+
+\begin{lemma}\label{lem:exchange-equal-rank-constant}
+Suppose the tame support \(S\) is nonempty. For rapid \(v\),
+\(J_Z(v,\nu;g)\) is constant in \(g\).
+\end{lemma}
+
+\begin{proof}
+At a selected split pair, Section~\ref{sec:exchange-fourier-determination}'s square-block functional integrates
+\(\Phi(D)\chi_N(\det D)\) over \(\mathrm{GL}_N\), \(N=\dim Z\).
+On either side translating by \(a\) gives the split Weil multiplier
+\[
+ \chi_N(\det a)^{-1}=(a_Z^{\rm bc}\upsilon^{-N})(\det a)|\det a|_w^{-N/2}.
+\]
+Source translation therefore transfers to inverse receiver translation,
+which disappears on integration. Thus \(J_Z\) is right invariant at a
+whole split place \(w\). Strong approximation of simply connected,
+absolutely almost simple \(\mathrm{SU}(Z)\) away from this noncompact
+place \cite[\S7.4, Theorem~7.12]{PlatonovRapinchuk} makes \(J_Z\)
+left invariant under \(\mathrm{SU}(Z)(\A)\): approximate \(s\) by
+rational \(\eta\) off \(w\) and correct \(\eta g\) on the right by
+\(g_w^{-1}\eta_w^{-1}s_wg_w\). Thus \(J_Z\) depends only on the
+determinant, represented by \(m(t,1)\) on the line Levi by Hilbert 90
+(use unit preimages at almost all places by uniformizer rescaling).
+The radical has determinant one, so its constant term equals \(J_Z\).
+Section~\ref{sec:exchange-one-plane} for equal ranks and zero small
+complement makes this constant term independent of \(t\).
+\end{proof}
+
+We next keep track of the scalar before evaluating the
+equal-rank period. Suppose \(W\) has rank \(N=2(k+q)\)
+with \(q\) negative signs, \(k\ge1\), and \(\mu_\tau\ge k\)
+at each infinite place. Let \(Y=\mathbb H\oplus W\).
+Fix rapid \(v_1\) for \((Y,Y)\). Set
+\[
+ \lambda_\nu=J_Y(v_1,\nu;1),\qquad
+ R_\nu=\frac{|\lambda_\nu|^2}{\Pi_S(\nu,\dim Y/2)} .
+\]
+The matching above and one-plane removal give the following
+statement for \(W\), and for any smaller even-rank space
+\(W_0\) obtained from \(Y\) by removing at least one adapted
+plane. Let \(U_0,V_0\) have ranks adding to \(\dim W_0\),
+and let their negative signs add to those of \(W_0\).
+Write \(b=\dim U_0\) and \(e=\dim V_0-\dim W_0/2\).
+For each fixed rapidly decreasing datum on the small pair there is
+a fixed rapidly decreasing datum on the large pair and a constant
+\(D_0>0\), independent of \(\nu\) and its support, with
+\begin{equation}\label{eq:exchange-implicit-constant}
+ D_0|c_\nu|^2=\Pi_S(\nu,e)R_\nu .
+\end{equation}
+Here \(c_\nu\) multiplies the small integral in the identity
+with the large integral on the left.
+
+Reverse the small pair as in Section~\ref{sec:exchange-one-plane},
+writing \(U_0^-\) for its opposite receiver. For top source
+\(\mathbb H^b\oplus Y\) and large receiver \(U_0^-\oplus Y\), the
+excess of the latter rank over half the former is \(\dim Y/2\).
+Lift the prescribed small real datum to the opposite mixed model by
+tensoring with a nonnegative compactly supported smooth density of
+integral one on the removed planes. The normalized opposite slice
+recovers it (Section~\ref{sec:exchange-top}). Use this datum and \(v_1\)
+in the top fiber identity. It matches the standard tests by
+Lemma~\ref{lem:exchange-fourier-determination}, with squared scalar a
+fixed multiple of \(|\lambda_\nu|^2\); for \(b=0\) this is simply the
+equal-rank period. The number of planes to remove on both sides is
+\(a=b+(\dim Y-\dim W_0)/2\), since
+\(\operatorname{neg}(U_0^-)+\operatorname{neg}(Y)=
+\operatorname{neg}(V_0)+a\). Transport the finite frames during removal.
+At each step the one-plane formula reduces the exponent in \(\Pi_S\)
+by one and takes an opposite zero slice on the small side, leaving
+\eqref{eq:exchange-implicit-constant} at \(W_0\).
+The finite averages and column translates in
+Section~\ref{sec:exchange-fourier-determination} span every partner;
+the matching flip and \(a(\det g)^{-1}\) factors cancel, up to phases
+of modulus one.
+
+We prove that one can choose \(v_1\) so that \(R_\nu\) is
+strictly positive and independent of \(\nu\).
+Put \(J=I_{2k}\). Since \(E/E^+\) is unramified at the
+finite places, \(W\) with its standard real signs is
+isometric to \(\mathbb H^q\oplus J\) with adapted finite
+frames. The rational sign decomposition uses the
+hyperbolic pairs from one positive and one negative
+coordinate, and the complements of their finite primitive
+frames have the same unimodular lattice class.
+Thus \(Y\) may be taken to be \(\mathbb H^{q+1}\oplus J\).
+
+Suppose all rapid \(Y\)-periods vanished at some tame \(\nu\).
+Take source \(X=\mathbb H^{2k}\oplus Y\), receivers \(J^-\oplus Y\)
+and \(J^-\), with \(J^-\) negative definite of rank \(2k\). For the
+unimodular index of \(J^-\), the unfolding of Section~\ref{sec:exchange-top}
+factors its finite slice into the \(J^-\) test and the determinant test
+on \(Y\). Resolving the real slice into pure Gaussian translates
+annihilates every term by Lemma~\ref{lem:exchange-equal-rank-constant};
+the weighted Gaussian bounds justify integration.
+
+At any other full-rank signature rotate one positive frame vector
+into the positive subspace at a real place. The frame then occupies
+at most \(2k-1\) negative directions. Its negative projections and
+those of the \(q+1\) negative coherent source parameters leave a
+negative line perpendicular to both, among \(2k+q+1\) coordinates.
+Rotation by \(\bar z\) there fixes the frame. In the stabilizer average
+the vacuum gives \(z^{p_Y-(\dim Y/2-\mu_\tau)}=z^{k+\mu_\tau}\).
+The vanishing negative coherent parameters leave only nonnegative
+powers of \(z\) in the uniformly convergent Gaussian series. Its
+average is zero. The stabilizer invariance permits the line to depend
+on the coherent vector; continuity and absolute unfolding extend the
+vanishing to rapid data. Fourier determination now gives zero on
+all standard tests.
+
+Remove \(2k+q+1\) planes from \(X,J^-\oplus Y\) to reach \(J,0\).
+Lift the rank-zero Gaussian backwards by the cone surjectivity of
+Section~\ref{sec:exchange-one-plane} with \(j_\tau=\mu_\tau-k\).
+All removal multipliers are nonzero, so the lower integral would vanish
+although its Gaussian and finite vacuum at \(g=1\) are both one.
+Thus some rapid \(v_1\) has nonzero period.
+
+Fix such a vector. Apply \eqref{eq:exchange-implicit-constant}
+with source \(J\), first with receivers \(V_0=J,U_0=0\)
+and then with \(V_0=0,U_0=J\).
+In the first application the small datum is the
+rank-zero vacuum. If the resulting datum on \((J,J)\)
+is \(y\), use it as the small datum in the second application.
+The two scalars \(b_\nu,c_\nu\) satisfy
+\[
+ D_1|b_\nu|^2=\Pi_S(\nu,k)R_\nu,\qquad
+ D_2|c_\nu|^2=\Pi_S(\nu,-k)R_\nu .
+\]
+In the first identity, multiplication by \(a_J(\det g)^{-1}\)
+converts the large kernel to the one with both characters
+\(a_J\). The small rank-zero kernel acquires the same
+factor. Hence the resulting equal-rank theta integral on
+\(J\) at the square determinant test is the constant \(b_\nu\).
+In the second application use the same square datum and
+both characters \(a_J\) under the small integral. Integrate
+over \(g\in[U(J)]\). Both groups are definite and have
+compact quotients, so Fubini is applicable.
+On the right it yields \(c_\nu b_\nu\vol[U(J)]\).
+On the left the rank-zero output is the value \(d_0\) of the
+fixed resulting real datum times \(\vol[U(J)]\).
+In particular \(d_0=c_\nu b_\nu\). Taking absolute squares
+and using \(\Pi_S(\nu,k)\Pi_S(\nu,-k)=1\) gives
+\[
+                 R_\nu^2=D_1D_2|d_0|^2.
+\]
+Some \(R_\nu\) is positive by the preceding construction,
+and all are nonnegative. Thus they equal the same positive
+constant. Substitution in \eqref{eq:exchange-implicit-constant}
+gives the normalized exchange for the spaces and the
+positive weights in question.
+

@@ -1,0 +1,951 @@
+\section{First-order return to the original level}
+\label{app:first-order-return}
+
+Let \(\mathcal O=\OO_{\overline{\Q}_\ell}\), with the chosen
+embedding understood in the action on forms. Fix the finite label
+and the auxiliary principal level of one cut. In this appendix
+\(t=t_{\rm in}\) is its actual string length. Let \(\mathcal H\) be its integral
+diagonal Hecke algebra, acting on the ambient space of forms, and let
+\(\mathcal R\) be the ring of endomorphisms of those forms preserving
+the lattice of integral class values. The action of \(\mathcal H\)
+is in \(\mathcal R\). Write \(m_\nu=\ell^\nu\), \(c=M_g\), and
+\(\Delta=\prod_{j\in J}\Delta_j\), where
+\(\Delta_j=\mathrm{GL}_{n'}(\F_{w_j})\) and \(n'\) is the rank of
+the column representation. We identify the residue group elements
+with their operators \(\rho(g)\) when writing sums or products of
+operators. The original-level forms are precisely the \(\Delta\)-fixed
+forms, by reduction of each added compact subgroup. On this
+subspace the auxiliary class-value lattice intersects in the
+original lattice. The auxiliary level refines the class set,
+and the lifts of an original representative differ by level
+translates supported away from \(\ell\), which give the same
+local Weyl test.
+
+For each subgroup \(D\) of \(\Delta\), there is an integral operator
+\(\Psi_D\) with
+\begin{equation}\label{eq:fo-higman}
+           \sum_{g\in D}\rho(g^{-1})\Psi_D\rho(g)=c\,1 .
+\end{equation}
+Indeed, form the scalar class set at auxiliary principal level
+with full integral compact at the other places. Choose one
+representative of each \(D\)-orbit. Its stabilizer is a subgroup
+of the image of an original class stabilizer in the auxiliary
+residue group, so its order \(s\) divides \(c\). Assign the chosen
+representative weight \(c/s\) and assign the remaining points
+weight zero. Pull back this scalar multiplier to the marked
+class set. It commutes with the marked level action and preserves
+the class-value lattice. At each point of an orbit, exactly \(s\)
+summands of \eqref{eq:fo-higman} apply the nonzero weight.
+The fiber action by translation cancels in the conjugation.
+
+\subsection{The local operator at a split auxiliary prime}
+\label{subsec:fo-local-operator}
+
+Write \(Q_j=\#\F_{w_j}\) and choose the generators \(\tau_j,\phi_j\)
+of tame inertia and geometric Frobenius in the indicated local
+group. Thus \(Q_j\equiv1\pmod{m_\nu}\). Let \(U_x\) be the normalized
+Galois representation of eigensystem \(x\), obtained from its
+attached representation by the unit-valued character \(a\). At
+these primes \(a(\tau_j)=1\). For \(g\) in the Galois group let
+\begin{align*}
+ R_j(g)(x)&=\tr\bigl((U_x(\tau_j)-1)U_x(g)\bigr),\\
+ S_j(g)(x)&=\tr\bigl((U_x(\phi_j)-1)e_j(U_x(\phi_j))U_x(g)\bigr).
+\end{align*}
+Here \(e_j\in\mathcal O[X]\) has \(e_j(1)=1\).
+The characteristic coefficients at \(g\) are limits of the
+normalized spherical Hecke coefficients, by the Frobenius
+approximation of Section~\ref{sec:fit-galois} and continuity.
+The normalizing factors are units at the primes used.
+Preservation of the class-value lattice is a closed condition
+on the finitely many diagonal eigenvalues, so these limits
+belong to \(\mathcal H\). In particular \(R_j(g)\) and \(S_j(g)\)
+belong to it by expansion into traces of group elements.
+
+Let \(T\in\mathcal H\). For this local construction assume that on
+each original-level system \(x\) where \(T(x)\ne0\), its monic
+spherical Hecke polynomial \(P_{j,x}\) satisfies
+\begin{equation}\label{eq:fo-root-string}
+ P_{j,x}(\iota^{-1}(a(\phi_j))^{-1}X)
+   = \prod_{i=0}^{t-1}(X-Q_j^i)\,C_{j,x}(X),
+ \qquad C_{j,x}\mid \iota^{-1}(e_j)(X) .
+\end{equation}
+The quotient \(C_{j,x}\) includes the leading scalar resulting from
+the change of variable. Put \(N_j=\sum_{g\in\Delta_j}\rho(g)\),
+\(N_J=\prod_{j\in J}N_j\), and \(\kappa=2n'!\).
+
+On the persistent systems coefficientwise congruent to the selected
+lift, apply Lemma~\ref{lem:denominator-cofactor} with the
+\(m_\nu\)-th power of its scalar marked inertia element. Its residual
+order is prime to \(\ell\) and exceeds the row rank, and its
+cyclotomic value is one. The lemma thus permits the translate
+\(\delta^{m_\nu}\) and the simultaneous open Frobenius conditions
+used below (avoid the old places). At such a split spherical prime
+all normalized Hecke polynomials have the required exact string,
+and each residual cofactor is a unit at one. Take \(e_j\) to be
+the product of the cofactors divided by their respective values
+at one; the unit leading scalars from the normalization do not
+alter divisibility.
+
+\paragraph{Orthogonality for the line operator.}
+Let \(q\) be the local residue cardinality and put \(N=n'\),
+\(n=N-1\). Let \(\varphi\) be a spherical eigenvector with
+Hecke eigenvalues \(t_i\), where the \(i\)-th operator sums over
+lattices of index \(q^i\) between \(\varpi\OO_w^N\) and
+\(\OO_w^N\). Write \(v_i\) for the sum of the translates of
+\(\varphi\) over the same lattices containing the first basis
+vector. Thus \(v_0=\varphi\) and \(v_N=0\). On pro-\(p\) Iwahori
+invariants, \(U\) is \(q^n\) times the compact mean of the action
+of \(\beta=\diag(\varpi,1,\ldots,1)\). In fact the cosets of its
+double coset are represented by the \(q^n\) upper unipotents
+with free residue entries in the first row. Write \(U^*\)
+for its adjoint, given by the same compact mean with
+\(\beta^{-1}\).
+
+Multiplication by \(\beta\), followed by the first-row translations,
+gives lattices whose residue subspace omits the first vector.
+The fiber over an index-\(q^{i+1}\) lattice is the set of
+functionals vanishing on its residue subspace and taking value
+one on the first vector. It has size \(q^i\). Duality gives the
+adjoint count, with the conventions recorded below.
+\begin{equation}\label{eq:fo-line-recurrences}
+\begin{aligned}
+ Uv_i &=q^i(t_{i+1}\varphi-v_{i+1}) &&(0\le i\le n),\\
+ U^*v_i&=q^{-i}t_i U^*\varphi-q^{n-i}v_{i-1} &&(1\le i\le n),\\
+ U^*\varphi&=(q^n/t_N)v_n .
+\end{aligned}
+\end{equation}
+Indeed \(D=\diag(1,\varpi^{-1},\ldots,\varpi^{-1})\) takes
+an index-\(q^{n-i}\) lattice containing the first vector to
+the dual of an index-\(q^i\) such lattice. Dual full spherical
+sums have eigenvalues \(t_{N-i}/t_N\) by the scalar
+\(\varpi^{-1}1\). Under conjugation by \(D^{-1}\), the transposed
+first-row unipotents acquire a factor \(\varpi\) below the
+diagonal and disappear in the pro-\(p\) Iwahori mean. This
+gives the second identity since \(D^{-1}=\varpi\beta^{-1}\).
+The last uses \(v_n=\rho(D^{-1})\varphi\), a single translate,
+and \(t_N\ne0\).
+
+Write \(a_i=(-1)^iq^{i(i-1)/2}\), \(P_0=1\), and let
+\(P_{i+1}(X)=XP_i(X)+a_{i+1}t_{i+1}\). The monic Hecke
+polynomial is \(P_N\). The first recurrence gives
+\(P_i(U)\varphi=a_i v_i\) and \(P_N(U)\varphi=0\).
+The cyclic \(U\)-space of \(\varphi\) is stable under \(U^*\)
+by the other two recurrences. For any root \(\alpha\ne0\)
+of \(P_N\), put \(D_\alpha=P_N/(X-\alpha)\). The identity
+\(D_\alpha=\sum_{i=0}^{N-1}\alpha^{N-1-i}P_i\), followed by
+\eqref{eq:fo-line-recurrences}, yields
+\[
+ \alpha U^*D_\alpha(U)\varphi
+   =q^{-N}P_N(q\alpha)U^*\varphi
+             +q^{n-1}D_\alpha(U)\varphi .
+\]
+Suppose \(q\alpha\) is also a root and put \(z=D_\alpha(U)\varphi\).
+If \(z\ne0\), then \(Uz=\alpha z\) and
+\(U^*z=q^{n-1}z/\alpha\). The inner product of these identities
+with \(z\) gives \(|\alpha|^2=q^{n-1}\), hence \(U^*z=\bar\alpha z\).
+Pairing \(U^*\varphi\) with \(z\) gives
+\[
+ \alpha\langle\varphi,z\rangle
+  =\overline{\frac{q^nP_n(\alpha)}{t_N a_n}}\,
+       \langle\varphi,z\rangle
+  =\frac{q^{2n}}{\bar\alpha}\,\langle\varphi,z\rangle ,
+\]
+using \(P_N(\alpha)=0\). The two scalars differ, so \(z\) is
+orthogonal to \(\varphi\). Since it is a \(U^*\)-eigenvector,
+it is orthogonal to the entire cyclic \(U\)-space, contradicting
+its membership there. Thus \(D_\alpha(U)\varphi=0\).
+For a string of length \(t\), apply this cancellation to every
+nonterminal root. The greatest common divisor of the polynomials
+obtained is the Hecke polynomial with one copy of every
+nonterminal root removed. It annihilates the cyclic space.
+Since the orthogonal complement of that space is \(U\)-stable,
+this proves orthogonality of \(\varphi\) to
+\(((dU-q^{t-1})C(dU))y\) whenever
+\(P_N(d^{-1}X)=\prod_{i<t}(X-q^i)C(X)\) and \(y\) is
+pro-\(p\) Iwahori fixed. For \(t=1\), use \(P_N(U)\varphi=0\).
+
+\begin{lemma}\label{lem:fo-aux-local}
+For each \(j\) there is a lattice-preserving operator \(F_j\) in
+the local group algebra at \(w_j\). It commutes with \(\mathcal H\)
+and with the operators constructed at the other auxiliary primes.
+For each \(u\in\Delta_j\) there is \(Z_{j,u}\in\mathcal R\) such that
+\begin{equation}\label{eq:fo-local-tie}
+\begin{aligned}
+ cF_j(\rho(u)-1)&\equiv N_j Z_{j,u}\pmod{m_\nu},&
+                 T N_J Z_{j,u}&=0,\\
+ \kappa F_j R_j(g)&\equiv\kappa N_j S_j(g)\pmod{m_\nu},&
+                 N_jR_j(g)&=0 .
+\end{aligned}
+\end{equation}
+The congruences are in the integral endomorphism ring. The two
+equalities hold on the space of forms in characteristic zero.
+\end{lemma}
+
+\begin{proof}
+Fix \(j\), abbreviate \(\Delta_j\) by \(D\) and \(N_j\) by \(N\),
+and let \(H\le D\) stabilize the first coordinate line. The first
+diagonal entry on \(H\) gives a character \(b_H\colon H\to\Z/m_\nu\)
+by taking discrete logarithms with respect to the residue generator
+whose Artin image is \(\tau_j\). Both \(b_H\) and its transfer
+\(b_D\colon D\to\Z/m_\nu\) vanish on the upper unitriangular group.
+For the transfer this follows because it factors through the
+determinant. Indeed, transvections generate the special linear
+group and have order prime to \(\ell\). Let \(\gamma\) be the
+diagonal matrix with the residue generator in the first entry
+and ones elsewhere. The matrices \(\gamma^{n'}\) and the scalar
+matrix of that generator have the same determinant. For the scalar
+matrix the transfer is the sum of \([D:H]\) copies of the value
+\(1\). This index is \(1+Q_j+\cdots+Q_j^{n'-1}\equiv n'\pmod{m_\nu}\).
+It follows that
+\begin{equation}\label{eq:fo-transfer-scale}
+              n'!\,b_D(\gamma)=n'!\quad\text{in }\Z/m_\nu .
+\end{equation}
+
+For an integer-valued function \(f\) on \(\Z/m_\nu\), write
+\[
+                W_H(f)=\sum_{h\in H}f(b_H(h))\rho(h),
+\]
+and define \(W_D(f)\) using \(b_D\). Let \(U\) be the unnormalized
+pro-\(p\) Iwahori operator attached to the diagonal matrix
+with first entry \(\varpi_j\) and all other entries one.
+It sums over the right cosets of the double coset. Here \(p\)
+is the residue characteristic of \(w_j\). Put
+\[
+   E_j(X)=(X-Q_j^{t-1})e_j(X),\qquad
+   B(f)=\iota^{-1}(E_j)(\iota^{-1}(a(\phi_j))U) W_H(f).
+\]
+The image of \(W_H(f)\) is fixed by the pro-\(p\) Iwahori, since
+its residue subgroup has \(b_H=0\). The polynomial in \(U\) acts
+there and is an integral sum of local translations. The resulting
+values are again pro-\(p\) Iwahori fixed and hence belong to the
+principal-level space. In addition, \(U\) preserves the subspaces
+on which the line parahoric acts by a character of its first
+diagonal entry. One sees this by clearing the first row off the
+diagonal using a pro-\(p\) Iwahori element before conjugating by
+\(\diag(\varpi_j,1,\ldots,1)^{-1}\). This conjugation preserves the
+parahoric and the first diagonal character on the cleared matrices.
+The compact mean over the pro-\(p\) Iwahori gives the asserted
+equivariance. In particular \(\rho(h)B(1)=B(1)\) for \(h\in H\),
+and a reindexing gives \(B(f)\rho(h)=B(f(\cdot-b_H(h)))\).
+
+On the original-level systems where \(T\ne0\), the root string
+\eqref{eq:fo-root-string} and the line-operator calculation above
+give orthogonality to the image of \(E_j\) in the scaled operator.
+Indeed the remaining factor \(C_{j,x}\) divides \(e_j\) and all
+polynomials in \(U\) preserve the pro-\(p\) Iwahori invariants.
+As \(N_J\) is self-adjoint with image in the original level,
+this gives \(T N_J B(1)=0\).
+
+Choose left coset representatives \(x_i\) for \(D/H\), writing
+\(u x_i=x_{ui}h_{u,i}\), with \(h_{u,i}\in H\). Let
+\(C_+=\sum_i\rho(x_i)\), \(C_-=\sum_i\rho(x_i^{-1})\), and choose
+an integer lift \(v\colon \Z/m_\nu\to\Z\) of the identity. Define
+\begin{equation}\label{eq:fo-explicit-F}
+                      F_j=C_+ B(-v) C_- .
+\end{equation}
+For \(u\in D\), right multiplication by \(\rho(u)\) in the sum
+defining \(C_-\) replaces \(B(-v)\) at index \(i\) by
+\(B(-v(\cdot-b_H(h_{u,i})))\). The difference of its weights is
+congruent to the constant \(v(b_H(h_{u,i}))\). By
+\eqref{eq:fo-higman} for \(H\) and left invariance of \(B(1)\) under
+\(H\), \(N\Psi_H B(1)=cC_+B(1)\). Thus one can take
+\[
+          Z_{j,u}=\Psi_H B(1)\sum_i v(b_H(h_{u,i}))\rho(x_i^{-1}).
+\]
+Multiply the identity for \(N\Psi_H B(1)\) on the left by \(T N_J\).
+The right side vanishes, giving \(|D|T N_J\Psi_H B(1)=0\).
+Cancel \(|D|\) in characteristic zero to obtain the exact
+annihilation.
+
+For the trace identity, use
+\begin{align*}
+ R'_j(g)(x)&=\tr\bigl((U_x(\tau_j)-1)E_j(U_x(\phi_j))U_x(g)\bigr),\\
+ S'_j(g)(x)&=\tr\bigl(E_j(U_x(\phi_j))U_x(g)\bigr).
+\end{align*}
+We explain the two character evaluations. Consider a line-parahoric
+type with character \(\chi\circ b_H\) and \(\chi(n'!)\ne1\).
+Use the attached representation before twisting and write \(M\)
+for its tame matrix minus \(1\), \(P_\phi\) for its Frobenius
+matrix, and \(\zeta=\iota(\chi(1))\). For every nonzero vector of
+this type the parahoric compatibility gives an exponent functional
+\(\Lambda\) nonzero on that vector. Its first value \(\theta_0\) at
+\(\varpi_j\) is characterized by \(\Lambda(Uz)=\theta_0\Lambda(z)\).
+The polynomial \((X-1)(X-\zeta)\) kills the tame matrix, which
+commutes with \(P_\phi\). The annihilating polynomial of
+\(\phi_j\tau_j^d\) has roots \(\iota(\theta_0)\zeta^d\) and
+\(\iota(\theta_i)\) for \(i>0\). Consequently, if
+\(Q(X)=\prod_{i>0}(X-\iota(\theta_i))\), then
+\[
+       \bigl(P_\phi-\iota(\theta_0)\bigr)
+                            Q(\zeta^d P_\phi)M=0 .
+\]
+Take \(d=0,\ldots,n'-1\). The powers of \(\zeta\) are distinct
+since \(\chi(n'!)\ne1\). Comparing coefficients by Vandermonde and
+using \(Q(0)\ne0\) gives \(P_\phi M=\iota(\theta_0)M\).
+To obtain the degree-one operator identity, apply this argument to
+the difference between \(R_j(g)\,a(\phi_j)Uz\) and
+\(\tr(U_x(\phi_j)M U_x(g))z\), with scalars transported to the
+space of forms. If that difference is nonzero, the functional
+obtained for it is nonzero there, but the relation for \(P_\phi M\)
+and \(\Lambda(Uz)=\theta_0\Lambda(z)\) give zero. Since \(U\)
+preserves the type, iteration proves the polynomial identity.
+On a determinant type \(\chi\circ b_D\) of the full residue group,
+all diagonal entries give the same parahoric character. The tame
+matrix therefore acts by the scalar \(\iota(\chi(b_D(\gamma)))\).
+
+Let \(k_0=n'!\). A shift by \(k_0\) minus the identity on the
+weights leaves only the line characters with \(\chi(k_0)\ne1\).
+The first evaluation, followed by the determinant-type evaluation,
+gives the equalities
+\[
+\begin{split}
+ B(f(\cdot-k_0)-f)R_j(g)&=W_H(f(\cdot-k_0)-f)R'_j(g),\\
+ W_D(f)R'_j(g)&=(\rho(\gamma)-1)W_D(f)S'_j(g).
+\end{split}
+\]
+For the second equality with the polynomial \(1\) and constant
+weight, the right side is zero. This gives \(NR_j(g)=0\).
+In \(C_+W_H(v)C_-\) the coefficient at \(u\) is
+\(\sum_i v(b_H(h_{u,i}))\). By the coset formula for the transfer
+this is congruent modulo \(m_\nu\) to \(v(b_D(u))\).
+Take \(f(x)=-v(x)(v(x)+k_0)\). The shifted difference is
+\(2k_0 v(x)\) modulo \(m_\nu\), so \(\kappa F_jR_j(g)\) is
+congruent to \(-\kappa(\rho(\gamma)-1)W_D(v)S'_j(g)\).
+Translating \(W_D(v)\) by \(\gamma\) changes every weight by
+\(-b_D(\gamma)\). Equation \eqref{eq:fo-transfer-scale} therefore
+gives \(\kappa N S'_j(g)\). Finally \(E_j(X)\equiv(X-1)e_j(X)\)
+modulo \(m_\nu\), giving the desired congruence. All local factors
+are supported at the designated split pair, so disjoint supports
+give their commutation at different primes.
+\end{proof}
+
+\subsection{Use of the ordered auxiliary places}
+\label{subsec:fo-ordered-places}
+
+We specify the reciprocity input to the ordered-prime selection.
+For \(m_\nu=\ell^\nu\), put \(K_\nu=\ker(\epsilon\bmod m_\nu)\)
+in the Galois group of \(E\). Fix a positive type \(e<t\), a list
+of earlier degree-one Frobenii in \(K_\nu\) over distinct real-field
+primes, and at most as many specified points in \(K_\nu\). The
+primitive reciprocity assertion supplies a locally constant
+function \(z\colon G_E\to\Z/m_\nu\) and a finite set of real-field
+primes \(D_z\). On \(K_\nu\) the function is additive, is odd for
+complex conjugation, and transforms under conjugation by \(g\)
+by \(\epsilon(g)^{e+1}\). It kills the specified points and takes
+a unit value somewhere on \(K_\nu\). For any new finite list of
+degree-one Frobenii in \(K_\nu\) outside \(D_z\) with distinct
+real-field primes below them, consider an even cocycle of twist
+\(-e\) with ramification allowed at that list and its conjugates
+and at \(\ell\). Require it to vanish at the earlier Frobenii
+and on the cyclotomic kernels of the decomposition groups above
+\(\ell\). If \(z\) vanishes at all but one Frobenius of the new
+list, twice its value there annihilates the cocycle's tame value
+at that prime. The assertion applies to cyclic coefficients and
+then to all finite coefficient extensions by additive duality.
+
+To apply split-prime duality over the real subfield \(K=E^+\),
+extend the cyclotomic
+character from \(G_E\) to \(G_K\) so that complex conjugation
+acts by one on the extension. The extension is the product
+\(\epsilon\eta_{E/K}\), where \(\eta_{E/K}\) is the quadratic
+character. Use the module
+\(M=(\Z/m_\nu)((\epsilon\eta_{E/K})^{-e})\). It is trivial at
+the infinite places. Let \(S_K\) consist of the places above
+\(\ell\) and the earlier real-field primes, and let \(s_\ell\)
+and \(s_0\) be the numbers of places in these two parts of
+\(S_K\), respectively. At the earlier primes impose the zero
+local condition. Above \(\ell\) impose vanishing on the kernels
+of the extended cyclotomic character in the decomposition
+groups. Both conditions contain local coboundaries. For the
+second condition the space of allowed \(\ell\)-torsion local
+cocycles has cardinality at most \(\ell\), by evaluation at a
+generator of the procyclic image of the extended character.
+
+Put \(R=\Z/m_\nu\), \(F=E(\mu_{m_\nu})\), \(G=\Gal(F/K)\),
+\(W=M[\ell]\); write \(A^D=\operatorname{Hom}(A,\mu_{\ell^\infty})\).
+Both \(M,M^D\) are trivial over \(F\). At real places take the zero
+condition for \(M\); away from \(S_K\) and infinity take the unramified
+condition. These are unramified modules away from \(\ell\), since
+\(E/E^+\) is unramified at finite places (Section~\ref{sec:hermitian-spaces}).
+Use the same cocycle conditions on \(W\).
+
+First choose a finite set of \(d\) additional test primes split
+completely in \(F/K\), outside \(S_K\) and all ramification places
+of the finite residual extensions used for detection, as follows. The dual residual
+Selmer group for \(W^D\) before adding tests is finite. For each class
+with nonzero restriction to \(G_F\) choose by Chebotarev a distinct
+split test prime on whose Frobenius that restriction is nonzero:
+on \(G_F\) it is a homomorphism, passing through a finite quotient,
+and conjugation preserves nonvanishing. Relax the primal condition
+to all of \(H^1\) at the tests and impose its orthogonal, zero, on the
+dual. Such a dual class belonged to the original group (zero implies
+unramified) and now restricts trivially to \(G_F\). By inflation it
+comes from \(H^1(G,W^D)\), of order at most \(\ell^2\):
+\(G\) embeds through \((\epsilon\eta_{E/K},\eta_{E/K})\) modulo
+\(m_\nu\) in a product of two cyclic groups, so a cocycle is determined
+by two values. At \(\ell=2\) the first image lies in \(1+4\Z_2\)
+since \(E\) contains \(\mu_4\).
+
+Let \(Y\) be the actual \(M\)-valued cocycles satisfying the primal
+conditions with the tests relaxed. Its \(\ell\)-torsion consists of
+\(W\)-valued cocycles satisfying the residual conditions: at earlier
+primes and infinity \(M\) is trivial; above \(\ell\) the condition
+is vanishing on the actual cyclotomic kernel; elsewhere outside
+the tests it is vanishing on inertia. Apply the Greenberg--Wiles
+formula for finite Galois modules
+(\href{https://www.asmith-math.org/CRMnotes.pdf}{A.~Smith, Theorem~1.8})
+to \(W\). Passing from classes to cocycles contributes
+\(\ell/|H^0(K,W)|\), cancelling its numerator of global invariants.
+The dual group contributes at most \(\ell^2\) and its invariant
+denominator is at least one. Each local factor is
+\(|L_v|/|H^0(K_v,W)|\): it is \(\ell\) at a split test prime by tame
+duality, \(\ell^{-1}\) at each earlier or real place, and \(1\) at
+ordinary unramified places. Above \(\ell\) it is at most one because
+there are at most \(\ell\) allowed local cocycles, before dividing
+by the \(\ell/|H^0(K_v,W)|\) coboundaries. Thus also at \(\ell=2\),
+using the zero real condition and all \([K:\Q]\) real-place factors,
+\begin{equation}\label{eq:fo-split-count}
+ |Y[\ell]|\le \ell^{d+3-s_0-[K:\Q]} .
+\end{equation}
+
+At the full modulus \(m_\nu\), let \(D\subset R^d\) be the vector
+of possible unramified Frobenius values at the tests for the dual
+Selmer group with the original (unrelaxed) conditions. Orient the
+tame coordinates by local reciprocity. At a test the dual
+unramified values pair perfectly with the primal tame quotient,
+both cyclic of order \(m_\nu\). The local-condition comparison
+in Poitou--Tate duality \cite[Theorem~I.4.10]{MilneADT} gives
+\begin{equation}\label{eq:fo-sunit-annihilator}
+ D^\perp=\mathrm{im}\bigl(Y\longrightarrow R^d_{\rm tame}\bigr).
+\end{equation}
+Indeed the relaxed and unrelaxed structures differ only at these
+tests; the summed local cup products give the exact annihilators
+on their two local quotients. All other conditions, including at
+real places, are kept orthogonal. In particular
+\(|D^\perp[\ell]|\le|Y[\ell]|\) by finite abelian group duality.
+
+Impose the at most \(s_0\) prescribed zero evaluations on \(G_F=K_\nu\)
+in the full dual Selmer group, and let \(D_0\subset D\) be the image
+of its kernel. These evaluations on \(G_F\) are independent of
+coboundaries. The quotient \(D/D_0\) is a quotient of a submodule
+of \(R^{s_0}\), so its dual has \(\ell\)-torsion of order at most
+\(\ell^{s_0}\). Exactness of finite duality gives
+\[
+ |D_0^\perp[\ell]|\le |D^\perp[\ell]|\ell^{s_0}
+ \le \ell^{d+3-[K:\Q]}<\ell^d .
+\]
+Here \([K:\Q]\ge4\). Consequently \(D_0\not\subset\ell R^d\):
+otherwise \(\ell^{\nu-1} R^d\subset D_0^\perp[\ell]\).
+Choose a full-modulus dual cocycle giving a unit coordinate. Its
+restriction to \(G_E\) is the required law, with Frobenius signs
+reversed when passing to geometric generators. On \(G_F\) it is
+additive, has conjugation action \(\epsilon^{e+1}\) from \(G_E\),
+and is odd under complex conjugation. Take \(D_z\) to contain its
+ramification places, the tests and \(S_K\). At additional split
+primes the unramified dual value pairs with the primal tame value;
+global reciprocity makes their sum zero whenever the primal class
+satisfies its old local conditions. The passage from the even
+cocycle over \(E\) to that class accounts for the following factor two.
+
+An even cocycle on \(G_E\) extends to \(G_K\) by setting its value
+at complex conjugation to zero. Evenness and the use of the
+extended cyclotomic character give the cocycle identity.
+Doubling the extension makes it vanish at real conjugations
+and on the cyclotomic kernels above \(\ell\). An element of
+such a kernel outside \(G_E\) squares into the corresponding
+kernel over \(E\), and the value at its square is twice its
+value. The extension is already zero at the earlier primes
+by unramifiedness and the Frobenius conditions. At a split
+prime its tame value for the
+chosen generator over \(E\) is a multiple of the value at the
+generator used over \(K\). Apply tame reciprocity to the doubled
+extension. When only one Frobenius term survives, its
+coefficient times twice the original tame value is zero, as
+claimed in the primitive assertion.
+
+For the ordered choice of auxiliary primes, first choose a cyclotomic
+separating element \(\gamma\) such that \(\epsilon(\gamma)^d-1\)
+divides \(\ell^h\) for every \(0<d<t\), with
+\(h\le v_\ell(c)\). For \(\ell>h_2^2\) take a primitive residual
+cyclotomic value on \(G_E\), possible since the cyclotomic
+conductor of \(E\) is less than \(h_2\). Then \(h=0\).
+Otherwise choose Frobenius at either original marked split prime
+away from \(\ell\). Each relevant order difference divides
+\(c\). Put \(a_0=\gamma^{-1}\) and \(C=\ell^{h_2h}\).
+For a fixed type, the product of the cyclotomic differences
+against other types, times an additional \((\ell^h)^3\), divides
+\(C\). This includes the factors of two in the reciprocity and
+coboundary calculations. At \(\ell=2\) the cyclotomic values on
+\(G_E\) are one modulo four.
+
+Take the index set \(J\) to be the pairs of a positive type and
+a point of the detecting set \(S_0\), in lexicographic order.
+The detector is the finite list which recovers cocycles
+unramified outside \(\ell\) on the Tate-twist modules. Its bound
+\(|S_0|\le h_2^{20}\) for \(\ell\le h_2^2\) gives
+\((|J|+|S_0|)v(C)\le h_2^{22}h\). For \(h=0\) that cost is zero.
+The list is fixed before choosing \(\nu\).
+
+At step \(j=(e,s)\), project the subgroup of integer lifts of
+the possible law values on \(K_\nu\) to the coordinates of the
+earlier laws of type \(e\). It is a subgroup of a free abelian
+group of rank the number of those laws. Choose points of
+\(K_\nu\) lifting the values of an integral basis. Apply the
+primitive assertion to kill these points. Subtract a combination
+of the basis lifts from a point where the new law is a unit,
+using additivity on \(K_\nu\). All earlier laws of type \(e\)
+now vanish at the resulting point. Lift the scalars modulo \(m_\nu\)
+to integers and apply to the abelianization of \(K_\nu\) the operator
+\[
+        \prod_{b\ne e}\bigl(\operatorname{Ad}(\gamma)
+                              -\epsilon(\gamma)^{b+1}\bigr).
+\]
+This kills
+the earlier laws of different types, and multiplies the new
+value by the product of the prescribed cyclotomic differences
+up to a unit. Choose a representative \(u\in K_\nu\) of the result.
+Let \(g_s=(a_0s)^{-1}(sa_0)\). Choose the next geometric Frobenius
+near \(\delta^{m_\nu}g_s g_s^c u(u^c)^{-1}\), with the permitted
+Frobenius restrictions achieved by \(\delta\) as above. This
+Frobenius can avoid the earlier exceptional sets and real places.
+It kills all the earlier laws, and its new law value is twice the
+value at \(u\). Thus twice the new law value divides \(C\)
+in \(\Z/m_\nu\). At the same point any unramified even cocycle
+of type \(e\) takes the value twice its value at \(g_s\).
+These finitely many cyclic conditions can be included in the
+Frobenius neighborhood, and additive duality gives them over
+every finite coefficient extension.
+
+After the earlier tame values vanish, the earlier places may
+be removed from the allowed ramification set. Apply the law
+at step \(j\) to the remaining list. The later Frobenii kill
+that law by construction, proving the required triangular tame
+annihilation. If an even cocycle \(z\) is unramified at all these
+places and vanishes on the Frobenii of its type, then \(2z(g_s)=0\)
+at every detector \(s\). With \(d(g)=\xi_e(g)-1\), the map
+\(g\mapsto d(a_0)\,2z(g)-d(g)\,2z(a_0)\) is a cocycle unramified
+outside \(\ell\). It vanishes on the detector by the cocycle
+evaluation at \(g_s\), hence vanishes everywhere. This is the
+even coboundary relation used in the coefficient calculation.
+
+\subsection{The first-order coefficient}
+\label{subsec:fo-first-order-coefficient}
+
+Use a finite coefficient ring \(O\subset\mathcal O\) containing
+the coefficients and stable lattices of the finitely many
+representations. To see that such a ring suffices, the finite
+subextensions of \(\overline{\Q}_\ell\) are countable by Krasner's
+lemma, by approximating a primitive element with one algebraic
+over \(\Q\). The matrix groups over these fields are closed.
+Baire's theorem on a compact image gives an open subgroup in
+one of them. Adjoining the entries of finitely many coset
+representatives gives a field of definition for the entire image.
+The span of the translates of an \(O\)-basis lies between the
+initial lattice and a bounded multiple of it, and is invariant.
+Enlarge \(O\) for the finitely many separation coefficients and
+polynomials. Write \(v(\ell)=1\) and normalize lengths as in
+Section~\ref{sec:fit-galois}. Let
+\(\Lambda=O[X_j:j\in J]\) and \(\mathcal A=\Lambda[\operatorname{Gal}(\overline E/E)]\),
+with group elements denoted by \([g]\). Write \(\chi_x\) for the
+representation of \(\mathcal A\) obtained from the integral column
+representation. On the cut, choose its lattice to be the direct sum
+of the twisted row and the character lattices
+\(\xi_e=\epsilon^{-e}\), \(0\le e<t\). This choice is possible by
+the character equality for a lift and trace nondegeneracy. Denote
+the evaluations on the row and on the character \(\xi_e\) by
+\(\psi_x\) and \(\eta_e\). Let \(x=\pi\) be the selected lift.
+
+We use the ordered auxiliary places with types \(e\), with the
+primes of each type consecutive. Put \(J_e=\{j:\text{the type of }j
+\text{ is }e\}\) and \(X_I=\prod_{j\in I}X_j\). There is no prime
+of type zero. At the two conjugate places of each pair use
+\(\tau_j,\tau_j'=(\tau_j^c)^{-1}\) and
+\(\phi_j,\phi_j'=(\phi_j^c)^{-1}\), with one variable for the pair.
+The trace generators at both places belong to the same trace ideal.
+Indeed conjugate self-duality expresses traces at the inverse
+conjugate as traces at the original place with the group test
+\(g\) replaced by \((g^c)^{-1}\), times its cyclotomic scalar.
+On the tame generator that scalar contributes a factor one. On
+each power of the Frobenius it is one modulo \(m_\nu\). Expanding
+\((X-1)e_j(X)\) gives only \(m_\nu\)-multiples of traces in the
+difference. The tame character values of the two Frobenii are also
+one modulo \(m_\nu\), so \(e_j(\xi_e(\phi_j))\) and
+\(e_j(\xi_e(\phi'_j))\) are both one modulo \(m_\nu\).
+
+Choose the separating element \(a_0\) and the integer \(h\le v_\ell(c)\)
+in the ordered-prime construction. Set \(C=\ell^{h_2h}\).
+For each \(e\) the product of all \(\xi_e(a_0)-\xi_b(a_0)\),
+\(b\ne e\), divides \(C\). Write \(S_0\) for the finite set
+detecting the unramified Tate-twist cocycles and set
+\(S=S_0\cup\{\tau_j,\tau_j':j\in J\}\). The construction gives
+\((|J|+|S_0|)v(C)\le h_2^{22}h\). In the normalizer use the exponent
+\(m_0+h_2h\) with \(m_0=\lfloor rB_\ell\rfloor+1\). More explicitly,
+if \(\gamma_0\) acts on the row at \(\pi\) by \(y_0\) with
+\(y_0-1\) a unit and acts trivially on the characters, let \(b_x\)
+be the determinant at \(x\) of
+\begin{equation}\label{eq:fo-normalizer}
+  U_x(\gamma_0a_0)-1-y_0(U_x(a_0)-1)
+       +\ell^{m_0}C\sum_g\theta_g(U_x(g)-1) .
+\end{equation}
+Here the integers \(\theta_g\) have finite support. Every such
+determinant is zero on the cut because the trivial character is
+a block. To choose the coefficients generically, at a system
+where \(U_x(g)-1\) is invertible vary the coefficient of this
+matrix. Its determinant as a polynomial in that coefficient
+has a nonzero leading term. A finite induction on the systems,
+avoiding finitely many integer roots at each stage, gives the
+simultaneous support condition used below.
+
+We record the relations and their determinant. Let \(\delta_v\)
+be the tame generators at the twist and original-level places
+outside \(\ell\), including both inverse-conjugate copies. Choose
+polynomials \(o_v\in O[X]\) with \((X-1)o_v(X)\) annihilating
+\(U_x(\delta_v)\) for every system. At twist places use
+\(o_v=\psi(\delta_v)-X\) up to a unit, where \(\psi\) is the
+twisting avatar. At original-level places use
+\(o_v=1+X+\cdots+X^{c-1}\), since the tame eigenvalue orders
+divide \(c\). The column tame condition gives the polynomial
+annihilation, and the cyclotomic characters all take value one
+at \(\delta_v\). Denote by \(S_1\) a finite list generating the
+\(O\)-span of the tuples \((U_x(g)-1)_x\), and let the coordinate
+list be the disjoint union of the \(\delta_v\), \(S_1\), and \(S\).
+For each group element \(g\), choose a constant vector \(z_g\) on
+this list representing the tuple. Let \(V\) be the left
+\(\mathcal A\)-linear map sending its \(i\)-th basis vector to
+\([g_i]-1\). Use the coefficients of \eqref{eq:fo-normalizer} on
+the vectors \(z_g\) to define \(\omega\), so that \(V(\omega)\)
+evaluates to the matrix in that formula at every system.
+
+Let \(L_{\rm tr}\) be the left ideal of elements \(A\in\mathcal A\)
+whose trace products with every \([g]\) are in \(\mathcal J_\nu\).
+Cyclicity of trace and linearity in the group algebra give the
+left ideal property. Use the relation module
+\[
+       \mathcal N=V^{-1}(L_{\rm tr}+(\ker\eta_0)V(\omega)).
+\]
+It contains \(m_\nu\) times every vector, the relations recovering
+\(z_{g_i}\) from the basis vectors, the cocycle relations
+\(z_{gg'}-z_g-[g]z_{g'}\), and the constant linear relations among
+the column tuples. It also contains the two tie relations at each
+prime and all \(([g]-1)\omega\). Finally its relations supported
+on each \(\delta_v\)-coordinate include the single entry
+\(o_v([\delta_v])\).
+
+On the selected row at \(X_j=0\), a functional annihilating the
+relations modulo \(\ell^{m_0}\) evaluates the \(z_g\) as a row
+cocycle. The ties give zero at both tame generators. The
+relations on \(\omega\) give zero at \(\gamma_0\), since its
+evaluation is the value of the cocycle at \(\gamma_0\) modulo
+\(\ell^{m_0}\) and \(y_0-1\) is a unit. Section~\ref{sec:denominators}
+bounds the normalized length of the annihilator by
+\[
+ b_0=(10f r_{\rm in}+1)c_\ell+4r_{\rm in}fL_\ell
+            \le r_{\rm in}B_\ell<m_0.
+\]
+The evaluated relation lattice is closed under left matrix units,
+since the row matrices span the full matrix algebra over \(O\).
+Thus it consists of matrices whose individual rows lie in a common
+lattice. If the Smith lengths of that lattice are \(u_i\), then
+\(\sum_i\min(u_i,m_0)\le b_0\), with an absent pivot
+read as \(u_i=\infty\). Hence every \(u_i<m_0\) and
+their sum is at most \(b_0\). Arrange a basis of that lattice as the
+rows of the flattened square matrix. The matrix units give lifts
+of its block rows to \(\mathcal N\), hence a matrix \(B_0\) with
+\begin{equation}\label{eq:fo-row-bound}
+                  v(\det\psi_\pi(B_0)(0))\le b_0 .
+\end{equation}
+The determinant on the left is that of the flattened block matrix.
+
+For the character \(\xi_e\), apply \(\eta_e\) to the relations
+and keep the coordinates indexed by \(S_1\) and \(S\). Linear forms with values
+in \(O/m_\nu\) on the remaining constant vectors, annihilating
+the evaluated relations, give cocycles in \(O(\xi_e)/m_\nu\) by
+evaluation at \(z_g\). They vanish at the \(\delta_v\). If such a
+cocycle is a coboundary \((\xi_e(g)-1)b'\), its value at \(\omega\)
+is \((\xi_e(a_0)-1)b'\) times a unit. To see this, use that
+\(\gamma_0\) is trivial on the characters, then divide the last
+term of \eqref{eq:fo-normalizer} by \(\xi_e(a_0)-1\) when this
+value is nonzero. Its coefficient is divisible by \(\ell^{m_0}\).
+The relations on \(\omega\) show that \(\xi_e(a_0)-1\) kills the
+coboundary. If the cocycle vanishes on \(S\), the tame zeros
+remove the auxiliary ramification. The zeros on \(S_0\) then
+give injective detection. These assertions hold also
+for quotients of the evaluated relation module obtained by adding
+more rows.
+
+Project the relations at character \(e\) to the \(S_1\)-coordinates.
+Their annihilator gives cocycles also zero on \(S\), hence is zero.
+As the relations contain \(m_\nu O^{S_1}\), the projection is
+surjective. Simultaneous lifts \(\nu_i\in\mathcal N\) of the basis
+rows for every character can be chosen by induction. For a new
+character, multiply the correcting rows by the discrepancies written
+in the group algebra, which evaluate to zero at all earlier characters.
+Subtracting the \(\nu_i\)-rows then leaves a lattice of relations
+\(K_e\) on the \(S\)-coordinates. Let \(\Phi_e\) be the map on
+constant rows defined by first discarding the \(\delta_v\)
+coordinates and then eliminating \(S_1\) by these rows.
+
+To estimate the Fitting ideal of \(K_e\), put
+\(\mathfrak q=(X_j^2:j\in J)\) and temporarily replace \(K_e\) by
+\(K_e'=K_e+(\mathfrak q:X_{\cup_{b<e}J_b})\Lambda^S\).
+Variables of earlier types act by zero in this quotient. For a
+relation module \(K\subset\Lambda^S\), let \(\operatorname{Fitt}(K)\)
+be the ideal generated by determinants of \(|S|\) rows in \(K\).
+If \(r w\in K\), adjoining the row \(w\) costs a factor \(r\)
+in the sense that \(r\operatorname{Fitt}(K+\Lambda w)\subset
+\operatorname{Fitt}(K)\). This follows by expanding determinants
+with the new row. Also
+\(\operatorname{Fitt}(K+\mathfrak a\Lambda^S)\subset
+\operatorname{Fitt}(K)+\mathfrak a\) for any ideal \(\mathfrak a\),
+by reduction of every determinant modulo \(\mathfrak a\).
+
+For the dual forms of \(K_e'\) take \(L_e\) to be the union of
+the inertia groups above \(\ell\) when \(e=0\), and of the
+cyclotomic kernels in the decomposition groups above \(\ell\)
+otherwise. A finite-condition Tate-twist cocycle vanishes on
+this set. For a
+cocycle zero on \(L_e\), agreement of the earlier tame pairs and of
+the earlier Frobenius pairs in \(J_e\) forces
+\(C(c(\tau_j)-c(\tau_j'))=0\) for \(j\in J_e\). After all tame
+values vanish and the Frobenius pairs in \(J_e\) agree, the
+length modulo \(C\)-torsion, together with the length of the
+restriction to \(L_e\), is at most \(b_e\). Here \(b_e\) is the sum
+of the local finite-condition defect and the odd class-group bound.
+The even sum \(c+c\circ\mathrm{conj}\) satisfies the ordered
+reciprocity relations and has the indicated tame and Frobenius
+values. After the tame values vanish, this sum is unramified at
+the auxiliary primes. On the kernel of \(c\mapsto c^c-c\), the
+even coboundary relation gives \(4(\xi_e(a_0)-1)c(g)
+=4(\xi_e(g)-1)c(a_0)\), for positive type. The coboundary normalization
+therefore kills this kernel by \(4(\xi_e(a_0)-1)^2\), which divides
+\(C\). For the trivial character the residual unramified cocycle
+bound is the untwisted class-group bound. This explains which
+length is being charged after imposing the ties.
+
+Imposing a condition on the dual forms costs at most the
+length of their image modulo that condition. Adjoin its missing
+relation rows one at a time with \(\varpi_O\) times the new
+row already in the relation lattice. Here \(\varpi_O\) is a
+uniformizer of \(O\). Each step costs the factor \(\varpi_O\)
+in the determinantal ideal and lowers the normalized length
+of the image by at least \(v_\ell(\varpi_O)\). Indeed double
+annihilation applies to the preimage of the current relations
+under \(\Phi_e\), since it contains the \(m_\nu\)-multiples.
+The new row pairs nontrivially with some remaining dual form,
+and all forms satisfying the imposed condition vanish on it.
+Evaluation at the \(z_g\) determines every dual form.
+Iteration gives the claimed cost.
+
+First force vanishing on \(L_e\) by this rule. Go through \(J_e\)
+in order, adjoining the difference of the Frobenius rows at each
+prime. Before adjoining it, the ordered tame relation and double
+annihilation show that \(C\) times the tame difference is already
+a relation. The tie identifies that difference with \(X_j\) times
+the Frobenius difference. The cost of the new row is therefore
+\(CX_j\). The earlier pairs agree by this construction, and an
+earlier variable of a different type is zero in \(K'_e\). Now
+let \(K\) be the resulting relations before specialization.
+Modulo the variables all tame values vanish in the dual
+problem. Force the remaining dual forms to be \(C\)-torsion,
+paying a scalar factor \(c_4\) by the second length bound.
+Now each \(C\) times a standard row is a relation. Thus the
+specialized ideal of minors before the last enlargement contains
+\(c_4C^{|S|}\). Formation of this ideal commutes with reduction
+modulo the variables, so the ideal of minors of \(K\) contains
+a polynomial with constant coefficient \(c_4C^{|S|}\).
+Multiplying the costs of the first scalar conditions and of
+the ordered Frobenius rows gives a polynomial
+\(\Gamma_e\) with
+\begin{equation}\label{eq:fo-character-bound}
+ X_{J_e}\Gamma_e\in\operatorname{Fitt}(K'_e),\qquad
+ v(\Gamma_e(0))\le b_e+(|J_e|+|S|)v(C).
+\end{equation}
+
+Write \(X_{J_e}\Gamma_e=d_e+\zeta_e\), where
+\(d_e\in\operatorname{Fitt}(K_e)\) and
+\(\zeta_e\in(\mathfrak q:X_{\cup_{b<e}J_b})\). Expand \(d_e\) as a
+finite sum of determinants of relation matrices with polynomial
+weights. The ordered product expansion gives
+\begin{equation}\label{eq:fo-squarefree-product}
+                        \prod_e d_e\equiv X_J\prod_e\Gamma_e
+                                  \pmod{\mathfrak q}.
+\end{equation}
+Indeed, in the first changed factor of the telescoping difference,
+the preceding factors supply \(X_{\cup_{b<e}J_b}\).
+
+The characteristic coefficients of a flattened matrix over
+\(\mathcal A\) lie in the integral Hecke algebra with polynomial
+coefficients. Use the determinant formula of Amitsur in its
+cyclic-word form \cite[Theorem and equation~(6)]{ReutenauerSchutzenberger}.
+Expand the matrix into letters each supported in one block and
+given there by a scalar times a group element. A product either
+vanishes, is supported in an off-diagonal block (so its determinant
+factor is \(1\)), or is supported on a diagonal block and has the
+characteristic coefficients of a scalar times one group element.
+Thus every word factor has integral Hecke coefficients. By
+Cayley--Hamilton the adjugate of the original flattened matrix
+has a representative over the group algebra with those coefficients.
+
+For a square relation matrix \(M\) with entries in \(\mathcal A\),
+write \(M\alpha=L+A V(\omega)\), where \(\alpha\) is the column of
+basis values of \(V\), \(L\) is a column in \(L_{\rm tr}\), and \(A\)
+is a column in \(\ker\eta_0\). In each representation, let \(D_M\)
+and \(U_M\) be the determinant and adjugate after flattening \(M\).
+Write the group-algebra row \(\omega\) in the same basis, so
+\(V(\omega)=\omega\alpha\). Multiplying by the adjugate gives
+\[
+            (D_M-\omega U_M A)V(\omega)=\omega U_M L .
+\]
+All products in this display are read in the representations.
+Multiply on the right by the adjugate of \(V(\omega)\), and take
+the trace after multiplication by any group-algebra element
+\(h'\). This yields a Hecke polynomial \(f_{M,h'}\) with
+\(b f_{M,h'}\in\mathcal J_\nu\). If \(\chi_x(A_i h')=0\) for all
+entries of \(A\), then \(f_{M,h'}(x)=D_M(x)\tr\chi_x(h')\).
+
+Choose \(k_1\in\mathcal A\) with \(\psi_x(k_1)=0\) on the cut
+and \(\eta_e(k_1)=1\) for all \(e\). The product over the cut of
+\((y_x-1)^{-1}(y_x-[\gamma_x])\) does this. The Lagrange polynomial
+at \([a_0]\), multiplied by the integral quotient of \(C\) by
+the appropriate difference product, gives \(q_e\in\mathcal A\)
+with \(\eta_b(q_e)=C\) for \(b=e\) and zero otherwise.
+For each choice of summand in every \(d_e\), construct a matrix
+with first rows the diagonal \(o_v([\delta_v])\), next rows the
+\(\nu_i\), and last rows the sums of \(q_e\) times lifts of the
+chosen rows in \(K_e\). On the character \(e\), eliminate the
+\(S_1\)-coordinates by the identity block. Its determinant is
+the chosen determinant at \(e\) times
+\(a_* = C^{|S|}\prod_v o_v(1)\). Replace the entire matrix by
+\(B_0+k_1(M-B_0)\), preserving all the character determinants and
+giving the row part \(\psi_x(B_0)\) on the cut. Use
+\(h'=k_1q_0\) times the product of the polynomial weights in the
+chosen summands. Its represented product with every element of
+\(\ker\eta_0\) is zero on the cut. Summing the resulting
+\(f_{M,h'}\) produces a Hecke polynomial \(f\) with
+\(bf\in\mathcal J_\nu\) and
+\[
+    f(x)\equiv\det\psi_x(B_0)\, C a_*^t X_J\prod_e\Gamma_e
+                     \pmod{\mathfrak q}\quad(x\in\mathcal X).
+\]
+This proves the proper-divisor vanishing and, by
+\eqref{eq:fo-row-bound} and \eqref{eq:fo-character-bound}, gives
+\begin{equation}\label{eq:fo-raw-coefficient}
+ v_\ell(d_\pi)\le b_0+\sum_e b_e
+       +t\biggl(\sum_v v(o_v(1))+2|S|v(C)\biggr)
+       +( |J|+1 )v(C).
+\end{equation}
+All scalar bounds here are in the same normalized valuation.
+
+In the application, the row term contributes its strict Selmer
+length \((10f r_{\rm row}+1)c_\ell\) and local defect, where
+\(r_{\rm row}\) is its rank. The character terms contribute at
+most \(t v_\ell(X_{\rm odd})\) and their local defects. The sum of
+the defects is at most \(4r_{\rm row}fL_\ell\). The two copies at
+the twisting primes have total \(v(o_v(1))\le2c_\ell\). There are at
+most \(4f\) places over the two original marked primes and two
+copies of each, so their contribution is at most \(8f c_\ell\).
+Using \(|S|\le|S_0|+2|J|\), together with the bound for
+\((|J|+|S_0|)v(C)\), gives
+\[
+\begin{split}
+ v_\ell(c^3d_\pi)\le{}&
+  \bigl(4+t_{\max}(2+10f+6h_2^{22})+h_2^{22}+h_2\bigr)c_\ell\\
+ &+t_{\max}v_\ell(X_{\rm odd})+4r_{\rm row}fL_\ell .
+\end{split}
+\]
+Here \(r_{\rm row}=r_{\rm in}\), \(t\le t_{\max}\), and
+\(1\le r_{\rm in}\le r\). Since \(t_{\max},f\le h_2\) and
+\(h_2\ge2\), the bracket and \(t_{\max}\) are at most \(h_2^{27}\).
+Consequently
+\[
+                     v_\ell(c^3d_\pi)\le r_{\rm in}B_\ell .
+\]
+In particular the coefficient estimate uses the source rank
+also for a rank-one cut.
+
+\subsection{The exact operator on the original lattice}
+\label{subsec:fo-exact-return}
+
+Let \(b\in\mathcal H\) be the normalizer and \(P_{\mathrm{supp}}\in\mathcal O[X]\)
+the support polynomial with \(P_{\mathrm{supp}}(0)\ne0\). Write \(\mathcal X\)
+for the cut and \(\pi\in\mathcal X\) for the selected system. We use
+a polynomial \(f\in\mathcal H[X_j:j\in J]\) with these properties
+\begin{equation}\label{eq:fo-coefficient-requirements}
+\begin{aligned}
+ bf&\in\mathcal J_\nu=(m_\nu\tr U(g),\ R_j(g)-X_jS_j(g): j,g),\\
+ b|_{\mathcal X}&=0,\qquad (f_I)|_{\mathcal X}=0\quad(I\subsetneq J),\\
+ f_J(\pi)&=d_\pi,\qquad f_I=\left[\prod_{i\in I}X_i\right]f .
+\end{aligned}
+\end{equation}
+The trace relations apply to \(bf\). The full square-free
+coefficient of \(f\) is the one used on the original level.
+
+For every system at which some integral Hecke element vanishes but
+is a unit at \(\pi\), select one such element. Let \(A\) be their
+product and put
+\[
+ k=|J|+1,\qquad T=A P_{\mathrm{supp}}(b),\qquad P=c^2 T,\qquad s=A^k f_J .
+\]
+On original-level systems where \(T\ne0\), the coefficientwise
+congruence used to obtain \eqref{eq:fo-root-string} holds. The difference of a
+characteristic coefficient and its value at that system is an
+integral Hecke element vanishing there. Its norm at \(\pi\) is
+less than one by the defining property of \(A\), and \(A(\pi)\)
+is a unit. The normalizer, the support polynomial, and the number
+of indices \(J\) are fixed before the auxiliary primes are chosen
+at modulus \(m_\nu\). We can therefore take \(m_\nu\) divisible
+in \(\mathcal O\) by \(\kappa(c^2P_{\mathrm{supp}}(0))^k\). Write
+\(w_0=m_\nu/(\kappa(c^2P_{\mathrm{supp}}(0))^k)\in\mathcal O\).
+
+\begin{proposition}\label{prop:fo-lattice-return}
+Let \(l,y\) be original-level forms. Assume \(y\) is supported
+on \(\mathcal X\), and \(l,y\) have equal components on the
+systems where \(P_{\mathrm{supp}}(b)\ne0\). There is an integral endomorphism
+\(V'\in\mathcal R\) for which
+\begin{equation}\label{eq:fo-exact-identity}
+                           V'l = c\,s y .
+\end{equation}
+Thus if \(d l\) is integral for some positive integer \(d\),
+then \(d c\,s y\) is integral on the original level. Also
+\(v_\ell(s(\pi))=v_\ell(d_\pi)\).
+\end{proposition}
+
+\begin{proof}
+Work in \(\mathcal Rl/m_\nu\mathcal Rl\) with \(z=[\Psi_\Delta l]\).
+By invariance and \eqref{eq:fo-higman}, \(N_Jz=[cl]\).
+Every Hecke multiple \(D\) of \(T\) has \(Dl=Dy\), whence
+\begin{equation}\label{eq:fo-cyclic-test}
+ D N_Jz=0\iff cDy=m_\nu V l\ \text{ for some }V\in\mathcal R.
+\end{equation}
+Assign \(\Theta_I=\prod_{j\notin I}F_j\prod_{j\in I}N_j\) to
+\(X_I\), and zero to nonsquarefree monomials. We claim
+\begin{equation}\label{eq:fo-kernel-induction}
+ N_JTu=0,\quad a+|I|>|J|\quad\Longrightarrow\quad P^a\Theta_Iu=0 .
+\end{equation}
+The case \(a=0\) is vacuous. Put \(W=cP^{a-1}\Theta_I\).
+Right multiplication by a residue element at \(j\in I\) fixes \(W\).
+For \(j\notin I\) the difference is
+\(P^{a-1}\Theta_{I\cup\{j\}}Z_{j,u'}\) by \eqref{eq:fo-local-tie},
+zero by induction since \(N_JTZ_{j,u'}=0\).
+Thus \(W\) is right \(\Delta\)-invariant, and \eqref{eq:fo-higman}
+gives \(cW=W\Psi_\Delta N_J\). Apply this to \(Tu\) and use \(P=c^2T\).
+
+Extend the substitution additively as \(\mathcal L(f)=\sum_I\Theta_I f_I\).
+It kills \(m_\nu\)-multiples. On a tie generator times any monomial,
+\(\kappa\mathcal L\) vanishes by \eqref{eq:fo-local-tie} at local degree
+zero, by \(N_jR_j(g)=0\) at degree one, and by nonsquarefreeness
+thereafter. Hecke coefficients commute with the substitution, so
+\(\kappa b\mathcal L(f)=0\) by \eqref{eq:fo-coefficient-requirements}.
+Since \(P^k=(c^2P_{\rm supp}(0))^k A^k\bmod b\mathcal H\), this yields
+\(w_0\kappa P^k\mathcal L(f)=0\).
+
+Apply this last identity to \(z\). For \(I\subsetneq J\),
+\(f_I y=0\) gives \(N_JT f_Iz=0\) by \eqref{eq:fo-cyclic-test};
+\eqref{eq:fo-kernel-induction} with \(a=k=|J|+1\) kills its contribution.
+For \(I=J\) use \eqref{eq:fo-cyclic-test} on
+\(D=w_0\kappa P^k f_J\) to obtain
+\(m_\nu V'l=cw_0\kappa P^k f_J y=m_\nu cA^kf_Jy\), using \(by=0\).
+Cancel in characteristic zero. The right side is at the original
+level, where the class-value lattice is the intersection with the
+auxiliary one. Finally \(A(\pi)\) is a unit and \(f_J(\pi)=d_\pi\).
+\end{proof}

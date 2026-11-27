@@ -1,0 +1,861 @@
+\section{The definite expression for the lifts}
+\label{sec:seesaw}
+\label{page:seesaw}
+
+The short-form estimate uses a sum over the definite spaces \(X_j\)
+to evaluate the lifts defined on the \(Y_j\). We keep the source
+lattices, the weight of each jet and the factor at \(N\) in this
+change of expression. A twist can change the coefficients of the
+sum, but the integral comparisons will use the same source module
+for every twist.
+
+\subsection{The joint highest vectors}
+
+For the arrow from \(Y_j\) to \(Y_{j+1}\) put \(n=r+jt\),
+\(n'=n+t\), and \(w=w_{j+1}(v)\). Write \(L_j\) for the doubled
+parameter of \(Y_j\) at \(v\) and use the dual parameter \(-L_j\)
+on the source. The two parameters centered at the oscillator
+vacuum are
+\[
+ L_{j+1}+2w+(n\bmod 2),\qquad -L_j-2w-(n'\bmod 2).
+\]
+In an inherited position with unshifted parameter \(R\) these
+entries are \(R+2w,-R-2w\). The added positions have centered
+entries \(t-1-2u\), \(0\le u<t\). The inherited entries have
+absolute value greater than \(t\). The sign of \(R+2w\) is the
+product of the signature signs on the corresponding two
+positions. For the last \(m\) positions of the initial block
+this follows from
+\(R+2w=(1+2(j+1-l))h\) when \(R=h-2w_l(v)\).
+The positive initial positions and the earlier added blocks
+have \(R+2w>t\). The opposite-sign gaps in the undoubled
+parameters are at least \(h_2-(t-1)/2\), which exceeds
+\(500(n+n')^3\) for large \(x\).
+
+Let \(\Lambda=\lambda+\rho-2\rho_c\) denote the lowest compact
+weight, where \(\rho\) and \(\rho_c\) are the half sums of the
+positive roots and the positive compact roots in the prescribed
+order. On a target row subtract from \(\Lambda\) its vacuum
+weight \(\lfloor n/2\rfloor-w\) minus the number of source
+columns of opposite sign. The corresponding differences on
+the source are the negatives of these differences on the
+matched rows. This is obtained by counting preceding entries
+of each sign, with the new block between the positive and
+negative centered entries. The differences on the new block
+are zero. At each pair of signature signs and for each
+integer \(a'\ge0\), take the minor on the matched rows and
+columns whose absolute differences exceed \(a'\).
+The product of these minors gives the two lowest compact
+weights. Indeed the row and column sets in each layer are
+initial segments in the appropriate compact raising order,
+so applying a raising polarization repeats a row or column
+of the minor. Diagonal polarizations count the layers.
+All variables used in a given row or column have the same
+oscillator sign, since the matching uses disjoint pairs of
+rows and columns. The mixed differentiations defining the
+harmonic conditions consequently vanish. Each minor is on
+distinct rows and columns, so their product is nonzero.
+We use this polynomial in the real theta datum at each place.
+
+\subsection{The two projections in the period identity}
+\label{sec:seesaw-projections}
+
+\begin{samepage}
+Write \(E_j\) for the real coefficient idempotent of \(Y_j\),
+with the convention of Section~\ref{sec:spanning}. If \(q_\infty\)
+is the vector just constructed and \(\omega\) the real Weil
+representation, then
+\begin{equation}\label{eq:seesaw-projectors}
+ \begin{gathered}
+ \omega(E_{j+1})\omega(E_j^\vee)q_\infty
+  =\omega(E_j^\vee)q_\infty=\omega(E_{j+1})q_\infty,\\
+ E_j^\vee(z)=E_j(z^{-1}).
+ \end{gathered}
+\end{equation}
+\end{samepage}
+Put \(n=r+jt\), \(n'=n+t\), \(w=w_{j+1}(v)\), and
+\(\epsilon_d=d\bmod 2\). Since \(r,t\) are odd, the
+parity correction on \(L_j\) is \(\epsilon_{n'}\) and that
+on \(L_{j+1}\) is \(\epsilon_n\). In the tensor description of
+\(\operatorname{Hom}(Y_j,Y_{j+1})\) the column variable transforms
+by \(x^{-\mathsf t}=J\bar xJ^{-1}\), where \(J\) is the source
+signature matrix. This conjugate action carries the original dual
+parameter \(-L_j/2\) to \(L_j/2\), with the coordinates in each
+signature block ordered decreasingly. Take Ichino's \(V\) to be the
+large Hermitian space and \(W\) the small dual space with its form
+multiplied by \(v(j_E)\). The tensor form is unchanged by placing
+this factor on either side \cite[\S2.2]{IchinoTempered}. The
+Heisenberg factor is
+\(\exp(-2\pi i\operatorname{Tr}_{\C/\R}(v(j_E)H)/2)\), so
+\(\psi(x)=e^{-2\pi i x}\) and the skew-Hermitian signature is
+the given signature since \(\operatorname{Im}v(j_E)>0\).
+
+Write \((p,q)\) and \((p',q')\) for the small and large
+signatures. On a large coordinate of sign \(\varepsilon\), the
+vacuum exponent is \(\lfloor n/2\rfloor-w\) minus the number of
+small coordinates of opposite sign. On a small coordinate it is
+\(\lfloor n'/2\rfloor-w\) minus the number of large coordinates of
+opposite sign, since inverse transpose inverts the original torus
+coordinate. These are the half-signature shifts of
+\cite[Lemma~7.10]{IchinoTempered} plus \(n_0/2\) and \(m_0/2\),
+respectively, with
+\[
+ \chi_V=(z/|z|)^{m_0},\quad \chi_W=(z/|z|)^{n_0},\qquad
+ m_0=-2w-\epsilon_{n'},\quad n_0=-2w-\epsilon_n.
+\]
+Indeed the difference of the two splittings is a unitary
+character, determined by its restriction to the compact tori.
+
+In the small group the centered entries are
+\(c_i=(L_{j,i}+2w+\epsilon_{n'})/2\). For the last \(m\) positions
+of the first block, indexed by \(l=1,\ldots,m\), they are
+\(h_2+(j+1-l)h\). These positions have two positive signature
+signs when \(l\le j+1\), and opposite signature signs when
+\(l\ge j+2\). The first \(k-1\) entries and the earlier added
+blocks have positive centered entries and two positive signature
+signs. In Ichino's four lists, \(\alpha\) therefore consists of
+all the positive centered entries, \(\gamma\) is empty, and
+\(\beta,\delta\) divide the negative centered entries according
+to their positive and negative small-group signs. The positive
+entries are at least \((t+1)/2\), and the negative entries are at
+most \(-(t+1)/2\). The corresponding counts satisfy
+\(p'=p_++q_-+t\) and \(q'=p_-+q_+\).
+
+Li's local formula \cite[proof of Lemma~8.2]{IchinoTempered} now
+gives \({}^n A_{\mathfrak q}(\lambda')\) on the large group. Its
+normalized weights \(\lambda'-n_0/2\) are the \(c_i\) on
+singletons, with signature preserved for positive \(c_i\) and
+reversed for negative \(c_i\). Between these is the zero weight
+on one compact \(U(t)\) block. Order its positive roots by the
+new coordinates. The half-sum \(\rho_{\mathfrak l}\) of positive
+Levi roots adds \((t-1-2u)/2\), \(0\le u<t\), on this block,
+so \(d=\lambda'+\rho_{\mathfrak l}=L_{j+1}/2\) in the assigned
+signature coordinates. In the unnormalized induction write
+\(a=\lambda'-\rho(\mathfrak u)=d-\rho\). This is an admissible
+unitary Levi character, since it is integral, constant on the
+compact block, and the consecutive gaps of \(d\) are at least
+one in the decreasing order. The specified discrete series has
+Casimir \(\langle d,d\rangle-\langle\rho,\rho\rangle\) and lowest
+compact weight
+\[
+ d+\rho-2\rho_c=a+2\rho(\mathfrak u\cap\mathfrak p),
+\]
+because the Levi is compact. These are the Casimir and compact
+type in \cite[Proposition~6.1]{VoganZuckerman}. Thus this discrete
+series is the lift. In the original action the pair is the dual
+small series and the specified large series. Howe duality gives
+the same pairing in the reverse direction
+\cite[Theorems~1 and~2.1]{HoweDuality}.
+
+For either group, let \(P\) be the Hilbert projection onto the
+isotypic subspace of its series in this pair. The image under
+\(P\) of the polynomial oscillator module is a quotient of the
+maximal isotypic quotient. Indeed contraction against vectors in
+the Hilbert multiplicity space gives intertwining maps to the
+series that separate points of this image. By Howe duality this
+quotient is admissible for the two compact groups and has finite
+length. The invariant positive inner product splits each
+submodule by taking orthogonal complements on the finite
+dimensional compact isotypic spaces. Each irreducible summand
+therefore has the stated partner on the other group. Schur
+orthogonality gives the coefficient idempotent as projection
+onto its chosen line in each copy of the series. In fact, for
+the idempotent \(E\) of the unit vector \(e\) in \(\pi\), the
+convolution \(E*\delta_g*E\) is \(\langle\pi(g)e,e\rangle E\).
+Thus any unit vector in the range in a unitary representation
+generates a copy of \(\pi\) with that coefficient. Applying the
+idempotent to \(q_\infty\) preserves the partner's compact highest
+weight. By construction this is the weight of the lowest compact
+type, which has multiplicity one in the partner series. The
+other idempotent thus fixes this vector. This proves
+\eqref{eq:seesaw-projectors} in both directions.
+
+We give the convergence argument for inserting the two
+idempotents. One may use, in a Schr\"odinger realization,
+the norm of the coefficient of the unit Gaussian against
+all its Heisenberg translates, integrated over phase space.
+The inverse coefficient transform recovers the vector in
+this norm. In particular the theta sum is continuous for it:
+after inversion the sum of the absolute values of the
+translated vacuum over the rational lattice is uniformly
+bounded on its adelic quotient. This bound follows from
+compact support at the finite places and from summing the
+real Gaussian over translates of the resulting lattice.
+The operator norm of a real symplectic transformation \(S\)
+in this norm is at most \(C\|S\|^{D/2}\) in a real
+Schr\"odinger space of dimension \(D\). For the calculation,
+use the singular values \(s_i,s_i^{-1}\) in reciprocal
+pairs. The inverse coefficient transform and Heisenberg covariance
+bound this norm by the product of the norms of the transformed Gaussian
+windows. In one coordinate
+the Gaussian coefficient integral acquires the factor
+\(((s_i+s_i^{-1})/2)^{1/2}\), by doing the two Gaussian
+integrals. This gives the asserted bound. In our Hom space
+\(D=nn'\) and the norm of the underlying tensor action is
+at most \(\|g\|\|h\|\) on the two real groups. Thus each
+insertion costs at most an \(nn'\)-th norm moment of its
+coefficient. These moments exist by the decay bound
+\eqref{eq:real-coefficient-decay}. Here the gaps exceed
+\(500(n+n')^3+2nn'+8(n+n')^2\) for large \(x\): in
+the shifted lists the first block carries the separated
+orders \(w_l\), the added blocks have only positive
+signs, and the gaps between opposite signs are bounded
+below by \(h_2/2\). Convergence in the Gaussian norm
+implies equality there from equality in the Hilbert norm.
+
+At any fixed finite level, take the finitely many finite
+adelic representatives and the real Siegel sets of the
+corresponding arithmetic quotients. The same norm bound
+then makes the kernel of at most polynomial growth in
+each group on these sets, and multiplication in one real
+variable satisfies the preceding moment estimate. Rapid
+decrease on the source is enough for convolution and
+theta integration to commute. Explicitly, substituting
+\(g\mapsto gz^{-1}\) in the lift with \(f=R(E_j)f\)
+inserts \(\omega(E_j^\vee)\) on its real vector. Right
+convolution on the target inserts \(\omega(E_{j+1})\).
+Equation \eqref{eq:seesaw-projectors} proves that the
+target is reproduced by the target idempotent.
+
+Convolution by this idempotent at fixed
+finite level produces rapidly decreasing cusp forms even
+when it is applied to the convergent theta integral before
+its boundedness is known. First truncate that integral's
+result as a function on the target quotient by bounding its
+absolute value. Its convolution is square integrable and
+has zero proper constant terms. Indeed, unfolding the
+unipotent quotient expresses each constant term of the
+convolution kernel using \(\int E_{j+1}(a u b)\,du\)
+over the corresponding real unipotent radical. These
+integrals vanish because this discrete-series coefficient is
+finite under the center of the enveloping algebra and belongs to
+the Harish--Chandra Schwartz space. Its left and right
+translates therefore have zero proper constant terms
+\cite[Theorem~9.1, p.~48]{HarishChandraCollectedV}.
+The unfolding is absolute for a bounded function and an
+integrable coefficient. At the fixed finite level there are
+finitely many real arithmetic quotients. On each, the ideal of
+the fixed infinitesimal character and the idempotent for the
+fixed compact type give a finite-dimensional automorphic space
+\cite[Theorem~8.4 in the author's notes]{BorelReductive};
+see also \cite[Theorem~1]{HarishChandraAutomorphic}.
+By the moment estimate, as the truncation threshold goes to
+infinity the values of these convolutions converge to the
+untruncated convolution. A finite-dimensional space of
+functions is closed for pointwise convergence, by evaluation
+at a finite determining set. The lift belongs to that
+space, and has rapid decrease on the Siegel sets
+\cite[Theorems~2.23 and~2.24]{MillerSchmidDecay}.
+In the reverse integral the conjugate of a target form
+inserts \(\omega(E_{j+1})\) on the same vector, and
+\eqref{eq:seesaw-projectors} gives the dual source type. On
+the two Siegel sets the joint norm estimate is a product of
+polynomial bounds in the two real norms. Rapid decrease of
+the two forms gives absolute convergence of the double
+integral. Thus Fubini gives the transpose relation with the
+same theta kernel and the stipulated level-volume factor on
+the original lift.
+
+\subsection{A period under one lift}
+
+With source string grades \(s-1-2i\) and grade zero on \(X_j\),
+use the string map \(T\) described below. For a target grading
+\(d'\), the theta constant terms are indexed by the rational
+matrices \(Z_1\) modulo the matrices of degree at least zero,
+where the degree of entry \((b,a)\) is \(d'(b)-\deg(a)\).
+We use the zero grading and the actual target grading.
+In either sum, retaining the terms agreeing with \(T\) on
+\[
+ \deg(a)>0,\qquad \deg'(b)<\deg(a)
+\]
+gives the same Fourier coefficient: average on the additive
+quotient dual to just these entries, with the character at
+\(T\). This comparison uses the grade-reversing adjoint
+for the Hermitian forms.
+
+We recall the two orbit calculations. Averaging on the
+source unipotent eliminates a term unless its character
+agrees with that of \(T\) on the subgroup preserving its
+negative-degree entries. In detail, let \(v'\) be supported
+in grades at least \(\max(1,2+\deg(a'))\).
+If \(Z_1v'\) vanishes in target \(d'\)-grades at most
+\(\max(\deg(a'),-1)\) and
+\((Z_1)_{b,(a')^\vee}v'_c=0\) when \(d'(b)+\deg(c)\le0\),
+the Eichler transformation using \(v'\) and the vector
+dual to position \(a'\) changes \(Z_1\) by positive
+degree, and it raises the source grades by at least two.
+Varying its additive parameter gives, by nondegeneracy
+of the adelic character,
+\[
+ [(Z_1^*Z_1-T^*T)v']_{a'}=0 .
+\]
+This is the linear coefficient of the Heisenberg phase
+for the transvection. Here the star is adjunction for
+the two forms, and \((a')^\vee\) reverses the string.
+
+For target grading zero use positive-grade source columns
+and their duals in this test to obtain the Gram matrix of
+the upper-half columns of \(T\). These columns of
+\(Z_1\) are independent: in a relation choose the
+nonzero coefficient of least grade, then use the
+test at its successor down the string. The entry of
+\(T^*T v'\) at that successor is a nonzero multiple of
+the chosen coefficient. Rational Witt extension now
+aligns the positive-grade columns with those of \(T\).
+The stabilizer of the common-entry condition is exactly
+the target Bessel group. To see this, descend in the
+target string grades. The source column one grade
+higher has a nonzero pivot in the target string and
+only previously treated terms above it. The stabilizer
+therefore fixes that target vector modulo the higher
+grades. Unitarity supplies the opposite block and
+the action on the definite quotient.
+
+For the actual target grading, the negative-degree
+entries from positive source grades are already fixed
+by the common condition. For the remaining entries
+descend from the bottom of the target string in the
+order of increasing grade. To test \((b,a)\) with
+\(\deg'(b)<\deg(a)\le0\), use the source column one
+grade higher than the target pivot dual to \(b\), and
+take \(a'=a^\vee\). Its image under \(Z_1\) has pivot
+a nonzero multiple of the vector dual to \(b\), with
+terms of higher degree. These other terms pair with
+entries already shown to be zero in the lower target
+grades of \(Z_1e_a\). The two support conditions on
+the test hold by these same constraints. The identity
+with \(T^*T\) thus fixes \(Z_{1,ba}=T_{ba}\).
+Only the class of \(T\) survives this second expansion.
+The orbit decomposition in the zero grading and
+this single term in the actual grading give the
+unfolding to the target Bessel quotient with the
+constant term at \(T\). Rational invariance follows
+from the covariance of this constant term. Its
+unipotent character at the next step follows from
+\(TT^*\) being the shift of the target string
+with its next middle factors. At the start the shift
+gives the Poincaré character since
+\(j_E c_{\rm st}=-(g\varpi)^{-1}\).
+
+Here absolute convergence can be checked before
+passing between the two Fourier expansions. In the
+integrable reproducing realization write \(E_0\) for
+the mixed-model zero term, and \(\kappa\) for the
+embedding of the complementary isotropic coordinates.
+In an adapted frame a vacuum \(u\) has \(u(0)\ne0\).
+The split vacuum factors, so
+\(\|E_0\rho(z+\kappa t)u\|=|G_0(\pi z+t)|\), with
+\(\pi\) the projection to the complementary coordinates
+and \(G_0\) integrable. In fact the two factors here
+are the real Gaussian and a finite integral-box
+indicator. Take a compact neighborhood \(L'\) with
+\(c'=\int_{L'}|u(-\kappa t)|\,dt>0\).
+The reproducing identity
+\(\int F(z)\rho(z)w\,dz=w(0)F\), applied with
+\(w=\rho(\kappa t)u\) before taking the zero term, gives
+\[
+ c'\|E_0\rho(\kappa\eta)F\|
+ \le \int |F(z)|\int_{\eta+L'}|G_0(\pi z+t)|\,dt\,dz .
+\]
+The overlap of the sets \(\eta+L'\) for rational \(\eta\)
+is at most \(\#((L'-L')\cap E^{\dim t})\).
+Thus the sum of the norms of the zero terms is bounded
+by a constant times \(\|F\|_1\), and application of the
+theta functional bounds the absolute Fourier sum.
+
+The preceding Bessel quotient is compact, so the
+incoming function and Weil translates over its
+representatives are bounded. At a target point replace
+its finite class and real frame by rationally
+equivalent ones of bounded height in the following
+sense. The vectors of Hermitian Euclidean length
+less than one in its moved self-dual lattice span
+an isotropic space, because their Hermitian pairings
+are integral and have all complex absolute values
+less than one. At each real place dilate this span
+by two and the dual isotropic span by \(1/2\) in a
+unitary frame, fixing the complement. The real
+minimum \(\mu\) increases to at least
+\(\min(2\mu,1/2)\). Indeed every vector previously
+shorter than one lies in the expanded subspace.
+After \(O(1+|\log\mu|)\) dilations the minimum
+is bounded below. Mahler compactness now puts the
+moved self-dual lattice in a compact set modulo
+rational isometries. The matrices of each dilation
+range over a fixed compact subset of the real groups.
+Thus the relevant Weil operator norms are at most a
+fixed power of the height defined by the reciprocal
+first minimum, by continuity and submultiplicativity.
+The rapidly decreasing automorphic test absorbs this
+power in the integral on the target quotient.
+These bounds permit the Fourier rearrangements and
+Fubini on the two periods. At the initial Poincaré
+step the absolute sum follows from the same cutoff
+majorant used to unfold \eqref{eq:unfold}.
+
+\subsection{The finite sum in an unfolded period}
+
+For the graded \(Y_j\), let \(B_j\) be its definite group times the
+upper unitriangular group of its string, \(S_j=B_j(\A_f)\) and
+\(J_j=K_j(\vartheta)\subset A_j\) with \(A_j\) compact open.
+From a compact set \(D'_j\) meeting each contributing \(S_j\)-orbit
+choose one \(xJ_j\) per orbit; let \(T_j\) be the union of their
+\((S_j\cap A_j)\)-orbits, finite by compactness of \(A_jD'_j\).
+Normalize \(S_j\cap A_j\) to volume one. The orbit integral of
+\(\mathbf1_{T_j}/\mu\) is one, where the stabilizer index is
+\[
+ \mu(xJ_j)=[S_j\cap xJ_jx^{-1}:S_j\cap xJ_jx^{-1}\cap A_j].
+\]
+If all \(q^e\)-th powers in \(xJ_jx^{-1}\) lie in \(A_j\),
+the corresponding quotient by the normal core has exponent
+dividing \(q^e\), so its order, hence the index, divides a power
+of \(q\) by Cauchy's theorem.
+
+Disintegrate the generic coefficient against the test on
+\(B_j(E^+)\backslash U(Y_j)(\A)\) over
+\(B_j(\A)\backslash U(Y_j)(\A)\), with an orbit cutoff
+\(\beta\ge0\) of average one. If the inner period separates as
+\(a_j(g_\infty)b_j(g_fJ_j)/\vol(J_j)\), inserting the finite cutoff
+and integrating gives \(\sum_{x\in T_j}b_j(x)/\mu(x)\) times the
+integral of \(a_j\) against \(\int_{S_j}\beta(g_\infty,s)\,ds\).
+The coset volume cancels. This real constant depends on \(a_j,A_j\)
+and precedes the choices \(J_j,T_j,b_j\); absolute integration
+justifies Fubini when any finite factor is nonzero, and otherwise
+the period vanishes.
+
+For these cuts, take \(A_0=K(g)\), and at later stages
+take the full lattice stabilizers \(A_j\).
+The initial Poincaré support is \(B_0(\A_f)K(g)\) in the
+finite frame. This follows by unfolding its defining
+periodization on the grade-zero subgroup: a finite
+term can enter \(K(g)\) only after left translation by
+the frame stabilizer. At the later stages the finite
+cosets are controlled by the pivots of the string
+flag in an integral adapted basis. Write \(s=m-1-j\)
+for its length and \(\beta_i\) for the diagonal
+pivots. Relative to the reference pivots
+\[
+ u_j\quad(s\ \text{odd}),\qquad
+ u_j a_f^{-1},\ u_j\bar a_f
+       \quad(s\ \text{even, first and second halves}),
+\]
+their valuation differences are zero off the twist
+places and their conjugates, and are in \([-j,j]\)
+at those places. We give the finite comparison used
+for this statement.
+
+Let \(c_{\rm st}=-(j_E g\varpi)^{-1}\in E^+\).
+The string evaluation \(T\colon Y_j\to Y_{j+1}\) kills \(X_j\),
+sends each string position to the same position of the
+shorter string, and has coefficients \(1,-Nc_{\rm st},
+c_{\rm st}\) in positive, zero and negative grade for
+odd \(s\), and \(c_{\rm st},1\) in positive and negative
+grade for even \(s\). It lowers grade by one.
+The finite datum is fixed by translations by
+\(b_0\widehat{\OO}_E^{\dim Y_j\dim Y_{j+1}}\), where
+the valuations of \(b_0\) are those of \(\overline{\alpha/a_f}\)
+with one extra at each chosen twist place.
+This follows by expanding the residue delta in its
+finite additive characters and applying the vacuum
+translation rule. For a translate of this datum,
+nonvanishing of the zero term at \(T\) forces the
+frequency to agree in the negative-degree entries
+with an integral matrix in the two moved frames,
+after multiplication by \(\bar b_0/\alpha\).
+Indeed, the invariant translations in the complementary
+isotropic space annihilate every other frequency by the
+orthogonality of characters on its integral lattice.
+Equivalently there is \(W'=X'\! L X^{-1}\) with \(L\)
+integral in the two finite frames \(X,X'\), and
+\(W'_{ba}=(\bar b_0/\alpha)T_{ba}\) when the target grade
+is less than the source grade. If \(B,B'\) are the
+two adapted bases, the matrix
+\[
+ (B')^{-1}W'J^{-1} B^{-*}
+    =((B')^{-1}X')L(B^{-1}X)^*
+\]
+is integral. Its \((i,s-1-i)\)-entry is the single
+negative-degree comparison involving \(T_{ii}\).
+Writing \(T_{ii}=c_iJ_{i,s-1-i}\) gives
+\(v_w(\beta'_i)\le
+v_w(\bar b_0c_i/(\alpha\bar\beta_{s-1-i}))\).
+Here \(c_i=1\) or \(c_{\rm st}\), and \(c_{\rm st}\)
+has the valuations of \(a_f\bar a_f\).
+Subtracting the reference values gives the upper
+bound on the next deviations, with an extra one
+only at the conjugate twist places. Pairing opposite
+pivots in the integral Hermitian lattice gives the
+lower bound from this upper bound since their
+valuation sum is nonnegative.
+
+The exception to that last assertion is at the middle
+pivot of an odd string over \(N\), where the sum can
+be \(-1\) because of the factor \(-N\) in the form.
+In this case put the given first-half pivots, including
+the middle one, into a diagonal frame at \(w\mid\pi_N\).
+Use the identity on the definite block and inverse
+conjugate pivots on the opposite positions. At the
+conjugate place take the Gram dual. The equality of
+the middle sum to \(-1\) makes this frame have the
+given upper-half pivot valuations at both places.
+Two frames with these same valuations differ by the
+left Bessel group and the right integral stabilizer.
+The new frame commutes with the definite maximal
+compact group there. Hence the central translation
+at \(w\) used in \(R_N\) acts trivially on this
+coefficient, by equivariance of the zero term and
+unramifiedness of the determinant characters at \(N\).
+The factor \(1-z_w\) in \(R_N\) kills it, excluding
+this exception for a nonzero period.
+
+For the orbit assertion about frames, first multiply
+the pivots by local units to make equal the diagonal
+pivots of the upper-half strings. Their integral
+primitive columns then have the same Gram matrix.
+Over the residue field an isometry between them
+extends by splitting the nondegenerate part and
+choosing duals to the radical. For lifting modulo
+higher powers, solve the linear correction preserving
+the Gram matrix on these columns, then extend the
+correction to the full frame. The equation for its
+Hermitian part is solved using an integral trace-one
+element. The skew part extends the prescribed values
+on the primitive columns because they are a direct
+summand. This works over the unramified quadratic
+extension including at two, and at a split pair by
+extending the columns on one factor and the paired
+covectors on the other. Completing the resulting
+local isometries gives the required Bessel orbit.
+
+Thus \(D_j'\) can consist of one integral-stabilizer
+coset for each realized vector of deviations, with
+the representative supported at the twist places
+and their conjugates. The finite group of reduction
+at each such place has principal kernel pro-\(p\)
+for the rational prime \(p\) below it. On conjugating
+by a fixed representative, sufficiently high powers
+of \(p\) take this kernel into \(A_j\). Therefore the
+weights \(1/\mu\) have denominators supported on
+\(q=\prod_{w\mid\mathfrak q}Nw\).
+When \(\mathfrak q=1\), the cut has \(D_j'=A_j\),
+\(\mu=1\), and at most \(C_{\rm cut}=g^{fn_m^2}\)
+cosets. This follows from the order of the quotient
+by the marked reduction kernel in rank at most \(n_m\).
+
+\subsection{Pairing two consecutive arrows}
+
+Consider the two arrows out of \(Y_j\) for even \(j\).
+The first finite Hom space is taken to its adjoint
+with the first target form negated. Let \(T,T'\) be
+the two string maps. In the resulting sum of target
+spaces the frequency is \((T^*,T')\).
+Direct evaluation on the antidiagonal strings gives
+\(-TT^*+(T')^*T'=0\); both products are the shift
+by two positions with the same coefficient at each
+position, including the middle factors \(-N\).
+The adjoint in the first component preserves degree,
+since the forms pair opposite grades.
+The product of the two theta evaluations is the theta
+evaluation of their tensor under this scaled adjoint.
+The comparison constant in this identification is
+fixed by the vacuum. Averaging over the positive
+degree spaces gives the zero term on the combined
+space. On the first unipotent the Heisenberg character
+of \(T(u-1)\) cancels the character of the incoming
+period. On the middle unipotent the two frequencies
+are \(T^*u,T'u\), so their phases cancel by the
+displayed isotropy. The remaining degree-zero
+displacement has values in the isotropic line
+\(E(z+z'')\) of the two middle vectors. In fact the
+grade-one vector of the middle string maps to
+\(c_{\rm st}(z+z'')\), and the coefficient is the
+corresponding row of \(u-1\) on \(X_{j+1}\).
+This row is additive on the unipotent and is
+surjective, as seen by the Eichler transvection
+using that grade-one vector and any prescribed
+dual row on \(X_{j+1}\). Integration along it is
+exactly the further zero term removing that plane.
+At the last pair the middle string is empty.
+There the vector \(z/\pi_N\) becomes the additional
+unit vector of \(X_m\).
+
+For the character factor, write \(2u+1\) for the
+first string length, and \(\delta_i\) for the
+determinants on the three definite spaces of the pair.
+On the positive degree subspace in the combined
+Hom space the determinant is
+\((\delta_0\delta_2)^u\delta_1^{-p'}\), where \(p'\)
+is the number of positive-grade target vectors.
+The zero term contributes the inverse of its
+\(\upsilon\)-value. In the middle pairs \(p'=2u-1\)
+and removal of the plane contributes \(\upsilon(\delta_1)\).
+In the last pair \(p'=u=0\).
+These factors cancel the rank shifts \((u,-2u,u)\)
+between the original and definite characters after
+including the scaled-adjoint factor. The norm-one
+determinants carry no absolute-value factor. In finite
+coordinates the order of evaluation is translation
+by the frequency \(\alpha^{-1}(T^*,T')\), taking the
+two zero terms, and then applying the inverse tensor
+identification.
+
+On the definite spaces the resulting real functional is
+a linear functional on the composed definite lifts.
+For polynomial real data this follows by separating
+the two sets of variables and applying Schur
+orthogonality. The Cauchy decomposition for polynomials
+on rectangular matrices is multiplicity free. The
+part of the polynomial in the prescribed compact
+types is a linear combination of Schur matrix entries.
+Its integral gives the corresponding coefficient of
+the two Schur matrices of jets, in the order of the
+two arrows. At every finite tuple the compact
+integration is continuous in the real Fock vector.
+Polynomials are dense. For the passage to arbitrary
+real data, take the image of the dual of the fixed
+finite-dimensional definite coefficient space under
+evaluation on all finite tuples, columns and test
+vectors, for all \(\vartheta\). This image is closed for
+pointwise convergence, by evaluation at a finite set
+of coordinates separating the image. Thus one linear
+functional works simultaneously in these evaluations.
+The coefficient description extends to the evaluated
+real vector. It is independent of \(\vartheta\), since
+all the twists have the same real weight. At the
+last step compact averaging is an intertwiner for
+restriction along \(U(Y_m)\hookrightarrow U(X_m)\).
+The column rule of Section~\ref{sec:hermitian-spaces}
+interlaces the weights, so the intertwiner is a
+scalar times the specified branching map. The factor
+\(\prod_v v(\bar\pi_N)^{-q_v}\) is included in
+this restriction. The highest-vector coefficient identifies
+the analytic definite form with its Weyl-valued algebraic
+form: the compact orbit of the highest vector spans its
+irreducible representation, so these coefficients determine
+the whole value. Integrating with compact volume one
+therefore gives the finite class-sum pairing with the
+same restriction map.
+
+\subsection{The integral finite data}
+
+To evaluate the finite zero term on the original lattices,
+change the frame at \(N\). Put \(P=\{w:w\mid\pi_N\}\) and \(j_P=1_P\).
+Let \(\epsilon\in\widehat{\OO}_E^\times\) have
+\(\epsilon\bar\epsilon=-1\), possible by the norm
+surjectivity on local units. In the two last definite
+directions \(e,e'\) put
+\[
+ A_N=(\pi_N-1)j_P+(\bar\pi_N^{-1}-1)\bar j_P,\qquad
+ \rho_N=e+\bar\epsilon\,\bar j_P e',\qquad
+ \gamma_N=1+A_N\rho_N\rho_N^* .
+\]
+This is unitary because \(\rho_N^*\rho_N=1\) and
+\((1+A_N)(1+\bar A_N)=1\). In the two local factors
+its blocks are
+\[
+ \begin{pmatrix}\pi_N&(\pi_N-1)\epsilon\\0&1\end{pmatrix},
+ \qquad
+ \begin{pmatrix}\bar\pi_N^{-1}&0\\
+       (\bar\pi_N^{-1}-1)\bar\epsilon&1\end{pmatrix}.
+\]
+For column \(x=\gamma_N e_a\), set
+\(b_a=A_N\pi_N^{-1}(\epsilon j_P\mathbf1_{a=e'}
++\bar j_P\mathbf1_{a=e})\).
+Then \(x\) is integral outside the two displayed
+directions, \(\bar\pi_N x\) is integral, and the two
+remainders \(b_a-x_e/\pi_N\) and
+\(\bar\epsilon b_a-x_{e'}/\pi_N\) are integral.
+These are the integrality conditions in the
+two mixed coordinates \(e',u_jz\) of the old frame.
+Indeed the coefficient on \(e'\) is
+\(\bar\pi_N x_e\) and the coefficient on \(u_jz\)
+is \(x_z/u_j-x_e/\pi_N\).
+
+Let \(\delta\) be the quotient of the chosen
+idele of \(\bar\pi_g\) by its conjugate, so it equals
+one over \(N\). The scaling on the first flipped
+factor in this pair is \(s_0=\bar\epsilon\bar\alpha/\alpha\).
+Embed the above columns into the degree-zero
+space with that scale on the first factor and add
+\(s_0u_jb_a(z+z'')\). Since
+\(u_{j+2}=u_j/(a_f/\bar a_f)\), the second scaled
+middle coefficient is \(\bar\epsilon\delta b_a
+=\bar\epsilon b_a\).
+Thus the lifting matrix for the smaller lattice's
+translations is integral in both old lattices.
+In the final pair the new coordinate \(z/\pi_N\)
+has the diagonal factor \(\delta\) in its finite frame.
+The corresponding remainder is
+\(-(x_e+\epsilon x_{e'})/\pi_N\), integral by
+the same two congruences. This lifting matrix
+annihilates the stacked frequency under adjunction,
+since the frequency is zero on the definite
+middle block.
+
+In a mixed realization the finite zero term of a
+translated vacuum is zero unless its frequency
+in the integrated variables lies in the dual of
+the integral subgroup used for that average.
+The integral lifting matrix just constructed makes
+the zero term of the original vacuum fixed by
+translations in the transported smaller self-dual
+lattice. The corresponding invariant line is
+one-dimensional. Thus this term is a fixed scalar
+times its vacuum. The translation formula in the
+mixed realization gives the same scalar times a
+root of unity times the vacuum translated by the
+adjoint of the lifting matrix, with a zero factor
+when the dual-lattice condition fails. To see the
+integral shift, subtract an integral vector from
+the original translation to put it in the sum of
+the surviving coordinates and the isotropic
+integration variable. The adjoint then reads the
+surviving coordinates because it kills the
+isotropic variable. Changing the subtracted vector
+changes the residue by an integral vector and the
+phase by a root of unity. This also explains why
+the stacked frequency gives no additional shift
+on the definite coordinates.
+
+Away from \(N\) the frame \(\gamma_N\) is one and
+the \(b_a\) vanish. The adjoint preserves integrality
+after the factors \(\bar\pi_g,\pi_g\) on the two
+sides of the flipped space. At the new final
+coordinate it preserves the same conditions with
+the factor \(\delta\) just described. Returning by
+adjunction to the two arrows, the translations
+are therefore integral after multiplication by
+\(\pi_g\), at places away from \(qN\).
+For the vacuum transform of a finite isometry \(k\)
+the expansion over lattice translates is an average
+over \(\widehat{\OO}_E^d/
+(\widehat{\OO}_E^d\cap k^{-1}\widehat{\OO}_E^d)\)
+with phases of absolute value one, times the
+finite Weil multiplier of \(k\). This is obtained
+by projection to the transported invariant line
+by translations. The square of the multiplier's
+absolute value is the index of the averaging group,
+as follows by taking the norm of the vacuum projection.
+If \(b_k\) is a basis matrix for the intersection lattice,
+the multiplier of the average is \(\Delta_f(k)=\chi_f(\det b_k)\),
+with \(\chi_f\) as in Section~\ref{sec:theta-period}. The coefficient
+of the unnormalized sum is \(\Delta_f(k)/|\Delta_f(k)|^2\).
+At places over
+\(\ell\nmid q\) where \(k\) and \(k^{-1}\) are integral, take
+the local basis equal to the original one. Thus this factor
+and the averaging index are units at \(\ell\). The values
+of the lift characters on such unit determinants are also
+units since their finite unit parts are residue characters.
+For the fixed diagonal factor \(\delta\) the index
+divides \(g^{f d}\). Separate the fixed oscillator multiplier
+and vacuum evaluation from the determinant characters in
+the Weil action. The former give a scalar independent of
+the twist. Retain each determinant value arising from
+\(\vartheta\) among the finite tensor coefficients, including
+its value on \(\delta\). The weight-zero character with finite
+conductor factors through a finite quotient of the compact
+norm-one idele class group, and hence these values are roots
+of unity. Neither their absolute values under conjugation
+nor their finite integrality changes the estimate.
+For each moved datum of the original arrow the
+residue delta has a Fourier average of norm at
+most one in every conjugate. The part of its
+denominator prime to \(q\) divides \(C_{\rm cut}\).
+The evaluations of a pair add a divisor of
+\(C_{\rm cut}^{\,2}\), since the rank of the
+combined definite Hom space is at most \(2n_m^2\).
+
+The remaining expansion at \(N\) has a particularly
+simple form. At the conjugates of \(P\),
+\(\gamma_N\widehat{\OO}_E^2\) is obtained by adjoining
+\(\bar\pi_N^{-1}\widehat{\OO}_E(1,\bar\epsilon)\);
+the other directions are unchanged. The disjoint
+cosets give a sum indexed by \(y\) in the \(N\)-residue
+space of the middle definite group at each \(w\in P\).
+Under the inverse adjoint on the first arrow these
+are the simultaneous translates
+\[
+ -y/N\quad\text{in the first last column},\qquad
+ -\overline y/N\quad\text{in the second last row}.
+\]
+Before this expansion all the translations were
+integral over \(N\), and they introduce no
+additional \(y\)-dependent phase there. Projection
+to the \(N\)-vacuum on both sides keeps just \(y=0\).
+Applying the simultaneous sum to this projection
+therefore recovers the original pair datum.
+In particular the final translation tuples have entries
+integral after multiplication by \(\pi_g\) at each place
+away from \(qN\). Their coefficients satisfy the stronger
+condition at all rational primes away from \(q\), including
+\(N\).
+
+The successive cuts give a finite coefficient sum.
+In this sum use the normalized finite Heisenberg translates.
+The phases relating them to the translations in the theta
+product formula can also be included in their coefficients.
+Use the vacua scaled by \(\kappa_0^{n_j n_{j+1}}\) from
+Section~\ref{sec:theta-period} in each arrow. The corresponding
+inverse factors are included once in the fixed scalar \(C_f\)
+below.
+For \(\mathfrak q=1\) its absolute sum is at most
+\(C_{\rm cut}^{\,m}\) before the vacuum evaluation.
+The fixed denominators used in the latter evaluation
+are cleared by \(d_{\rm cut}=C_{\rm cut}^{\,2m}\).
+If \(A_\infty\) is obtained by applying the successive
+real cutoff integrals to the final compact averaging
+coefficient and \(C_f\) is the product of the fixed finite
+evaluation scalars, the original period equals
+\(A_\infty C_f\) times the period of this finite sum
+before clearing the denominators. Choose
+\(c_{\rm ss}=d_{\rm cut}/(A_\infty C_f)\) if that product
+is nonzero, and \(c_{\rm ss}=1\) with a zero datum when it
+is zero. Thus the normalization on the Poincaré input
+is nonzero and common to all the twists. The number of
+terms in the \(N\)-expansion of each pair is at most
+\(N^{fn_m}\). The resulting coefficient sum in the
+case \(\mathfrak q=1\), after every \(\sigma\), is at most
+\[
+ C_{\rm cut}^{\,3m}N^{fn_m m/2}\le \exp(x^{60}).
+\]
+The coefficients are integral at embeddings over
+all primes not dividing \(q\), including those over
+\(g\) and \(N\).
+
+Finally, the entire tensor sum is invariant under
+the source stabilizers at each \(X_j\) with the
+last group element fixed to one. Before the
+evaluation this follows by permuting \(T_j\) and
+preserving its orbit multiplicities. The finite
+evaluation intertwines the two actions by the
+compatibility of its adjoint with the definite
+block and the zero-term determinant calculation.
+This invariance belongs to the sum of tensors.
+In the resulting iterated integral we may sum
+over the finite classes of the \(X_j\) at the
+specified column levels. The level-volume factors
+cancel and the class stabilizers are trivial.
+Consequently the values are sums of compositions
+of the Schur matrices of jets, without new
+denominators from the classes. The coefficient
+operations, the simultaneous \(N\)-translation
+sum, and the branching map refer to the same
+Weyl lattices for every twist.
+For each \(\vartheta\), fix the finitely supported coefficient
+function \(\Psi\) above, using the same \(c_{\rm ss}\ne0\) for
+every allowed twist. Each arrow's bound holds for every supported
+tuple and for both class representatives at that arrow, so the
+product of the bounds can be taken before summing.
+Writing \(B_{\vartheta,\Psi}\) for the map given by these
+class sums and the final restriction, we obtain, for every
+column \(\phi\in C_N\),
+\begin{equation}\label{eq:seesaw-definite}
+        \Theta_\vartheta\mathsf P(c_{\rm ss}\phi)
+             =B_{\vartheta,\Psi}\phi,\qquad \phi\in C_N ,
+\end{equation}
+where \(\mathsf P\) denotes the original Poincar\'e map.
+Indeed each step gives equality in the pairing with the
+conjugate target test, by the transpose relation and the
+finite orbit sum. At the final step the definite class-sum
+pairing is nondegenerate, so equality of its pairings is
+equality of the two lifts in the stated finite coordinates.

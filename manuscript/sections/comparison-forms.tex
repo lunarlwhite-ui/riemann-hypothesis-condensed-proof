@@ -1,0 +1,1434 @@
+\subsection{The integral comparison forms}
+\label{sec:comparison-forms}
+
+Fix \(j\). Here an allowable twist \(\eta\) has weight zero and
+nontrivial tame residue character at every place of its support
+\(Q\). The support is disjoint from its conjugate and
+\(\operatorname{N}Q\) is prime to \(gN\). The trivial twist has
+empty support. Write
+\(\mathfrak m=\prod_{w\in S_g}\mathfrak p_w\),
+\(R=\OO_E/\mathfrak m^2\) and
+\(\mathfrak M_\eta=\mathfrak m^2\prod_{w\in Q}\mathfrak p_w\).
+All kernels below use the measures of
+Section~\ref{sec:hermitian-spaces}. In
+\(\mathcal K^{X,Y}_{a,b}[\Psi,P]\), the finite vector names
+\(\Psi\) on integral matrices modulo the indicated modulus and is
+the vacuum elsewhere. Its real vector is the Fock vector of
+\(P\). This is the vacuum in the defining kernel of the descent,
+before multiplication by the CM period scalars below. The class
+sum at level \(K\) is the quotient integral divided by \(\vol K\),
+as in Section~\ref{sec:hermitian-spaces}.
+
+Split the receiver \(I_{r+t}\) as \(V''\oplus V^\circ\), of
+ranks \(n''=r+9m+1\) and \(n^\circ=t-9m-1\). The coordinates
+of \(V''\) are the row coordinates, the \(3m\) padding
+coordinates, and \(I^\flat=I_{6m+1}\). In this order the padding
+is \(I_j^-\oplus I_{3m-j}\) when read in the signed space.
+Write \(J\) for the coordinate embedding of the \(r\) rows in
+\(V''\), and \(Z\) for their coordinate embedding in \(V^\circ\).
+The receiver's original inclusion is \((0,Z)^{\mathsf t}\).
+Let \(p_j=k+j-1\), \(h'=h_2-\lfloor(t+1)/2\rfloor\), and put
+\[
+  L^+=I_{3m-j}\oplus I^\flat\oplus I_{3m},\qquad
+  C=I_{3m},\qquad C^\pm=I_{2m}\oplus I_m^-.
+\]
+Thus \(C^\pm\) has signature \((2m,m)\).
+
+An index \(i\) consists of \(s_i\in\operatorname{Mat}_{3m,n''}(R)\),
+a class \(c_i^\flat\) of \(U(I^\flat)\) at principal level
+\(\mathfrak m^2\), and, at each \(v\in\Phi\), \(h'\) ordered
+lists of \(2m\) row indices of \(I^\flat\). At \(c_i^\flat\)
+choose a short rational basis of its lattice and put its basis
+vectors in the rows of a matrix \(D_i^\flat\). There is one
+table entry \(\zeta_{i,c}\) for each \(i\) and each class \(c\)
+of \(U(V^\circ)\) at principal level \(\mathfrak m^2\). Its value
+space is the negative Weyl representation of shape \(k^-\) on \(V^\circ\).
+Give the table space \(\mathcal T_j\) the sum of the Weyl
+products with one summand per entry. Its hook integer \(h_j\)
+is the Fischer product of the highest minor polynomial of that
+shape with itself, with the product over \(v\in\Phi\).
+
+Let \(Q_{i,\lambda}\) be the following coordinate polynomials
+in the \(L^+\)-variables. At \(v\) take \(k_a^+(v)\) determinants
+for each \(a<p_j\). Each is formed by stacking the \(2m\)
+vectors above the variable rows. For \(0\le b<2m\) use the
+positive row vector numbered \(a+b\) if \(a+b<p_j\), and the
+positive padding vector numbered \(b\) otherwise. Take an additional
+determinant for each of the \(h'\) ordered lists, using the
+specified \(2m\) rows of \(D_i^\flat\) above the variable rows.
+In both cases the columns are ordered by the fixed matching of
+the \(2m\) carrier coordinates and the \(n''\) variable
+coordinates with the \(p_j\) positive row coordinates and the
+coordinates of \(L^+\). Multiply these determinants over all
+places and lists. Separate the first \(p_j\) variable columns,
+and expand this polynomial in the positive Weyl coordinates
+\(\lambda\) of \(V''\), using \(x\mapsto P_x\) with Gram
+matrix as in Section~\ref{sec:denominators}. The coefficients
+of that expansion are \(Q_{i,\lambda}\). This defines them
+also for a list with repeated indices.
+
+Write \(\chi_\eta^{\rm glob}=\chi_g^j\eta\) temporarily for the weight-zero
+character used in the carrier, and put
+\[
+ a_j=\upsilon_1^{r_-},\qquad
+  b_\eta''=\mu_j^0\eta\,\upsilon_1^{\,j+(t+k-1)/2},
+ \qquad b^\circ=\upsilon_1^{m/2-j}.
+\]
+Here \(r_-\) is the number of negative signs of \(W_j\).
+The two receiver splitting characters multiply to
+\(b_\eta''b^\circ=\mu_j^0\eta\,\upsilon_1^{(r+t)/2}\).
+Let \(\chi_\eta\) be the product of the tame residue characters
+of \(\chi_\eta^{\rm glob}\), reduced from \(\mathfrak M_\eta\) to the
+square-free modulus. The primitive character on \(R\) used in
+the kernels is denoted \(\mathbf e_R\), and
+\(f_i(v)=\mathbf e_R(\operatorname{tr}(s_i v))\).
+On a matrix \(z\) from \(L^+\) to \(V''\) modulo
+\(\mathfrak M_\eta\), use the function
+\[
+ \Psi_i^+(z)
+   =1_{\{z_{\mathrm{off}\ C}\text{ is the prescribed inclusion}\}}
+       \sum_{A\in\mathrm{GL}_{3m}(R)}
+             f_i(\overline{z_C}A).
+\]
+The prescribed inclusion places \(I_{3m-j}\) and \(I^\flat\)
+in their own blocks, and the bar in \(\overline{z_C}\) denotes
+reduction to \(R\). For \(c'\in U(C)(\A_f)\), let
+\(\Xi_\eta(c')\) be the maximal-level class sum on \(U(I_m)\)
+of \(\mathcal K^{I_m,C}_{\chi_\eta^{\rm glob},1}[1,1]\) at \(c'\), with
+modulus one. The coordinates of the line multiplier are
+\begin{align}\label{eq:comparison-line-def}
+ Y_{\eta,i,\lambda}(h)
+  ={}& \mathcal K^{I_j^-,V''}_{\upsilon_1^j,b_\eta''}
+                     [1_{\mathrm{inc}},1](1,h) \notag\\[-2pt]
+  &{}\times
+   \sum_{[c']}\frac{\Xi_\eta(c')}{|\operatorname{Aut}(c')|}
+   \mathcal K^{L^+,V''}_{b_\eta'',b_\eta''}
+       [\Psi_i^+,Q_{i,\lambda}]\big((1,c_i^\flat,c'),h\big) .
+\end{align}
+The two displayed kernels have modulus \(\mathfrak M_\eta\).
+The class sum over \(c'\) is at maximal level. In the first
+kernel the prescribed columns are the \(I_j^-\) padding.
+
+Put \(w_i=(s_i,\pi_{\mathfrak m}1_{n''})^{\mathsf t}\), where
+the notation means the vertical stack, and let \(J_{\eta,i}\)
+be the inverse image in the standard compact subgroup of the
+matrices fixing the columns outside \(J\) modulo
+\(\mathfrak M_\eta\) with \(w_i\overline D=w_i\) over \(R\).
+The congruence on the lower rows implies \(D\equiv1\pmod{\mathfrak
+m}\). Write \(\gamma_i\) for the divided lattice constructed
+below, independently of \(\eta\).
+
+For \(h\) of level \(J_{\eta,i}\), a small class \(c\) and
+a Weyl vector \(v\), let \(\delta_{h,c,i}(v)\) be the point form
+characterized by
+\[
+ \langle \delta_{h,c,i}(v),H\rangle
+   =\langle v,H(\diag(h,c)\gamma_i A)\rangle_{\rm Weyl}
+\]
+for all receiving forms \(H\). Both products are linear in the
+second variable, and the product on forms is the class-sum product.
+Here \(A\) is the finite compact translation whose columns at
+\(S_g\) give the original inclusion \((0,Z)^{\mathsf t}\)
+and whose transpose at \(Q\) carries \(J\) to the original
+inclusion. Take a permutation at \(Q\) and the identity elsewhere.
+By the split oscillator formula for this translation, its residue
+function at \(Q\) is
+\(\prod_{w\in Q}\chi_{\eta,w}(\det(T_w|_J))\), where \(T_w|_J\)
+is the \(r\)-by-\(r\) block of the designated rows of \(T_w\).
+This defines the point form with the original tame level
+character and the prescribed class weights. Take the Cartan
+product of
+\(\overline{\beta Y_{\eta,i}(h)}\) and \(\zeta_{i,c}\) for its
+value, with the highest minor polynomial sent to the product
+of the two highest minor polynomials. The nonzero scalar
+\(\beta\) is common to all twists. Sum these point forms over
+\((i,c)\) and over \(h\) at level \(J_{\eta,i}\), multiplying the
+result by \(g^\Lambda\). This is \(B_\eta\zeta\), with
+\begin{equation}\label{eq:cartan-scale}
+ \Lambda=\sum_{v\in\Phi}\left(
+ 3m\sum_{a<r+9m+1} k^+_a(v) +
+ (t-9m-1)\sum_{a<t-9m-1} k^-_a(v) \right).
+\end{equation}
+The point forms include the residue determinant character.
+Its values on the relevant unit determinants are roots of unity.
+
+We construct the divided lattice and verify its residue condition.
+The calculation is local at a chosen split place. Write \(\pi\)
+for the local generator of \(\mathfrak m\), and write \(J\) and
+\(Z\) for the fixed coordinate embeddings of the rows in the two
+summands. In these coordinates the original ray condition uses
+the embedding \((0,Z)^{\mathsf T}\), written as a block column.
+Lift \(s_i\) to the valuation ring, and let the rows of \(D_0\)
+be a basis of the row lattice generated by \(s_i\) and \(\pi I\).
+Then \(U_0=\pi D_0^{-1}\) is integral. On the second summand put
+\(A_0=ZZ^{\mathsf T}+\pi(I-ZZ^{\mathsf T})\) and
+\(A_1=\pi ZZ^{\mathsf T}+I-ZZ^{\mathsf T}\).
+The two integral matrices
+\[
+ C_0=\begin{pmatrix}U_0&JZ^{\mathsf T}\\0&A_0\end{pmatrix},
+ \qquad
+ G_0=\begin{pmatrix}D_0&-D_0JZ^{\mathsf T}\\0&A_1\end{pmatrix}
+\]
+have product \(\pi I\). Take the component of \(\gamma_i\) at the
+chosen place to be \(C_0\), at its conjugate place the conjugate
+inverse transpose, and elsewhere the identity. This is unitary
+and \(\pi\gamma_i^{-1}\) at the chosen place reduces to \(G_0\).
+
+Let \(X=(X_+,X_-)^{\mathsf T}\) be a block column of residue matrices
+modulo \(\pi^2\). If \(G_0X=\pi(0,Z)^{\mathsf T}\), the lower
+equation gives \(X_-=ZT\) with \(T=Z^{\mathsf T}X_-\equiv I\pmod\pi\).
+The upper equation is \(D_0(X_+-JT)=0\). For \(Y=T^{-1}\),
+this is equivalent to
+\[
+ X_-Y=Z,\qquad
+ \begin{pmatrix}s_i\\\pi I\end{pmatrix}X_+Y
+      =\begin{pmatrix}s_i\\\pi I\end{pmatrix}J .
+\]
+Indeed the stacked rows and \(D_0\) generate the same row lattice,
+and the lower equation forces this unique \(Y\). Conversely any
+\(Y\equiv I\pmod\pi\) satisfying the two block conditions gives
+\(G_0X=\pi(0,Z)^{\mathsf T}\) on multiplying by \(Y^{-1}\).
+This proves the indicator identity. Also \(\pi D_0\bmod\pi^2\)
+has row space, after division by \(\pi\), contained in that of
+\(s_i\bmod\pi\). Thus its rank is at most \(3m\). Choose a basis
+of columns adapted to its kernel, and lift the basis change
+to the valuation ring. At most \(3m\) columns of \(\pi G_0\)
+from the first summand can survive in the resulting coordinates.
+
+\paragraph{The scale of the line multiplier.}
+Let \(s_v=\sum_{a<n''}k_a^+(v)\), the number of stacked
+determinants at \(v\). The adjacent differences of the row
+parameters telescope to
+\[
+ s_v+j+(t+k-1)/2=w_j(v),\qquad
+ s_v\le b_1+b_2+(m+1)h .
+\]
+Only the last rows of the unit-gap block and the rows after
+it contribute, so \(n''+2m-a\le31m\) whenever the shape has
+a column of height \(a\). Set
+\[
+ D_+=\sum_v\sum_{a<n''}(n''-a) k_a^+(v).
+\]
+The \(Q_{i,\lambda}\) are homogeneous of degree \(D_+\).
+There is a positive integer \(H_+\le D_+^{3D_+}\) for
+which all \(H_+Q_{i,\lambda}\) have coefficients in the
+ring generated by the entries of the short basis matrices.
+To see this, use the integral change of coordinates that
+replaces a minor of height \(a\) by the complementary minor
+of height \(n''-a\) in the reversed order. Jacobi's minor
+identity gives both this map and its integral inverse after
+extracting the determinant factor, and identifies the two
+Gram matrices by congruence. The inverse Gram matrix of the
+complementary Weyl representation is its integral Fischer matrix
+divided by its hook integer, as in the proof of
+Corollary~\ref{cor:original-level-gram}. Take \(H_+\) to be that
+integer. The Fischer norm of a product of minors of total
+degree \(D_+\) is bounded by \(\sqrt{D_+!}\), by symmetrizing
+the tensors of the exterior powers. This gives the stated
+bound for \(H_+\) and shows that it works for all the choices.
+
+If the entries of the short bases and the \(L^+\)-variables
+have modulus at most \(g^4\), the specialized coordinate
+vector satisfies, at every complex embedding,
+\begin{equation}\label{eq:comparison-line-poly-bound}
+ \|Q_i(z)\|_{\rm Weyl}^2\le
+       g^{279m\sum_v s_v}.
+\end{equation}
+For a factor of height \(a\) remove the prescribed upper
+rows in the positive block by column operations. The
+determinant in the remaining variables takes the form
+\(\det[X,Z]\), with \(a\) variable columns, and with the
+fixed columns of \(Z\) coming from the \(L^+\)-variables
+and the specified rows of the short basis. If \(Z\) has
+dependent columns, the determinant is zero. Otherwise
+project \(X\) orthogonally to their complement. The
+determinant becomes a single Weyl evaluation of height
+\(a\) whose squared norm is \(\det(Z^*Z)\). There are at
+most \(n''+2m-a\le31m\) fixed columns in these determinants
+using the actual column heights and \(n''=k+10m\).
+Hadamard's inequality bounds that norm by
+\(((n''+2m)g^8)^{31m}\le g^{279m}\). The Cartan product
+has norm at most the product of its input norms, since the
+highest-vector normalization is the orthogonal projection
+onto the highest-weight summand. Multiplication gives
+\eqref{eq:comparison-line-poly-bound}. The bound \(g^4\)
+on the conjugates of the short basis entries follows from
+the short-basis estimate for the definite lattices.
+
+For a kernel of two definite spaces of ranks \(a,b'\)
+and a homogeneous polynomial of degree \(D'\), use
+the scalar
+\[
+ s(a,b',D')=(g^2)^{2fab'}\,\kappa_0^{ab'}
+                    (g^2 d\,c_{\rm jet})^{D'} .
+\]
+It applies when \(qg^2\) belongs to the modulus, the residue
+values are integral away from \(q\), and the adelic arguments
+and the coefficients of the polynomial are integral above
+\(\ell\nmid q\) and at the specified embedding. Indeed,
+finite additive orthogonality writes the named vector as a
+combination of shifts of the vacuum. Multiplication by
+\((g^2)^{2fab'}\) makes the coefficients integral at \(\ell\)
+since the residue ring has size dividing \((qg^2)^{2f}\).
+At \(\ell\) the shifts lie in \((g^2)^{-1}\widehat{\OO}_E\).
+Integral isometries preserve these shifts and their finite
+Weil multipliers are units. The normalized vacuum
+\(\kappa_0^{ab'}\) and the integral jet estimate at scale
+\(g^2 d\,c_{\rm jet}\) of Section~\ref{sec:standard-theta-products}
+give the result, including the factor to the degree \(D'\).
+
+When \(q=1\), both ranks are at most \(40k\), \(D'\le g\),
+all conjugates of the residue values have modulus at most
+\(M\), and \(|\sigma P(z)|\le B\) for \(|\sigma z_i|\le
+g^4\), the conjugates of the scaled kernel have modulus at
+most \(e^{x_1} M B\). For the bound, the naming formula has
+sum of coefficient moduli at most the residue ring size
+to the power \(ab'\), times \(M\). Apply
+\eqref{eq:conjugate-vacuum-bound} to its translates and
+integrate the real polynomial in the Gaussian. At conjugate
+scale \(g^2 d\,c_{\rm jet}\) the squared radius for the
+Gaussian estimate with degree \(D'\) is
+\[
+ (g^4 d^2/\Omega)(2D'+2)R_0,\qquad R_0\ge0 .
+\]
+It is at most \(g^8 e^{2R_0}\). Homogeneity therefore
+bounds the polynomial there by \(B e^{D'R_0}\).
+The remaining Gaussian integral contributes
+\((2D'+2)^{fab'}\). Together with the naming and vacuum
+factors and \((g^2)^{2fab'}\), its logarithm is bounded by
+\[
+ O_d\bigl((N_1ab'+1)^2+fab'\log(g(2D'+2))\bigr)<x_1 .
+\]
+This argument applies to every linear functional of the
+coordinate polynomial. Using the unit ball of the Weyl
+dual in \eqref{eq:comparison-line-poly-bound} gives the
+same bound in the Weyl norm.
+
+The negative-padding kernel in \eqref{eq:comparison-line-def}
+is converted to a definite one by conjugation. For the
+standard spaces of ranks \(j,n''\), let \(\xi_-\) be the
+fixed phase in this conversion. The definite kernel has
+characters \(1,(b_\eta'')^{-1}\upsilon_1^{n''}\), and its
+indicator is the conjugate indicator with the matrix
+multiplied by the residue of a fixed finite integral idele
+\(v_-\) with \(v_-\overline{v_-}=-1\).
+Choose it once by surjectivity of the norm on units at the
+unramified nonsplit places and by using \((-1,1)\) at split
+pairs. With this convention the conjugate of the definite
+kernel is \(\xi_-\) times the negative-padding kernel.
+Changing the sign of the source Hermitian form conjugates
+the real Fock model. Multiplying the finite coordinates by
+\(v_-\) gives the same change in the finite Heisenberg
+pairing since its norm is \(-1\). The resulting phase is
+independent of both characters and the level.
+Take
+\begin{equation}\label{eq:comparison-beta}
+ \beta=M_g^2 H_+\,s(3m-j+6m+1+3m,n'',D_+)\,
+             s(m,3m,0)\,\overline{s(j,n'',0)}\,\xi_- .
+\end{equation}
+The two factors \(M_g\) clear the stabilizers in the two
+maximal-level sums in \eqref{eq:comparison-line-def}.
+
+To check the line gauge, use embedding \(\phi\circ\mathrm{conj}\)
+for the unconjugated kernels, where \(\mathrm{conj}\) denotes
+complex conjugation. Each finite argument admits a rational unitary
+left transport into the integral chart at every place
+over \(\ell\). The character factors at the first two
+scalar kernels have exponent zero on the transported
+arguments. In the last kernel let \(\delta_h\) be the
+transport on \(V''\) and \(\delta_L\) the block transport
+on \(L^+\). It acts on the determinant polynomials by
+\(X\mapsto\delta_h^{-\mathsf t}X\delta_L^{\mathsf t}\).
+Transport the short rows by
+\(D_i^\flat\mapsto D_i^\flat\delta_\flat^{\mathsf t}\).
+These rows are integral in the chart because the original
+rows belong to the lattice represented by \(c_i^\flat\).
+Stacking the transformed upper rows with the transformed
+variable rows gives the factor
+\[
+       \prod_v\det(\delta_h^{-1}\delta_L)_v^{s_v}.
+\]
+The finite change of arguments in the Weil kernel gives
+the opposite exponent, since \(b_\eta''\) has weight
+\(-s_v\). Expanding in the first columns, the remaining
+change of coordinates is the Schur action at
+\(\delta_h^{-1}\). After conjugation this is precisely the
+transport in the Weyl gauge. Thus each coordinate of the
+line value in that gauge is a sum of the three scaled
+integral kernels just considered. This proves
+\begin{equation}\label{eq:comparison-line-integrality}
+ \big\|\overline{\beta Y_{\eta,i}(h)}\big\|_{\phi,h}\le1
+                \quad(\ell\nmid \operatorname{N}Q),
+\end{equation}
+where \(\|\cdot\|_{\phi,h}\) is the maximum norm of the Weyl
+coordinates in the integral chart at \(h\).
+
+At \(\eta=1\) all the pertinent ranks are at most \(40k\).
+The phase in \(\beta\) cancels under the conversion of the
+negative-padding kernel, before any embedding is applied.
+The logarithmic cost of the finite character sum in
+\(\Psi_i^+\), of the two class counts and of \(M_g^2\) is
+bounded by a polynomial in \(x\), in addition to the
+three kernel bounds \(e^{x_1}\). Indeed the sum in
+\(\Psi_i^+\) has at most \(|R|^{9m^2}\) terms, including
+under conjugation, and both class counts are bounded by
+\(\exp(x^{29}(1+\log g^2))\) by counting short bases and
+then their reductions. The scalar \(H_+\) and the bound
+\eqref{eq:comparison-line-poly-bound} have logarithmic
+cost \(O(fmb\log b)\). Since
+\[
+ fmb\log b+x_1+x^{O(1)}=o(rB_0),
+\]
+the squared Weyl norm of every conjugate of the line value
+in \eqref{eq:comparison-line-integrality} is at most
+\(\exp(rB_0)\).
+
+\paragraph{The integral table map.}
+Lift the basis change for the positive columns of \(G_0\)
+to an integral invertible matrix. Off the exceptional
+\(3m\) columns, those columns of \(G_0\) are divisible by
+\(\pi\). Thus \(\gamma_i^{-1}\) on the first block has
+integral columns there, and multiplying the remaining
+ones by \(g\) makes them integral as well. Each minor in
+the positive Weyl lattice uses at most \(3m\) corrected
+columns. On the second block use the inverse transpose
+in the contragredient weight. That operation conjugates
+the finite embedding, and multiplying its \(n^\circ\)
+columns by \(g\) clears its inverse denominators. In
+Schur coordinates this gives
+\begin{equation}\label{eq:comparison-cartan-gauge}
+ \|\operatorname{Cartan}(y,\zeta)\|_{\phi,\diag(h,c)\gamma_i}
+ \le |g|_\ell^{-\Lambda}
+       \|y\|_{\phi,h}\,\|\overline\zeta\|_{\phi\circ\mathrm{conj},c}.
+\end{equation} The two exponents in
+\eqref{eq:cartan-scale} count the maximum number of
+corrected columns in all the minors. The determinant
+exponent of the mixed weight is the one used in
+contragredient duality, so gives no further denominator.
+The compact translation in the point form preserves the
+gauge, and its tame scalar has absolute value one at
+\(\phi\). Finally \(J_{\eta,i}\) is contained in the
+principal marked level. Its class stabilizers are trivial
+by reduction at the marked places and the trace argument
+of Section~\ref{sec:hermitian-spaces}. Combining
+\eqref{eq:comparison-line-integrality} and
+\eqref{eq:comparison-cartan-gauge} proves the integral
+property for every table satisfying the conjugate
+integrality test of Corollary~\ref{cor:original-level-gram}.
+
+At \(\eta=1\) the squared conjugate Weyl norms of the scaled
+line values are bounded by \(\exp(rB_0)\). The Cartan product
+has operator norm at most one with the highest-vector
+normalization. The remaining factors in the squared norm of
+the sum are bounded by the squares of the numbers of terms,
+the class count in the receiving group, \(g^{2\Lambda}\), and
+the hook integer. To bound these, all the levels contain
+principal level dividing \(\mathfrak m^2\) at the chosen
+places. The class count is bounded as in
+Section~\ref{sec:short-comparison} by counting the short bases
+of the integral lattices and their reductions modulo \(\mathfrak m^2\).
+The table indices add choices of integral frames and matrices over
+\(\OO_E/\mathfrak m^2\), so their logarithmic count is bounded
+by a fixed power of \(x\). The negative weights are bounded by
+\(h\), which also makes the logarithm of the hook integer
+polynomial in \(x\). The positive shape contributes at most
+\(O(fmb)\) to \(\Lambda\), up to a fixed power of \(x\): its
+only potentially larger difference of row parameters is at
+the change from the long block of \(k-1\) rows to the remaining
+\(m\) rows, and this difference is \(O(b)\).
+Thus the logarithmic cost beyond the line values is
+\(O(fmb\log g)+O(x^C)\) for a fixed \(C\).
+It is at most \(rB_0\), since \(r/k\) tends to one,
+\(a\ge xb\), \(m^2\le4x\), and \(\log g=O(\log b)\).
+This gives \eqref{eq:comparison-arch-table}.
+
+\paragraph{The finite matching.}
+Put \(U'=W_j\oplus I_j^-\oplus I_{3m-j}\oplus I^\flat\)
+with its signed form and let
+\[
+ b_{\rm car}=\mu^\flat
+       \upsilon_1^{\,m+j+(t+k-1)/2-jh}.
+\]
+On \(U(C^\pm)\) take the lift of \(1\) from \(U(I_m^-)\)
+at modulus one with characters \(\upsilon_1^m,1\) and
+polynomial \(\prod_v\det(X_{--,v})^{2m}\) on the two
+negative blocks. Denote this fixed form by \(\mathcal F\).
+Define
+\begin{equation}\label{eq:comparison-natural-def}
+ F_i^\natural(g')=
+ \int_{[U(C^\pm)]}\mathcal F(x)\,
+ \mathcal K^{C^\pm,U'}_{\upsilon_1^m,b_{\rm car}}
+       [f_i,P_i^\natural]\bigl(x,(g',1,c_i^\flat)\bigr)\,dx .
+\end{equation}
+The modulus is \(\mathfrak m^2\). In \(P_i^\natural\)
+the negative determinant uses the \(j\) negative padding
+rows first, then the \(m-j\) negative rows of \(W_j\) in
+increasing index order, and the negative \(m\) columns of
+\(C^\pm\). Its exponent at
+\(v\) is \(s_v+n''+m\). Use one positive determinant
+\(\det(E'X_+)\) per stacked determinant, where \(E'\)
+is its matrix of \(2m\) prescribed rows and \(X_+\)
+is the positive-positive variable block. The factors
+from the ordered lists use the rows of \(D_i^\flat\)
+in its own block. This is the polynomial on the right
+of the determinant matching in
+Proposition~\ref{thm:comparison-theta-exchange}, with the
+\(I_{3m}\) rows omitted.
+
+Let \(K_{\eta,i}(g')\) be the \(J_{\eta,i}\)-class sum of
+\(\mathcal K^{W_j,V''}_{a_j,b_\eta''}\) with
+polynomial of the positive Weyl vector \(Y_{\eta,i}(h)\).
+Its residue function on \(T\) is
+\begin{equation}\label{eq:comparison-column-datum}
+ 1_{\{w_i\overline T=w_iJ\}}\,
+       \chi_\eta\bigl(\det(T|_{J\times\{1,\ldots,r\}})\bigr).
+\end{equation}
+The bar again means reduction to \(R\), and the character
+is extended by zero on nonunits.
+
+\begin{lemma}
+There are scalars \(\kappa_\eta\) and \(C_j\)\label{lem:comparison-classwise-match}
+such that
+\begin{equation}\label{eq:comparison-classwise-match}
+ F_i^\natural(g')=\kappa_\eta K_{\eta,i}(g'),
+ \qquad |\kappa_\eta|^2\Gamma_j(\eta)=C_j .
+\end{equation}
+The same scalar is used for every \(i,g'\), and \(C_j\)
+is independent of \(\eta\).
+\end{lemma}
+
+\begin{proof}
+Put \(\alpha=b_\eta''\upsilon_1^m=\chi_\eta^{\rm glob} b_{\rm car}\).
+For the first exchange the small space is \(C^\pm\)
+of rank \(3m\), the large signed space is \(C\oplus U'\)
+of rank \(3m+n''\), and the definite receiver has rank
+\(n''=3m+2d_0\), with \(d_0=(k+7m)/2\).
+Both signed spaces have \(m\) negative coordinates.
+The \(v\)-weight of \(\alpha\) is \(m-s_v\), and the
+large rank is at least \(2m+2\). Use the \(s_v\) stacked
+determinants of \(i\) and \(b_\eta''\) as the second
+splitting character in the exchange. It gives a scalar
+\(c_0(\eta)\) whose squared modulus is a fixed constant
+divided by
+\[
+ \Pi_{S_g\cup Q}\bigl(\alpha^{-1}\upsilon_1^{\,3m+d_0},d_0\bigr)
+\]
+as in \eqref{eq:exchange-normalized-values}.
+The character in this product is
+\(\alpha^{-1}\upsilon_1^{3m+d_0}=(\nu_{j,0}\eta)^{-1}\),
+with \(\nu_{j,0}\) the first character of the table in
+Section~\ref{sec:rank-one-height}.
+
+We record the other two exchanges specifying \(\mathcal F\).
+At equal definite rank \(m\), use the exchange with small
+rank zero, \(d=m/2\), character \((\chi_\eta^{\rm glob})^{-1}\) and
+empty determinant data. It gives a scalar \(c_-(\eta)\)
+turning the corresponding maximal-level sum of the
+determinant kernel into \(1\), after division by the mass
+of the rank-zero group. Its squared modulus has denominator
+\(\Pi_{S_g\cup Q}(\chi_\eta^{\rm glob}\upsilon_1^{m/2},m/2)\).
+Changing the sign of its source and conjugating gives the
+negative-block factor in \(\mathcal F\).
+In the exchange for the other factor use small signed
+space \(I_m^-\), large signed space \(I_m\oplus C^\pm\),
+and definite receiver \(C\) of rank \(3m=m+2m\).
+The splitting character on the large space is
+\(\chi_\eta^{\rm glob}\upsilon_1^m\), of weight \(m\), with zero
+stacked determinants. The matched negative determinant
+has exponent \(4m-2m=2m\). The squared modulus of
+the scalar \(c_+(\eta)\) has denominator
+\(\Pi_{S_g\cup Q}((\chi_\eta^{\rm glob})^{-1}\upsilon_1^m,m)\).
+Sum the first factor at maximal level in rank \(m\)
+and multiply the two matched factors by the product
+formula for the Weil kernel. This gives
+\begin{equation}\label{eq:comparison-carrier-average}
+  c_{\rm car}(\eta)\sum_{[c']}
+  \frac{\Xi_\eta(c')}{|\operatorname{Aut}(c')|}
+  \mathcal K^{C^\pm,C}_{\upsilon_1^m,\chi_\eta^{\rm glob}}
+                       [\chi_\eta\circ\det,1](x,c')
+       =\mathcal F(x).
+\end{equation}
+Here the modulus on the left is \(\mathfrak M_\eta\).
+If \(\xi_C\) is the fixed phase for negating the
+rank-\(m\) source and \(v_-\) is the finite integral
+idele used in that change, then
+\[
+ c_{\rm car}(\eta)=
+  c_+(\eta)\overline{c_-(\eta)}\,\xi_C/
+                      \chi_\eta(v_-)^m .
+\]
+In the two column blocks the determinant datum is in
+the rank-\(3m\) block and the other finite datum is the
+vacuum. Integration in the rank-\(m\) block uses the
+same class weights on both sides. Thus no volume of
+an \(\eta\)-level enters \(|c_{\rm car}(\eta)|\).
+
+For the classwise comparison, let \(A'\) range over
+\(\mathrm{GL}_{3m}(R)\). In the first exchange use the
+residue functions
+\begin{align*}
+ \Phi_i(M',M'')&=
+       \chi_\eta(\det M'')
+             \sum_{A'} f_i(\overline{(M'')^{-1}M'}A'),\\
+ \Psi_i(N_C,N_U)&=
+       \chi_\eta(\det N_C)\sum_{A'} f_i(\overline{N_U}A').
+\end{align*}
+These functions are zero when the respective determinant
+is a nonunit. For the complementary rows and columns of
+an invertible matrix \(D\) and its inverse, the square
+blocks satisfy \(\det M''\det D=\det N_C\) in the fixed
+block ordering. Their orthogonality gives
+\((M'')^{-1}M'=-N_U N_C^{-1}\). Reindex \(A'\) by the
+reduction of \(-N_C^{-1}\) to obtain the partner
+identity with character \(\chi_\eta^{-1}\). Each unit
+square block gives the required full-rank support.
+
+On the integral side the product of the \(C\)-kernel
+with the \(U'\)-kernel is the kernel on \(C\oplus U'\).
+For each \(A'\), lift it to the marked compact of the
+carrier group and translate \(x\) by that lift. More explicitly,
+with \(\Psi_{i,0}(N)=\chi_\eta(\det N_C)f_i(\overline{N_U})\),
+\[
+ \Psi_i(N)=\sum_{A'}\chi_\eta(\det\widetilde A')^{-1}
+                   \Psi_{i,0}(N\widetilde A').
+\]
+The determinant factor from the change of variables cancels
+the coefficient of each translate. Each integral after
+the sum over \(c'\)
+in \eqref{eq:comparison-carrier-average} is therefore
+the same. The averaging gives \(|\mathrm{GL}_{3m}(R)|\).
+The full-rank support of the determinant datum gives
+rapid decay on the carrier group, so the integral and
+finite class sums can be interchanged.
+
+On the class-sum side write \(D\) for the second square
+residue block of size \(n''\). The function
+\(F(M')=\sum_{A'} f_i(\overline{M'}A')\) is unchanged
+by left multiplication by a matrix in the residue subgroup
+of \(J_{\eta,i}\), since \(s_i\overline D=s_i\) there.
+The maximal-level sum for
+\(\chi_\eta(\det D)F(D^{-1}M')\) is therefore the
+\(J_{\eta,i}\)-class sum for
+\(1_{J_{\eta,i}}(D)\chi_\eta(\det D)F(M')\).
+Indeed the translates indexed by the cosets of the
+residue subgroup partition the unit square blocks,
+and each translates back by the finite compact action.
+Dividing the quotient integral by the volume of the
+subgroup multiplies the maximal-level class sum by the
+number of these cosets. The real compact action fixes
+the stacked determinant vector on the right by the
+weight identity for \(\alpha\).
+
+The columns of \(D\) off \(J\) are those of the
+identity, and the columns in \(J\) give
+\eqref{eq:comparison-column-datum}. Expanding the
+positive determinant product in its first \(p_j\) columns
+gives the coefficients \(Q_{i,\lambda}\).
+The negative padding has polynomial \(1\).
+The remaining datum is \(\Psi_i^+\), whose \(C\)-column
+average is \(F\) and whose other columns are the
+prescribed inclusions. Multiplication of the kernels on
+these three blocks and summation over \(c'\) give
+\(K_{\eta,i}\). The positive padded and flat rows of
+the integral give the factors \(\det(E'X_+)\) of
+\(P_i^\natural\), while the negative exponent there is
+\(s_v+\dim(C\oplus U')-2m=s_v+n''+m\).
+
+It follows that the scalar in
+\eqref{eq:comparison-classwise-match} is
+\(\kappa_\eta=c_0(\eta)c_{\rm car}(\eta)/
+|\mathrm{GL}_{3m}(R)|\).
+The three Hecke products are precisely those defining
+\(\Gamma_j(\eta)\), including the sign \(-1\) for the
+pair with \(d=m/2\). The two initial class sums use
+maximal level and the group order in the denominator
+of \(\kappa_\eta\) is independent of \(Q\).
+\end{proof}
+
+Define the small table theta function by
+\[
+ \theta_i^\circ(\zeta)(g')=
+  \sum_c \overline{
+   \mathcal K^{W_j,V^\circ}_{a_j,b^\circ}
+         [1_{\{T=Z\}},P^-_{\overline{\zeta_{i,c}}}](g',c)} .
+\]
+Its modulus is \(\mathfrak m^2\) and \(P^-_\xi\) is the
+negative Weyl polynomial in the prescribed oscillator
+variables. Small-class stabilizers are trivial. Let
+\(\mathcal E\) be the kernel of the reduction from
+\(\mathrm{GL}_r(R)\) to \(\mathrm{GL}_r(\OO_E/\mathfrak m)\),
+and let \(\Delta_i\) be the determinant idele of
+\(\gamma_i\) on the selected places and one elsewhere.
+The finite Weil scalar of the divided lattice is
+\[
+ \beta_i=\frac{(a_j)_{\rm bc}(\Delta_i)
+                    \upsilon(\Delta_i)^{-r}}
+                   {|\Delta_i|_{\A_f}^{r/2}} .
+\]
+This is the determinant character and the \(r\)-column
+measure factor in the finite polarization. In particular
+it is nonzero and independent of \(\eta\). The adjunction
+reads
+\begin{equation}\label{eq:comparison-adjunction}
+ \overline{\kappa_\eta}\langle F,u_\eta^* B_\eta\zeta\rangle
+   =\sum_i a_i\int_{[U(W_j)]}
+       \overline{F(g')F_i^\natural(g')}\,
+       \theta_i^\circ(\zeta)(g')\,dg'.
+\end{equation}
+Here \(a_i=|\mathcal E|g^\Lambda\overline{\beta\beta_i}\).
+To obtain the adjunction, first evaluate the theta integral of
+one point form by unfolding at its defining class. The finite
+translation by \(\gamma_i\) contributes its Weil multiplier. At
+the chosen places its support condition is the equation for
+\(G_0X\) above. On each term of the indicator sum change
+variables by a lift of \(Y\) on the rank-\(r\) group. The determinant
+character at the chosen places is unchanged since \(Y\equiv I\)
+modulo \(\mathfrak m\); at the twist places the lift is the identity.
+The polynomial of the Cartan product is the product of the positive
+and negative polynomials on the two blocks. Thus each term carries
+one large-block kernel and one small-block kernel at the same
+translated argument. Summing the point forms over \(h'\) replaces
+the large-block kernel by the coset kernel with line multiplier.
+In the pairing with \(F\), right translation by each lift of \(Y\)
+preserves the measure and fixes \(F\). Every term therefore gives
+the same integral. Multiplication by \(\overline{\kappa_\eta}\)
+substitutes \(\overline{F_i^\natural}\) for the conjugate coset
+kernel, and the sum over the other class index yields
+\(\theta_i^\circ(\zeta)\). This proves
+\eqref{eq:comparison-adjunction} from the coset kernel comparison.
+
+\paragraph{Reproduction and separation.}
+Let \(\theta_\eta\) denote full descent. For \(s=(s_w)_{w\in S_g}\) write
+\(\xi(s)=\prod_{w\in S_g}\chi_{\eta,w}(\det s_w)\).
+The receiving action is translation by the lifted blocks
+\(\diag(s_w,1)\) times \(\xi(s)\).
+Simultaneous translation by lifts of \(s_w\) on the source fixes the
+inclusion datum in the split matrix model. Before kernel conjugation
+the Weil determinant supplies the inverse character, with the twist
+places unaffected. Hence \(\theta_\eta(e_0H)=e_0\theta_\eta(H)\);
+on this summand full descent is \(u_\eta^*\), and by unitary
+adjunction \(Z_\eta\subset\im e_0\).
+We first specify the finite reproduction argument used on
+both indefinite groups. Let \(S,T\) be the two spaces in the
+kernel, with \(T\) definite, \(\dim T>2\dim S\), and use
+unramified splitting characters and the finite vector
+\(1_{\{X=e\}}\) modulo \(\mathfrak m^2\) for a coordinate
+embedding \(e\colon S\to T\). Suppose that a nonzero holomorphic
+Fock vector \(v_0\) has the normalized real matrix coefficient
+\(M_{\mathbf u}\) on \(U(S)\), and that this coefficient is
+integrable. At each definite class \(c\) of principal level
+\(\mathfrak m^2\), take finitely many polynomials whose
+Fock vectors span the real compact orbit of \(v_0\) on the
+second group. Then at every \(x\) the functional
+\begin{equation}\label{eq:comparison-reproducing}
+ \psi\longmapsto
+        \int_{U(S)(F_\infty)}\psi(xh)M_{\mathbf u}(h)\,dh
+\end{equation}
+is a linear combination of the pairings with the
+corresponding theta kernels. Here \(\psi\) ranges over
+rapidly decreasing forms of principal level \(\mathfrak m^2\).
+
+Reduction to definite class representatives and compact real translates
+shows that the common kernel of the finitely many pairings is killed
+by the entire lift: the compact finite factor fixes the vector and
+unramified characters. In the split norm calculation the inclusion
+test forces \(eD=e\bmod\mathfrak m^2\), hence \(D=1\) in the residue
+ring; its positive mass is that of the fiber of \(e\). At other finite
+places use the vacuum. The mixed norm formula of
+Corollary~\ref{lem:comparison-rallis-real-convolution} then gives
+\(\int M_{\mathbf u}(h)\langle\psi',R(h)\psi\rangle\,dh=0\)
+for every rapid \(\psi'\) if the lift vanishes: the mixed test removes
+all finite translations outside the compact groups. Since
+\(M_{\mathbf u}\) is integrable and the rapid functions are bounded,
+the convolution vanishes as a distribution and, by continuity,
+pointwise. Thus \eqref{eq:comparison-reproducing} factors through
+the finite joint pairing map.
+
+Apply this to \(S=W_j,T=V^\circ\) with the negative
+highest minor vector, whose compact translates lie in the
+negative Weyl representation. This is the actual small-table
+function. Here \(n^\circ>2r\). Apply it also to
+\(S=C^\pm,T=I^\flat\), with the product of the
+\(2m\)-column positive highest determinants, \(h'\) at
+each place. Since \(6m+1>2(3m)\), reproduction holds at
+this rank. The real compact translates of its polynomial
+are spanned by the determinants of the specified rows of
+\(D_i^\flat\). For each class, expand each translated row
+as a linear combination of the rows of that invertible
+short basis. Multilinearity of the determinant and
+expansion of the product give exactly the ordered lists
+in the definition of \(i\). The real coefficient in this
+application is \(M_{\boldsymbol\varsigma}\), where
+\(\boldsymbol\varsigma\) has value \(-h'\) on the positive
+\(2m\) rows and \(6m+1\) on the negative rows. All stated
+weights include the vacuum shifts.
+
+Write \(F_{\mathrm{hol}}=\overline F\). By Lemma~\ref{lem:comparison-rallis-injective}
+the good adjoint \(u_1^*\) is onto. Any \(F\) is therefore
+the full descent of an \(H\in Z_1\), by the marked
+equivariance just proved. The joint highest polynomial
+in that descent gives \(F_{\mathrm{hol}}\) holomorphic of lowest compact
+weight \(\mathbf k\) for the negative of the row parameter.
+Write \(\mathbf w\) for the weight of the unconjugated
+small kernel. Its value at a row of sign \(s\)
+and index \(o\) in that sign is
+\[
+ j-m/2+n^\circ 1_{\{s=-1\}}
+       +1_{\{s=-1\}}\sum_{o<a<n^\circ}k^-_a(v).
+\]
+Use the order \(-1-o\) on the positive rows and \(o\)
+on the negative rows. The positive kernel in \(K_{1,i}\)
+has the weight
+\[
+ s_v+n''1_{\{s=-1\}}
+     -1_{\{s=1\}}\sum_{o<a<n''}k^+_a(v).
+\]
+Indeed each minor of size \(a\) uses this row exactly when
+\(a>o\), and the vacuum gives the first two terms. The
+same counts in the joint harmonic on \(V\) use the sum
+of these two vacuum shifts and both lists of minors.
+Thus \(\mathbf k=\mathbf w+\operatorname{wt}(F_i^\natural)\).
+The sums have the required compact dominance in the indicated
+order. The bound on the row parameters gives
+\(|\mathbf k|\le 2b+r\le5b\) after the shift by the
+half-sums of roots.
+
+For the opposite-sign gap, put \(a_-=m-j\). If \(a_->0\),
+the row parameter at \(p_j-1\) plus \(w_j(v)\) is at
+least \(h_2\), and the row parameter at \(p_j\) plus
+\(w_j(v)\) is at most \(-h_2\). In the negative diagram
+the column of height \(a_-\) clips the first of these
+parameters at \(-w_j(v)-\lfloor t/2\rfloor\), then
+subtracts the second parameter and one. It therefore
+has multiplicity at least \(h_2-\lfloor t/2\rfloor-1\).
+Every negative row lies in each such column. Hence
+the difference between any negative and positive weight
+in \(\mathbf w\) is at least \(h_2-t\). Adding the
+positive-kernel weight preserves this lower bound.
+Here \(h_2-t\ge300\nu\) with \(\nu=2ft^3\).
+When \(a_-=0\), there are no opposite-sign pairs.
+The theta kernels have moderate growth. The products
+\(F F_i^\natural\) are rapid and have principal level
+\(\mathfrak m^2\), by \eqref{eq:comparison-classwise-match}
+at the trivial twist.
+
+For either of these weights \(M_{\mathbf u}\) is its
+holomorphic principal-minor coefficient, normalized
+at \(1\). Put \(I_{\mathbf k}=\int |M_{\mathbf k}|^2>0\).
+The bound used in the circle argument is
+\begin{equation}\label{eq:carrier-moment-bound}
+ \int \|h\|^{6\nu}|M_{\mathbf w}(h)|\,dh
+       \le (5b)^{7\nu} I_{\mathbf k},
+\end{equation}
+where \(\|h\|\) is the maximum archimedean operator norm.
+At each real rank-\(n\) place put \(e=|\det h_{PP}|=|\det h_{NN}|\)
+for the sign blocks \(P,N\), by Jacobi's identity and \(h^{-1}=Jh^*J\).
+Sign unitarity bounds the off-diagonal blocks by the diagonal blocks
+and all diagonal-block singular values below by one. Hence
+\(\|h\|\le2e\), and exterior powers bound single-block principal
+minors by \(e\); complementary minors give the same bound on all
+of \(P\) and any subset of \(N\). Subtracting the maximum positive-block
+weight changes \(M_{\mathbf u,v}\) by a unit-modulus determinant.
+The positive-block weights are now \(\le0\), the negative-block
+weights \(\ge c\) for gap \(c\). Shift the former by \(L_0\) above
+the latter. In the principal-minor formula the denominator has modulus
+\(e^{L_0}\). Of the threshold minors in the numerator the first \(c\)
+are full determinants of modulus one, and the remaining at most
+\(L_0-c\) are bounded by \(e\). Thus \(|M_{\mathbf u,v}|\le e^{-c}\).
+At definite places use \(\|h\|=e=1\).
+
+Put \(I_v=\int|M_{\mathbf k,v}|^2\). Near \(1\) a principal minor has
+absolute log modulus at most \(2n\|h-1\|\) for \(\|h-1\|\le1/2\).
+With shift \(2\sum|k_i|\) there are at most \(20(n+1)b+2\) factors
+since \(|k_i|\le5b\). Hence \(|M_{\mathbf k,v}|\ge1/2\) on the
+identity ball of radius \((200(n+10b+2)^5)^{-1}\).
+A Euclidean matrix net in \(2n^2\) coordinates and
+\(\|h^{-1}\|=\|h\|\) cover the norm ball \(R_0\ge1\) by at most
+\((2000(n+10b+2)^6R_0^2)^{2n^2}\) translates of this ball, each
+of volume at most \(4I_v\). In dyadic shells use decay exponent
+\(10n^3\) at each place and \(6\nu\) extra at a maximal-norm place,
+permitted by the \(300\nu\) gap. Since \(I_{\mathbf k}=\prod I_v\),
+the excess log factor is at most
+\[
+ 6\nu\log2+ f\{O(n^3)+2n^2\log(2000(n+10b+2)^6)\}
+ \le7\nu\log(5b).
+\]
+The last bound holds for \(n=r\) and for the carrier rank \(3m\)
+below since \(t=5r,\ \nu=2ft^3\).
+
+\paragraph{Approximation by the carrier kernels.}
+Suppose \(G\ne0\) is holomorphic, rapid, fixed by principal level
+\((\tau_0)\) with \(\tau_0\) purely imaginary and
+\(0<\Im(\tau_0)_v\le L\), \(L\ge1\). If its weights have absolute
+value \(\le B\), \(B\ge2\), and opposite-sign gap at least one, a
+point with \(|G(x)|>\sup|G|/2\) has first minimum at least
+\((BL)^{-1/2}\). Otherwise the short vector \(v\) is isotropic
+by the norm of its integral Hermitian square. Along
+\(U_v(z)=1-(\tau_0)_v(z-\mathrm i)v_vv_v^*J_v\) the holomorphic
+evaluation is periodic of period one by the rational unipotent and
+the level, and at \(\mathrm i\) equals \(G(x)\). Write
+\(a_v=\Im(\tau_0)_v\|v_v\|^2>0\), so \(\sum a_v<1/B\).
+The leading minors of \(U_v(z)^*J_vU_v(z)\) give squared diagonal
+ratios \(p_{i+1}/p_i\), with
+\(p_i=1-2\Re((\tau_0)_v(z-\mathrm i))\sum_{l<i}s_l|(v_v)_l|^2>0\).
+Their logarithms sum to zero and on the positive block to
+\(S=\log(1+(\Im z-1)a_v)\). For \(\Im z\ge1\) the positive-block logs
+are nonnegative and the others nonpositive, so their weighted sum is
+\(\le-S\) by the gap. Below height one the signs reverse and the
+bound is \(-2BS\). Thus the triangular character has modulus at most
+\(e^{2Ba_v}/\sqrt{1+a_v\Im z}\). The periodic evaluation descends
+to a holomorphic function of \(e^{2\pi i z}\), vanishing at zero
+and bounded by \(e^2\sup|G|\). Schwarz's lemma at \(e^{-2\pi}\)
+contradicts the choice of \(x\).
+For \(F_{\mathrm{hol}}\) take \(B=5b\), \(\tau_0=\sqrt{-d}\,g\)
+and \(L=b^{23}\) to obtain \((5b^{24})^{-1/2}\).
+
+For the carrier \(\mathcal F\), rank \(3m>2m\) permits
+Corollary~\ref{lem:comparison-rallis-real-convolution} with
+maximal-level vacuum: a zero lift would annihilate the constant form
+on the compact source, whereas its invariant determinant vector gives
+the positive squared Fock norm times the source volume.
+Equation~\eqref{eq:comparison-carrier-average} at \(\eta=1\) and
+invertible determinant support give rapid decay. The modulus-one
+kernel has maximal level and its negative minors give weights \(0,3m\)
+on the two sign blocks. At \(x_0\) with
+\(|\mathcal F(x_0)|>\sup|\mathcal F|/2\) the preceding bound with
+\(B=5b,\tau_0=\sqrt{-d},L=x_1\) gives minimum \(\ge(5bx_1)^{-1/2}\).
+
+Let \(T'=W_j\oplus I_j^-\oplus I_{3m-j}\).
+In \(P_i^\natural\) omit the flat determinant factors,
+and let \(v_0\) be the Fock vector of the resulting
+polynomial of degree \(D_0\) on \(\operatorname{Hom}(C^\pm,T')\).
+It is nonzero and independent of \(i\). For real \(u\)
+on \(C^\pm\) and \(y\) on \(W_j\) put
+\[
+ C(u,y)=\langle v_0,\omega(u,\diag(y,1))v_0\rangle .
+\]
+It is bounded by \(C(1,1)=\|v_0\|^2\). Put
+\(c_v=s_v+n''+m\), and let \(\mathbf k_0\) have
+entries \(-(c_v+m)\) on the positive carrier rows and
+zero on the negative rows. The Bargmann integral at \(y=1\) gives
+\[
+ C(u,1)=C(1,1)M_{\mathbf v}(u)
+                            \overline{M_{\mathbf k_0}(u)},
+ \qquad
+ \mathbf v+\boldsymbol\varsigma+(0,3m)=\mathbf k_0 .
+\]
+The positive and negative minors have multiplicities
+\(s_v-h'\) and \(c_v\). The principal minors of
+\(u^{-1}\) acting on these columns give the entries
+\(-(s_v-h')-c_v-(m-s_v)\) and
+\(\dim T'-m-c_v-(m-s_v)\) of \(\mathbf v\).
+Applying Jacobi's identity on the two complementary
+sign blocks in the Gaussian determinant gives the
+conjugate coefficient in the display. Adding the
+flat weight and \((0,3m)\) gives the asserted equality.
+The coefficients needed for the moment estimate have
+opposite-sign gaps at least \(300\nu\) and
+\(|\mathbf k_0|\le5b\), since \(s_v\ge h'=h_2-(t+1)/2\)
+and \(s_v+n''+2m\le5b\).
+
+Set
+\[
+ K(y)=\int \mathcal F(x_0u)M_{\boldsymbol\varsigma}(u)
+                         C(u,y)\,du .
+\]
+The moment bound makes \(K\) bounded. The product
+\[
+ \mathcal F(x_0u)M_{\boldsymbol\varsigma}(u)M_{\mathbf v}(u)
+\]
+is holomorphic of weight \(\mathbf k_0\). At \(y=1\) this
+is the holomorphic factor in the integrand defining \(K\). Its mean
+after multiplication by the compensating diagonal
+circle character extracts its value at the origin of
+the complex unipotent coordinates. Thus, with
+\(I_0=\int |M_{\mathbf k_0}|^2\),
+\[
+ K(1)=C(1,1)\mathcal F(x_0) I_0\ne0 .
+\]
+
+We next approximate \(C(u,y)\) by kernels of modulus
+\(\mathfrak m^2\). For the moved pair \((x_0,(x_{\mathrm{pt}},1))\)
+the first minimum of the Hom lattice is at least
+\[
+ \frac{\lambda(C^\pm_{x_0})\lambda(T'_{(x_{\mathrm{pt}},1)})}
+      {6N_1(f\dim C^\pm)^2\dim C^\pm\dim T'} .
+\]
+Indeed a nonzero integral homomorphism has a nonzero
+value on some short basis vector of its domain. The
+lengths of those vectors are bounded by the short-basis
+constant divided by the domain minimum. Estimate the
+norm of that image by the operator norm of the homomorphism
+in the coefficient frames. The fixed padding has minimum
+one. If \(\lambda(W_{j,x_{\mathrm{pt}}})\ge(5b^{24})^{-1/2}\), the
+nonzero displacements in the Fourier pairing have
+real Euclidean length at least \(M_0=b^7 x\).
+In fact multiplication by \(N_1/\overline{\pi_g}^{\,2}\)
+puts a displacement in the Hom lattice, since
+\(\mathfrak m^2=(\overline{\pi_g}^{\,2})\) and
+\(N_1\alpha_{\rm Weil}\) is integral in the finite Weil
+coordinates. The finite splitting idele is defined in
+Section~\ref{sec:hermitian-spaces}, and the Weil scale is
+specified in Section~\ref{sec:exchange-top}.
+At infinity the multiplier has modulus \(N_1/g\).
+The real coordinate factor is
+\(\sqrt{2\pi\operatorname{Im}\jmath_v}\) for the
+imaginary parameter of the real polarization.
+The two minimum bounds, \(g\ge b^{20-o(1)}\) and
+\(x_1=b^{o(1)}\) give the asserted \(M_0\) including
+the rank and different factors.
+
+Let \(N_*=2\nu\), and write \(\mathcal X_R\) for the residue
+Hom matrix space dual to the data on \(C^\pm\times T'\).
+For \(t\in\mathcal X_R\) put \(\Psi_t(X)=\mathbf e_R(\tr(tX))\).
+Use the residue datum
+\[
+ \frac{1}{|\mathcal X_R|}\sum_{t\in\mathcal X_R}
+ \overline{\mathcal K^{C^\pm,T'}_{\upsilon_1^m,b_{\rm car}}
+           [\Psi_t,P_0](x_0,(x_{\mathrm{pt}},1))}\,\Psi_t ,
+\]
+where \(P_0\) is the polynomial of \(v_0\). Poisson summation
+expands the resulting kernel as the sum of pairings with
+Heisenberg translates by rational displacements in the moved
+Hom lattice coordinates. In the pairing for \(\Psi_t\), the
+finite vacuum forces the displacement to be integral in Weil
+coordinates and multiplies its real pairing by \(\Psi_t\) of its
+residue. This follows from the translation action in the split
+model, with phase \(\mathbf e_R(\tr(tX))\), and the vacuum at all
+other places. The displayed average keeps exactly the terms of
+zero residue by additive orthogonality. The zero displacement
+has coefficient one and gives \(C(u,y)\). All other terms
+are on the separated lattice just estimated.
+If \(a\) is the number of complex Fock variables,
+\(D\) the polynomial degree, \(w\) a real displacement
+and \(G\) the induced real isometry in the signed
+model, the Fock estimate for a term is
+\[
+ |\langle v,\rho(w)\omega(G)v\rangle|
+ \le \|v\|^2\|G\|^{a+2N_*}
+       \left(\frac{4(D+a+N_*)}{\|w\|^2}\right)^{N_*}.
+\]
+In the Gaussian integral use Cauchy--Schwarz with
+both Gaussian arguments dilated by
+\((1+N_* /(D+a))^{-1/2}\). Homogeneity gives the
+\(L^2\) cost
+\((1+N_* /(D+a))^{D+a}\|v\|^2\).
+The remaining Gaussian is bounded by
+\(\exp(-N_*\|w\|^2/[4(D+a+N_*)\|G\|^2])\), since
+the arguments differ by \(w\) after the linear change
+\(G\). Use \(e^{-z}\le(N_*/(ez))^{N_*}\) and the
+determinant bound \(\|G\|^a\).
+Here \(a<N_*\). Disjoint balls of radius \(M_0/2\)
+give at most \((1+2R/M_0)^{2a}\) points of length
+at most \(R\). Integrating this counting bound against
+\(R^{-2N_*}\) bounds the separated sum of
+\((M_0/\|w\|)^{2N_*}\) by \(9^{N_*}N_*\).
+Thus there is a residue function \(\Psi_{x_{\mathrm{pt}}}\) for which
+the kernel differs from \(C(u,y)\) by at most
+\[
+ \|v_0\|^2\delta_0\,\|u\|^{6\nu}\|y\|^{6\nu},
+ \qquad
+ \delta_0=\left(\frac{100(D_0+4\nu)}{(b^7x)^2}\right)^{2\nu}.
+\]
+Here the padded embedding does not increase the
+operator norm.
+
+Use this kernel in the integral defining \(K\).
+Reproduction on \(C^\pm\) expresses the integral
+as a sum of periods against the flat kernels.
+Its input is the product of \(\mathcal F\) with the
+kernel just constructed, a rapid form of level
+\(\mathfrak m^2\). In the resulting periods the
+finite datum is the product of \(\Psi_{x_{\mathrm{pt}}}\) and the
+flat inclusion indicator, and the polynomial adds
+the ordered flat determinants. The perfect trace
+pairing of the residue matrix spaces writes this
+datum as a linear combination of the \(f_i\).
+The class and row-list choices span the flat
+compact orbit as above. Thus the resulting
+\(K_{x_{\mathrm{pt}}}(y)\) is a linear combination of
+\(F_i^\natural(x_{\mathrm{pt}}y)\). The moment bound on \(C^\pm\)
+gives
+\[
+ |K_{x_{\mathrm{pt}}}(y)-K(y)|\le\epsilon\|y\|^{6\nu},\qquad
+ \epsilon=2|\mathcal F(x_0)|\,\|v_0\|^2
+                           I_0(5b)^{7\nu}\delta_0.
+\]
+Since \(D_0=O(fmb)\), we have
+\(\delta_0\le b^{-24\nu}\) for large \(x\).
+Consequently
+\(|K(1)|>(4(5b)^{7\nu}+1)\epsilon\).
+
+Suppose that all the integrals on the right of
+\eqref{eq:comparison-adjunction} are zero. If \(F_{\mathrm{hol}}\ne0\), take
+\(z\) with \(|F_{\mathrm{hol}}(z)|>\sup |F_{\mathrm{hol}}|/2\). The cusp estimate for holomorphic
+forms at this level and weight gives first minimum at least
+\((5b^{24})^{-1/2}\) at all \(x_{\mathrm{pt}}\) with \(|F_{\mathrm{hol}}(x_{\mathrm{pt}})|\ge |F_{\mathrm{hol}}(z)|\).
+Rotate \(z\) on the right by the diagonal circle \(a_\theta\),
+whose entries in the chosen order are \(e^{2\pi i\theta o_i}\).
+These points have the same absolute value of \(F_{\mathrm{hol}}\) and hence
+admit \(K_{za_\theta}\). By the reproducing formula and the assumed
+vanishing,
+\[
+ \int \overline{F_{\mathrm{hol}}(za_\theta h)} K_{za_\theta}(h)
+                    M_{\mathbf w}(h)\,dh=0.
+\]
+Replace \(K_{za_\theta}\) by \(K_z\). By
+\eqref{eq:carrier-moment-bound} the absolute error is at most
+\[
+ 4\epsilon|F_{\mathrm{hol}}(z)|(5b)^{7\nu}I_{\mathbf k}.
+\]
+Multiply by the
+weight-\(\mathbf k\) torus character at \(a_\theta\) and average.
+The holomorphic circle mean replaces the weighted
+\(\overline{F_{\mathrm{hol}}(za_\theta h)}\) by
+\(\overline{F_{\mathrm{hol}}(z)M_{\mathbf k}(h)}\). The function
+\(K_z M_{\mathbf w}\) is holomorphic of weight \(\mathbf k\).
+Integrating it against \(\overline{M_{\mathbf k}}\) gives
+\(I_{\mathbf k}K_z(1)\), by the same circle mean and Haar
+invariance. Thus \(|K_z(1)|\le4\epsilon (5b)^{7\nu}\), in
+contradiction with the bound on \(|K(1)|\). This proves separation
+from the stated approximation and reproducing inputs.
+
+\paragraph{Orthogonality at one split place.}
+Put \(V=I_{r+t}\), \(n=r+t\), and take
+\(\Xi\in\im e_0\cap Z_\eta^\perp\cap\ker H_w(s_w)\) at
+a split place of \eqref{eq:fit-split-test}. Since the
+descent intertwines the marked projector, its value
+on \(\Xi\) lies in the good space. Pairing this value
+with every good form shows that the descent is zero.
+This conclusion holds for every real Fock polynomial
+with the original finite data, on taking each
+conjugated coordinate of \(\Xi\). Indeed the joint
+highest polynomial gives the displayed descent. Its
+right real translates give the identity on the cyclic
+lowest Weyl vector of the definite receiver, whose
+translates span the receiver Weyl representation. The
+real oscillator pairing against these vectors is the
+projection onto the same joint harmonic component.
+
+At a marked place a reflection sum with row \(l\ne0\)
+is the sum of
+\(\psi_w(\det(1+ul))^{-1}(1+ul)\) over the invertible
+matrices of this shape. It annihilates \(\im e_0\).
+In fact, after a choice of complement to \(\ker l\)
+this is the projection onto the \(\psi_w\)-line
+in the restriction to the unipotent radical and the
+rank-one Levi factor, multiplied by the subgroup order.
+Green's characteristic map for parabolic induction
+\cite[Theorems~13 and~14]{Green} identifies the multiplicity with the coefficient
+having the linear factor labelled by \(\psi_w\).
+Every label of \(e_0\) excludes that factor, since
+\(\psi_w=\omega_w^j\) has order dividing \(M_\omega\).
+This proves the assertion for a tensor with an arbitrary
+reflection sum at the other marked places.
+
+The marked reflection identities and the nontriviality
+of \(\psi_w\) at every twist place extend the descent
+vanishing to all finite data that are the vacuum away
+from the original level and its conjugate. Locally it suffices
+to work on residue boxes
+\(X+t_0\operatorname{Mat}_{n,r}(\OO_w)\) for a local
+parameter \(t_0\ne0\). Write \(D=1\) at a marked place;
+at a twist place let \(D\) multiply rows outside the
+prescribed block by a uniformizer. Put the columns of
+\(\binom{DX}{t_0 I_r}\) in primitive form by changing
+their basis over the local field. If the reduction of
+their span contains the specified \(r\)-frame in the
+upper block, make a further integral basis change so
+that the reduction is that inclusion. Denote the total
+change of columns by \(A\). Then \(DXA\) has reduction
+\(e\) and \(t_0 A\) has reduction zero. At a twist
+place the rows of \(XA\) outside \(e\) are integral
+because \(DXA\) has zero reduction there. Thus \(XA\)
+is integral, lies in the support of the original datum,
+and its box lattice \(t_0\operatorname{Mat}_{n,r}(\OO_w)A\)
+is contained in the original congruence lattice.
+Expand the translate of the original datum in these
+boxes. For another integral frame \(X'\) in its support,
+\(1+(X'-e)e^{\mathsf t}\) takes \(e\) to \(X'\) and
+preserves the box lattice. At a marked place it
+reduces to the identity. At a twist place its block
+on the designated rows is \(e^{\mathsf t}X'\), and
+its transpose preserves the span of the designated
+rows. Equivariance gives the same descended value on
+each summand after its determinant weight is inserted.
+Thus the old descent is a nonzero multiple of the value
+on the given box.
+
+Otherwise a row \((l_0,l_1)\) of the integral left
+annihilator has \(l_0 e\ne0\) modulo the uniformizer,
+where \(e\) is the coordinate inclusion. The relation
+\(l_0DX=-t_0l_1\) shows that \(1+eul_0D\) preserves
+the box. At a marked place it acts in the first block
+as \(1+u(l_0e)\). Summing with the inverse determinant
+weights gives the reflection sum. Thus the box's
+descended value is zero. At a twist place \(l_0D\)
+vanishes off the marked rows on reduction; varying
+\(u\) makes the first-block determinant any prescribed
+nonzero residue. Choose one on which \(\psi_w\ne1\).
+The value on the box is equal to itself times that
+nontrivial character value, hence vanishes. The
+annihilator and the permitted basis changes exist by
+elementary divisors over \(\OO_w\); the lower block
+\(t_0I_r\) ensures full column rank. Finite linear
+combinations of boxes give the claimed extension.
+
+Adjoin \(p\) hyperbolic planes to \(W_j\), with its
+splitting character multiplied by \(\upsilon_1^p\),
+and write \(d_p=r+2p\). We claim that the descents of the
+conjugated coordinates of \(\Xi\) to these spaces
+vanish for \(0\le p\le n''\) for the same allowed finite
+supports. At \(p=0\) this is what we have proved.
+For \(p>0\), the term obtained by averaging the
+oscillator along one new isotropic line is a descent
+to \(d_{p-1}\) with a translated datum and is zero.
+This is seen by writing the line coordinate in the
+mixed model. Integrating translations along its
+isotropic direction sets the dual coordinate to zero;
+the remaining oscillator is that of the orthogonal
+complement of the plane. An Iwasawa decomposition in
+this plane gives only a Levi determinant multiplier
+and compact translates of the same vacuum off the
+level. The induction hypothesis applies to all of them.
+
+The remaining descent is bounded. Write \(H_{\min}\) for the
+reciprocal of the first minimum of the moved source
+lattice. When \(H_{\min}>2\) it contains a nonzero vector
+\(\xi\) of length at most \(2/H_{\min}\). Its Hermitian square
+is integral and has modulus less than one at every real
+place, so it vanishes. Transport the new isotropic line
+to \(E\xi\) by a rational isometry. With \(d\) a short
+basis of the moved definite lattice and \(c=\xi\), write
+\(d',c'\) for their coordinates at the two arguments of
+the kernel. The isotropic Heisenberg translations in the
+moved Hom space now have the form
+\(\rho(d'z(c')^*J)\) for an adelic column \(z\), with
+\(J\) the source sign form. Their product has no phase,
+since \((c')^*Jc'=0\). Rational translation acts trivially
+on the theta functional. The mean over \(z\bmod E^{\dim V}\)
+is the same zero-term projection as before, by change of
+basis from \(d\) to the rational receiver coordinates.
+
+Let \(L\) be theta evaluation after the two translations of
+the arguments, minus this mean. Then the mean of
+\(L(\rho(d'z(c')^*J)u)\) is zero for every test vector \(u\).
+Consequently \(L(u)\) is the average of
+\(L((1-\rho(d'z(c')^*J))u)\), and this equality can be
+iterated. Choose compact representatives of the additive
+quotient, then multiply by a fixed nonzero integer \(M\).
+Multiplication by \(M\) preserves its probability measure.
+The finite coordinates of \(d'\) and \(c'\) are integral, so
+\(M\) can be chosen to put all these finite translations in
+the subgroup fixing the finite datum. This choice is uniform
+in the two arguments. The real translation vectors then have
+length \(O(H_{\min}^{-1})\), since the definite lattice has first
+minimum one and hence a bounded short basis. Iterating the
+mean with \(A\) factors therefore gives a Schwartz seminorm
+\(O(H_{\min}^{-A})\) by the fundamental theorem of calculus in the
+real Heisenberg parameters. Choose \(A\) above the polynomial
+moderate-growth exponent of theta evaluation. Bounded height
+has compact reduction, so this bounds the remaining descent
+everywhere. The other argument ranges over a compact definite
+quotient, and integration against its bounded coefficient
+preserves the bound.
+
+It remains to use \(H_w(s_w)\). Write
+\(\mathsf F_d(\xi,v)=q_v^{d/2}\xi_{\rm bc}(\varpi_v)
+\upsilon(\varpi_v)^{-d}\) for the uniformizer scalar of
+rank \(d\) and character \(\xi\).
+Conjugation of the coordinates of \(\Xi\) changes
+\(s_w\) to \(X=\overline{s_w}\). Pairing in the theta
+integral then moves \(H_w(X)\) to \(H_{\bar w}(X)\),
+since the invariant bilinear pairing sends each lattice
+coset to its inverse coset. At \(\bar w\), the test vector
+is vacuum. Put
+\(A_p=\mathsf F_{d_p}(a_j\upsilon_1^p,\bar w)\),
+\(A_T=\mathsf F_n(1,\bar w)\) and \(q=\operatorname{N}w\).
+The split Hecke transfer can be read by counting the
+basic lattice cosets in the finite oscillator model.
+On reduction to a matrix of rank \(a\), the terms of
+the target polynomial give
+\(\prod_{l<n-a}(1-q^l A_p X)\).
+To see the count, the cosets of index \(q^j\)
+that preserve the given residue matrix are subspaces
+of codimension \(j\) containing its image. Weighting
+them by \(q^{j(j-1)/2}(-A_pX)^j\) gives the product by
+the Gaussian binomial formula. The source polynomial at \(w\) gives the rank-\(d_p-a\)
+product with scalar \(A_T X'\). With
+\(X'=q^{n-d_p}A_p X/A_T\), this is the part of the
+target product with \(n-d_p\le l<n-a\). Thus the
+additional scalar in the transfer is
+\(\prod_{l<n-d_p}(1-q^l A_pX)\).
+
+For the test here \(|X|=q^{1+r/2-n}\).
+Since \(|A_p|=q^{d_p/2}\) and \(|A_T|=q^{n/2}\), at
+\(p>0\) each additional scalar factor
+is nonzero, since \(|q^l A_pX|\le q^{-p}\), and
+\(q^{d_p+1}|X'|\le1\) since
+\(n>2r+2n''+3\). The bounded spherical descent is
+therefore killed by a rank-\(d_p\) Hecke polynomial
+at a parameter of that size. Its constant coefficient
+is the identity. The sum of the moduli of all the
+nonconstant terms in its coset expansion is bounded by
+\[
+ \prod_{l<d_p}(1+q^l|X'|)-1
+ \le \exp(1/(q(q-1)))-1<1 .
+\]
+The supremum norm of a bounded function satisfying
+this relation is at most that factor times itself.
+Hence the descent vanishes. This proves the claim
+by induction at the given split test place.
+
+To pass from this descent statement to a period, let
+\(V=V''\oplus V^\circ\) and consider a continuous
+automorphic function \(Y\) on \(U(V)\) fixed by the
+integral compact group away from the original level.
+If its descents to the split hyperbolic space of
+\(n''\) planes vanish for data vacuum off that level,
+then
+\begin{equation}\label{eq:comparison-complementary-period}
+          \int_{[U(V^\circ)]}Y(\diag(h_1,h))\,dh=0
+\end{equation}
+for every \(h_1\). In the mixed model of the hyperbolic
+space, take the Fourier coefficient on the center of
+the Siegel unipotent for the Gram matrix of the
+coordinate embedding of \(V''\). Integrating the
+center retains exactly the rational frames with that
+Gram matrix. Witt extension makes them one orbit, with
+stabilizer \(U(V^\circ)\). Unfolding expresses the
+coefficient as the integral of the \(U(V^\circ)\)
+period against a test function of the frame
+\(k^{-1}e_{V''}\). The Fourier measure here is the
+probability measure on the unipotent quotient.
+
+Translate the frame test by \(\diag(h_1,1)\), so that the
+desired frame is the coordinate frame of the translated
+test. Off the level the vacuum imposes integral frames of unit
+Gram matrix. Such frames are in one integral compact
+orbit: at split places extend unimodular columns and
+dual rows to inverse bases, and at nonsplit places
+extend the orthonormal columns in the unimodular
+Hermitian lattice. The latter reduction and lift use
+the norm and trace on units of the unramified
+quadratic extension. Thus the period on this part
+depends only on the frames at infinity and at the
+level. Use the square of the absolute value of the
+vacuum multiplied by additive characters of the
+frame entries at these places. Those characters
+separate the frames. Their span is dense on
+each compact subset, by Fourier inversion for the
+finite coordinates and Stone--Weierstrass on the
+compact real frame set. The Gaussian is positive near
+the prescribed frame. If the period there were nonzero,
+its quotient by that value would have positive real
+part in a neighborhood on the frame orbit. Insert
+a nonnegative function supported in that neighborhood,
+approximating it by the indicated character tests.
+The orbital integral is then nonzero. This contradicts
+vanishing of the Fourier coefficient and proves
+\eqref{eq:comparison-complementary-period}. The
+compactness of the definite quotient and the Gaussian
+bound justify this localization and the unfolding.
+
+Apply this result to the product of the theta kernel
+on \(W_j\times V\) with the conjugated coefficients of
+\(\Xi\), translated by \(\gamma_i\) and the compact
+permutation at \(Q\). In this product the small
+oscillator vector is the negative Weyl polynomial at
+the fixed evaluation point of \(\theta_i^\circ\); the
+large oscillator vector has finite vacuum. Multiplying
+a test kernel from the hyperbolic space by this kernel
+is the oscillator product for
+\(W_j\oplus\mathbb H^{n''}\). Its splitting character
+is \(a_j\upsilon_1^{n''}\). The translating element
+is supported at the original level, so all required
+descents of this product vanish by the preceding claim.
+Choose the real vector of the large block with nonzero
+theta value at the fixed \(h_1\). This is possible
+because the finite vacuum is nonzero and the
+distribution on the real model includes a rational
+point of its support. A real vector concentrated near
+one such point has nonzero evaluation. The oscillator
+product on the two blocks therefore divides out this
+nonzero factor in \eqref{eq:comparison-complementary-period}.
+
+In the resulting period the level on the small block
+is principal \(\mathfrak m^2\). In fact for \(k\equiv1\)
+modulo \(\mathfrak m^2\),
+\[
+ \gamma_i^{-1}\diag(1,k)\gamma_i\equiv1\pmod{\mathfrak m}
+\]
+at the selected places, since one inverse denominator
+at most \(\pi^{-1}\) occurs in that conjugation. At
+the twist places \(\gamma_i=1\) and the fixed twist
+rows lie in the large block. The negative Weyl
+covariance cancels the compact real action on this
+period. Dividing it by the small-level volume is
+therefore exactly the small class sum. By the Weyl
+Gram pairing, evaluation of \(\theta_i^\circ\) is
+pairing with the conjugated small-kernel vector.
+Applying \(B_\eta\) to the table of these vectors
+leaves, at each fixed large class, just the small
+class sum shown to be zero. Consequently
+\begin{equation}\label{eq:comparison-adjoint-table-zero}
+          \theta_i^\circ(B_\eta^*\Xi)=0
+          \qquad\text{for all }i.
+\end{equation}
+
+\begin{theorem}[The comparison forms]\label{thm:actual-comparison-forms}
+For the actual maps \(B_\eta\colon \mathcal T_j\to V_\eta\) above,
+where \(V_\eta\) is the receiving form space of \(u_\eta\),
+there is a surjection \(A\colon \mathcal T_j\to\mathcal W_j\) with
+\[
+ A=u_1^*B_1,\qquad
+ u_\eta^*B_\eta=\gamma_\eta A,\qquad
+ \gamma_\eta=\overline{\kappa_1/\kappa_\eta}\ne0,\qquad
+ |\gamma_\eta|^2=\frac{\Gamma_j(\eta)}{\Gamma_j(1)} .
+\]
+The scalars \(\kappa_\eta\) in this formula are those of
+\eqref{eq:comparison-classwise-match}. For every allowable
+\(\eta\), \(B_\eta^*|_{Z_\eta}\) is injective, and
+\(B_\eta B_\eta^*Z_\eta\) satisfies \eqref{eq:fit-split-test}
+at all its split places. If \(\ell\nmid\operatorname{N}Q\),
+then \(B_\eta\zeta\) is integral at \(\phi\) whenever the
+conjugate table entries are in the transported Weyl lattices
+at \(\phi\circ\mathrm{conj}\), for \(\phi\colon \C\hookrightarrow\C_\ell\)
+and complex conjugation \(\mathrm{conj}\). The same hook integer \(h_j\)
+is used for all \(\eta\), and at the trivial twist
+\[
+ h_j\|B_1\zeta\|_\sigma^2
+          \le e^{2rB_0}\sum_{i,c}\|\sigma\zeta_{i,c}\|_{\rm Weyl}^2
+          \qquad(\sigma\in\operatorname{Aut}(\C)).
+\]
+\end{theorem}
+
+\begin{proof}
+If any \(\kappa_\eta\) were zero, all \(F_i^\natural\)
+would vanish by \eqref{eq:comparison-classwise-match}.
+Separation and \(\dim\mathcal W_j=D>0\) exclude that
+possibility. The three characters have positive angular
+weights, so all three Hecke products are positive by the
+nonvanishing argument for \eqref{eq:exchange-normalized-values}.
+Thus \(C_j>0\).
+
+Set \(A=u_1^*B_1\). If \(F\) is orthogonal to its image,
+take tables supported at each \(i\) in turn in
+\eqref{eq:comparison-adjunction}. The coefficients
+\(a_i\) are nonzero. Separation gives \(F=0\), so \(A\)
+is onto. Comparing \eqref{eq:comparison-adjunction}
+at \(\eta\) and \(1\) gives the stated adjoint identity
+and its squared modulus follows from the Hecke products.
+For \(\Xi\) in the split test subspace,
+\eqref{eq:comparison-adjoint-table-zero} and
+\eqref{eq:comparison-adjunction} at \(\eta=1\) give
+\(AB_\eta^*\Xi=0\). Taking adjoints shows that
+\(B_\eta A^*\mathcal W_j\) satisfies the split tests.
+Finally
+\(B_\eta^*u_\eta=\overline{\gamma_\eta}A^*\).
+Surjectivity of \(A\) gives the claimed injectivity
+on \(Z_\eta=\im u_\eta\) and the testing assertion
+for \(B_\eta B_\eta^*Z_\eta\). The finite and
+archimedean bounds follow from the line and Cartan
+calculations and their class sums.
+\end{proof}

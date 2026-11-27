@@ -1,0 +1,148 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[hidelinks]{hyperref}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\vol}{vol}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\codim}{codim}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\Mass}{mass}
+\DeclareMathOperator{\length}{length}
+\newcommand{\C}{\mathbf C}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\R}{\mathbf R}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\A}{\mathbb A}
+\newcommand{\F}{\mathbf F}
+\newcommand{\GG}{\mathsf G}
+\newcommand{\calB}{\mathcal B}
+\newcommand{\pa}[2]{\langle #1,#2\rangle}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\raggedbottom
+
+\makeatletter
+\newcommand*{\ps@bottomnumbers}{%
+  \ps@headings
+  \let\grh@oddhead\@oddhead
+  \let\grh@evenhead\@evenhead
+  \def\@oddhead{{\let\thepage\@empty\grh@oddhead}}%
+  \def\@evenhead{{\let\thepage\@empty\grh@evenhead}}%
+  \def\@oddfoot{\normalfont\scriptsize\hfil\thepage\hfil}%
+  \let\@evenfoot\@oddfoot
+}
+\makeatother
+
+\title[The Dirichlet Generalized Riemann Hypothesis]{%
+  A Proof of the Generalized Riemann Hypothesis for Dirichlet \(L\)-Functions}
+\author{Levent Alp\"oge}
+\author{Claude}
+\thanks{Exposition by Kaiwen Jin (\texttt{yui.ui.siki@gmail.com}) from
+  \texttt{grh-compact} (Lean~4). Independent condensed working edition by OpenAI Codex,
+based on Jin's 27 November 2026 manuscript. Revised derivations
+appear throughout the body and appendices; the review packet lists
+all changes. The formal verification records concern the source Lean proof.}
+\hypersetup{
+  pdftitle={A Proof of the Generalized Riemann Hypothesis for Dirichlet L-Functions},
+  pdfauthor={Levent Alpöge and Claude}
+}
+\date{}
+\ifdefined\CompactPage
+  \setlength{\textwidth}{6.42in}
+  \setlength{\textheight}{9.0in}
+  \calclayout
+  \emergencystretch=2em
+  \newcommand{\ManuscriptBreak}{\par}
+\else
+  \newcommand{\ManuscriptBreak}{\clearpage}
+\fi
+\begin{document}
+\pagestyle{bottomnumbers}
+\begin{abstract}
+A comparison of two bounds for the covolume of theta lifts gives a
+one-sided estimate for a smoothed sum over prime powers, from
+which the Dirichlet generalized Riemann hypothesis follows.
+The upper bound uses the divisibility of a nearly spanning family
+of lifts. For the lower bound we choose a twist at each finite
+embedding whose first powers satisfy both Selmer and Hecke value
+bounds, and compare the resulting determinants on the original
+lattices. The product formula compares the two bounds on the same
+family, and the prime number theorem for a fixed modulus gives
+the estimate needed for the zero criterion.
+\end{abstract}
+\maketitle
+\setcounter{tocdepth}{2}
+\makeatletter
+\renewcommand{\l@section}{\@tocline{1}{4pt}{0pt}{}{\small\bfseries}}
+\renewcommand{\l@subsection}{\@tocline{2}{0pt}{1.4em}{30pt}{\small}}
+\renewcommand{\tocsubsection}[3]{%
+  \indentlabel{\@ifnotempty{#2}{\makebox[30pt][l]{#2.}}}#3}
+\makeatother
+\tableofcontents
+\clearpage
+\input{sections/opening}
+\ManuscriptBreak
+\label{page:parameters}
+\input{sections/parameters}
+\label{page:spaces}
+\input{sections/spaces}
+\ManuscriptBreak
+\label{page:spanning}
+\input{sections/spanning}
+\input{sections/seesaw}
+\ManuscriptBreak
+\label{page:short}
+\input{sections/short-comparison}
+\ManuscriptBreak
+\label{page:fit-twists}
+\input{sections/fit-twists}
+\ManuscriptBreak
+\label{page:denominators}
+\input{sections/denominators}
+\ManuscriptBreak
+\label{page:volumes}
+\input{sections/volumes}
+\ManuscriptBreak
+\appendix
+\label{page:derivatives}
+\input{sections/derivatives}
+\label{page:theta-products}
+\input{sections/theta-products}
+\ManuscriptBreak
+\label{page:sieve}
+\input{sections/sieve}
+\label{page:finite-cell}
+\input{sections/finite-cell}
+\label{page:real-cell}
+\input{sections/real-cell}
+\ManuscriptBreak
+\label{page:local}
+\input{sections/local}
+\ManuscriptBreak
+\label{page:crystalline-defect}
+\input{sections/crystalline-defect}
+\ManuscriptBreak
+\label{page:first-order-return}
+\input{sections/first-order-return}
+\ManuscriptBreak
+\label{page:galois-rows}
+\input{sections/galois-rows}
+\bibliographystyle{amsplain}
+\begingroup
+\makeatletter
+\let\amsbibliographytitle\@bibtitlestyle
+\renewcommand{\@bibtitlestyle}{\amsbibliographytitle\label{page:bibliography}}
+\makeatother
+\bibliography{references}
+\endgroup
+\end{document}

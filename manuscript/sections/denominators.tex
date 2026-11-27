@@ -1,0 +1,384 @@
+\section{Integral relations and denominators of lift projections}
+\label{sec:denominators}
+
+Fix a prime \(\ell\), an isomorphism
+\(\iota\colon \C\to\overline{\Q}_\ell\), and one of the cuts \(Z\) of
+Section~\ref{sec:fit-twists}, for a power of the twist chosen there.
+Write \(d_Z=\dim_\C Z\), and let \(V\) be its receiving space with
+the class-value lattice and class-sum product of Section~\ref{sec:data}.
+We use \(e\), \(r_{\rm in}\), \(t_{\rm in}\), and \(s_w\) as in
+Section~\ref{sec:fit-twists}. An \(\ell\)-adic absolute value is
+normalized by \(|\ell|_\ell=\ell^{-1}\).
+
+Put \(t_{\max}=5r\) and let \(M_g\) be the order of
+\(\prod_{w\mid g}^{\mathrm{chosen}}\mathrm{GL}_{rt_{\max}}(\F_w)\).
+The corresponding orders in smaller ranks divide \(M_g\)
+by block-diagonal inclusion. Let \(X_{\rm odd}\) be the
+integer bounding the odd class-group term. With \(h_2=r^8\)
+and \(b_1\) the least multiple of \(N_1\) at least \(a/x\),
+define
+\begin{align*}
+ c_\ell&=v_\ell(M_g)+2^{-\ell},\\
+ \lambda_\ell&=
+ v_\ell\!\left((2b_1)!
+    \left(\prod_{b_1-30h_2^3< j\le b_1+30h_2^3,\ j\ge1}j\right)^{h_2^3}\right),\\
+ L_\ell&=10^6\frac mk\bigl(b_1v_\ell(g)+\lambda_\ell\bigr),\\
+ B_\ell&=h_2^{27}\bigl(c_\ell+v_\ell(X_{\rm odd})\bigr)+4fL_\ell .
+\end{align*}
+\begin{proposition}[The denominator on the original level]
+\label{prop:original-level-denominator}
+Suppose the Galois conditions of Section~\ref{sec:fit-galois} hold
+for the cut, and use a power of a twist as in
+Lemma~\ref{lem:fit-strict-selmer}. For every \(y_1,\ldots,y_{d_Z}\)
+integral at every embedding above \(\ell\), and every
+\(y'_1,\ldots,y'_{d_Z}\) integral at \(\iota\) and satisfying
+\eqref{eq:fit-split-test}, one has
+\begin{equation}\label{eq:tested-det}
+ \left|\iota\det\bigl[\langle y_a,\operatorname{pr}_Z y'_b\rangle
+                  \bigr]_{a,b=1}^{d_Z}\right|_\ell
+ \le \exp(d_Z r_{\rm in}B_\ell\log\ell).
+\end{equation}
+The vectors, the tests and the projection in this estimate are all
+at the level of \(V\).
+\end{proposition}
+
+For \(d_Z=0\) use the empty determinant. Assume \(d_Z>0\).
+
+\subsection{Loss at the original row}
+
+Take a row of rank \(n\) on the integral lattice \(T\) of the
+twisted Galois representation. Work over the integer ring \(O\)
+of a sufficiently large finite coefficient extension. Length is
+normalized by dividing \(O\)-length by \(v_O(\ell)\), so that
+\(O/\ell O\) has length one. Put \(m_0=\lfloor rB_\ell\rfloor+1\)
+and \(a=\ell^{m_0}\). At the finitely many eigensystems used for the
+Hecke calculation let \(u_x\) be the column representations on
+integral lattices. At the selected lift the blocks are \(T\) and
+the cyclotomic characters \(1,\epsilon^{-1},\ldots,\epsilon^{1-t}\).
+
+A tested row cocycle takes values in \(T/aT\) and satisfies the
+linear relations among the \(u_x(\gamma)-1\). These are the
+relations
+\[
+ \sum_{\gamma}\theta_\gamma(u_x(\gamma)-1)=0
+ \quad\text{for all }x,\qquad \theta_\gamma\in O
+ \quad\text{of finite support}.
+\]
+Their evaluation at the cocycle is
+\(\sum_\gamma\theta_\gamma c(\gamma)=0\).
+We describe the effect of adding the finite local condition at a
+place \(v\mid\ell\). Write \(\Gamma_v\) for the fixed decomposition
+group, \(T^\dagger=\operatorname{Hom}_O(T,O(1))\), and
+\(Z_f(T)\) for integral cocycles whose rational classes are in the
+Bloch--Kato finite subspace. Equivalently, their rational
+extensions split over \(B_{\rm cris}\). One may test the splitting
+after a finite extension on which the representations are
+crystalline: restriction on the rational period cohomology
+is injective by restriction and corestriction.
+
+\begin{lemma}[The graph of the relations]\label{lem:graph}
+Let \(U\) be the direct sum of the column matrix lattices with
+Galois acting by left multiplication on each. A row cocycle
+obeying the displayed relations is the image of a crystalline
+cocycle in a Galois-stable lattice \(Y\subset U\) under an
+equivariant map \(Y\to T/aT\).
+\end{lemma}
+
+\begin{proof}
+Let \(Y_0=\langle D(g):g\in G_E\rangle_O\) with
+\(D(g)=(u_x(g)-1)_x\). Since \(gD(h)=D(gh)-D(g)\), it is stable
+and the relations and cocycle law make \(D(g)\mapsto c(g)\)
+well-defined and equivariant. Artin--Rees gives
+\(Y_0\cap a^kU\subset aY_0\) for large \(k\), so the map extends
+by zero on \(a^kU\) to \(Y=Y_0+a^kU\). In \(Y[1/\ell]=U[1/\ell]\),
+\(D\) is the coboundary of the identity tuple, hence is locally finite.
+\end{proof}
+
+Write \(A_v(T)=Z_f(T)\bmod a\). The rational finite condition makes
+\(Z_f(T)\) saturated in the module of \(T\)-valued functions;
+its finite rational dimension gives an injective finite coordinate
+projection, hence it is finite free. Saturation makes its basis
+independent modulo the uniformizer as functions, so some finite
+coordinate minor is a unit. Expressing all coordinates in that
+minor gives finite-support relations cutting out \(A_v(T)\) modulo \(a\).
+
+Let \(\mathcal C_v\) consist of lattices with the prescribed column
+periods, jumps and inertial annihilators. It contains the column
+matrix lattices and \(T\), and is closed under finite sums and stable
+sublattices: the rational period conditions, jump inclusions and
+annihilators all restrict. Define \(H_v\subset Z_f(T^\dagger)\) by
+vanishing of the reduced cups with \(Z_f(Y)\), for every
+\(Y\in\mathcal C_v\), every power \(a\), and every pairing
+\(p:Y\otimes T^\dagger\to O(1)\) with \(a^{-1}dp\) integral
+and crystalline. Lift the map of Lemma~\ref{lem:graph} to an
+\(O\)-linear \(p_0:Y\to T\) and pair by evaluation on \(p_0\).
+Then \(a^{-1}dp\) is integral by equivariance modulo \(a\) and is
+a rational coboundary. Thus tested cocycles annihilate \(H_v\bmod a\).
+
+Put \(q=|T/aT|\), \(d_v=[E_v:\Q_\ell]\). Trace against a generator
+of the inverse different identifies the finite coefficient modules
+as Tate duals. Their integral finite classes pair to zero by rational
+orthogonality and torsion-freeness of \(H^2(E_v,\Z_\ell(1))\).
+The finite-class dimension formula \(h_f^1=h^0+\dim D_{\rm dR}/F^0\)
+\cite[Proposition~3.8 and Corollary~3.8.4]{BlochKato}, with
+coboundaries added on both sides and complementary dual jumps,
+gives total cocycle rank \((2+d_v)\rank_{\Z_\ell}T\).
+Saturation, the local Euler characteristic and Tate duality
+\cite[Chapter~I, Corollary~2.3 and Theorem~2.8]{MilneADT} now give
+\[
+ |A_v(T)|\,|A_v(T^\dagger)|=q^{2+d_v}
+  =|Z^1(E_v,T/aT)|\,|B^1(E_v,T^\dagger/aT^\dagger)|.
+\]
+Indeed the first group on the far right has order
+\(q^{1+d_v}|H^0(E_v,T^\dagger/aT^\dagger)|\).
+Both \(A_v\)'s contain the coboundaries; the perfect pairing on
+\(H^1\) and equality of orders prove they are exact annihilators.
+If \(S_v\) is the space of the restrictions of tested row
+cocycles, pairing with the quotient of \(A_v^\dagger\)
+by the reduction of \(H_v\) now yields
+\begin{equation}\label{eq:local-loss}
+ \length_O(S_v/(S_v\cap A_v))
+ \le \length_O\bigl(Z_f(T^\dagger)/H_v\bigr).
+\end{equation}
+Indeed, the left quotient injects into the character dual of that
+finite quotient of \(A_v^\dagger\), whose order divides the
+index of \(H_v\) in \(Z_f(T^\dagger)\).
+The cup with roots of unity can be computed either in the
+finite module or in \(\overline{E}_v^\times\), by the Kummer
+sequence and Hilbert 90. This is the length estimate in the
+row coordinates themselves.
+
+For the cocycles used in the first-order coefficient, the ties
+at the added primes impose zero tame value and the normalization
+imposes zero at the scalar \(\gamma_0\). The column representations
+are unramified off the allowed places, so the graph construction
+gives the same unramifiedness for the cocycles. Those whose local
+restrictions lie in every \(A_v(T)\) therefore belong to the strict
+Selmer group of the twisted row on \(T/aT\). Its normalized length
+is at most \((10fn+1)c_\ell\) by \eqref{eq:fit-strict-selmer}.
+The quotient embeds in the sum of the local quotients in
+\eqref{eq:local-loss}. The same local argument applies to the
+cyclotomic blocks, where the global bound is the odd cocycle
+estimate of Section~\ref{sec:fit-odd-cocycles}. Summed over the
+blocks of one cut, the local quotients have normalized length at most
+\(4r_{\rm in}fL_\ell\) by \eqref{eq:crys-defect-all-blocks}.
+Thus the local contribution is additive and occurs once, even
+when several primes are used for the coefficient.
+
+\begin{lemma}[Spherical roots]\label{lem:denominator-hecke-string}
+At a split spherical place \(w\nmid\ell\), if the normalized
+Frobenius has eigenvalue \(1\), the monic Hecke polynomial
+has roots \(a_w(Nw)^i\) for \(0\le i<t_{\rm in}\).
+\end{lemma}
+
+\begin{proof}
+The annihilating polynomial of Section~\ref{sec:fit-galois} supplies
+\(a_w\), of absolute value \((Nw)^{r_{\rm in}/2}\). After unitary
+normalization its exponent is \(-(t_{\rm in}-1)/2\). A shifted
+unitary segment has nonzero shift of absolute value \(<1/2\), so
+contains no half-integral exponent \cite[Theorem~3.2]{TadicSpherical}.
+The segment containing this root is centered at zero and has step
+one, giving the entire reflected string with the same unitary
+factor. Undo the normalization.
+\end{proof}
+
+\begin{lemma}[Cofactors on a common Frobenius set]
+\label{lem:denominator-cofactor}
+Fix a lift with normalized representation
+\(T\oplus\bigoplus_{i=0}^{t_{\rm in}-1}\epsilon^{-i}\), where \(T\)
+is the twisted row. Suppose \(\gamma\) is cyclotomically
+trivial and \(T(\gamma)=sI\) with \(|s|_\ell=1\). If
+\(|s^j-1|_\ell=1\) for \(1\le j\le\dim T\), then each \(g\in G_E\)
+has a translate \(\gamma^i g\), \(0\le i\le\dim T\), with an
+open neighborhood on which \(\det(1-T)\) is a unit.
+
+Consider a finite collection of competing systems whose
+normalized characteristic polynomials are congruent to those
+of this lift modulo the maximal ideal, and for which every
+normalized Galois matrix has eigenvalue \(1\). At a split
+spherical Frobenius in the neighborhood just described,
+assume the coefficientwise comparison of
+Section~\ref{sec:fit-galois} is strict modulo the maximal ideal
+for each system in the collection. Each normalized Hecke
+polynomial then has the factorization
+\begin{gather*}
+ \iota(Q_{w,x})(X)
+    = A_{w,x}(X)\prod_{i=0}^{t_{\rm in}-1}(X-(Nw)^i),\\
+ A_{w,x}\in\OO_{\overline{\Q}_\ell}[X],
+ \qquad |A_{w,x}(1)|_\ell=1 .
+\end{gather*}
+In particular \(A_{w,x}\) has an integral scalar multiple
+whose value at \(1\) is \(1\).
+\end{lemma}
+
+\begin{proof}
+Put \(n=\dim T\). Compactness bounds both positive and negative
+powers of \(T(g)\), so its eigenvalues are units. The \(n+1\) residual
+scalars \(s^i\) are distinct, and at most \(n\) of them are inverses
+of residual eigenvalues. A remaining translate has unit determinant
+\(\det(1-T)\), an open condition.
+
+At such a Frobenius let \(S=\prod_{i<t_{\rm in}}(X-(Nw)^i)\).
+The selected characteristic polynomial is \(A_0 S\) with
+\(A_0=\det(X-T(\mathrm{Frob}_w))\), since \(\epsilon^{-1}(\mathrm{Frob}_w)=Nw\).
+Lemma~\ref{lem:denominator-hecke-string} gives exact divisibility
+by \(S\) on each competitor (its roots are distinct in characteristic
+zero). Monic division of its Hecke polynomial, congruent to \(A_0 S\)
+by the two coefficient comparisons, yields integral quotient
+\(A_{w,x}\equiv A_0\) modulo the maximal ideal. Thus \(A_{w,x}(1)\)
+is a unit and multiplying by its inverse gives the asserted normalization.
+\end{proof}
+
+\subsection{The projection on the original level}
+
+Fix one good finite label \(c_0\) and the eigensystems
+\(\mathcal X\) of the cut on that label. Write \(\mathcal P_{c_0}\)
+for its orthogonal idempotent. Theorem~\ref{thm:actual-galois-rows}
+and Lemma~\ref{lem:denominator-cofactor} give the simultaneous
+roots and cofactor units on the auxiliary places. The first-order
+calculation of
+Appendix~\ref{app:first-order-return} produces, for each
+\(\pi\in\mathcal X\), a polynomial \(f\) and an integral
+Hecke normalizer \(b_{\pi}\). The product \(b_\pi f\) is in the
+trace ideal. The normalizer and all coefficients of \(f\) on
+proper divisors of the full square-free monomial vanish on
+\(\mathcal X\). Write \(d_\pi\) for the value at \(\pi\) of
+the coefficient of the full monomial. The estimate there is
+\begin{equation}\label{eq:main-first-order-bound}
+       v_\ell(M_g^3d_\pi)\le r_{\rm in}B_\ell .
+\end{equation}
+The depth of the trace ideal can be taken arbitrarily large
+relative to the fixed normalizer and the number of auxiliary places.
+
+Choose \(b_\pi\) as in \eqref{eq:fo-normalizer}, nonzero on
+every original-level system for which some \(U_x(\gamma)-1\)
+is invertible. This choice is possible by the finite polynomial
+avoidance proved there. Take \(P_{\mathrm{supp}}\) to be the product of the
+linear factors for those finitely many nonzero \(b_\pi\)-values.
+Then \(P_{\mathrm{supp}}(0)\ne0\), and on its nonvanishing locus
+\(P_{\mathrm{supp}}(b_\pi)\ne0\) every \(U_x(\gamma)\) has eigenvalue \(1\).
+
+Choose one split spherical place of prime norm outside
+\(\ell\) and the levels of the finite collection.
+Apply Lemma~\ref{lem:denominator-hecke-string} to the eigensystems
+with \(P_{\mathrm{supp}}(b_\pi)\ne0\). Since the
+polynomial \(H_w\) is reciprocal, its value at \(s_w\) then
+vanishes on those eigensystems.
+
+The subspace \(Z\) is stable under the finite label and the
+spherical Hecke operators, since the spanning lifts are
+eigenforms. The good projection and the spherical operators
+commute with their adjoints, so they also preserve \(Z^\perp\).
+It follows from the split-place test that
+\[
+  l_b=\mathcal P_{c_0}y'_b,\qquad
+  w_b=\mathcal P_{c_0}\operatorname{pr}_Zy'_b
+\]
+have the same components on the systems where \(P_{\mathrm{supp}}(b_\pi)\ne0\).
+Indeed, their difference is in \(Z^\perp\), and the part
+in \(\im\mathcal P_{c_0}\cap\ker H_w(s_w)\) is zero by the test.
+The integral label projection in Section~\ref{sec:fit-galois}
+gives \(M_g l_b\) integral at \(\iota\).
+
+Proposition~\ref{prop:fo-lattice-return} now gives an integral
+operator \(V'\) on the lattice at auxiliary level and a diagonal
+Hecke coefficient \(s\) with \(V'l_b=M_g s w_b\).
+This identity is in characteristic zero and its right side
+is a form at the original level. It gives \(M_g^2s w_b\)
+integral on the original lattice. The separator multiplying the
+top coefficient in \(s\) is a unit at \(\pi\). Therefore
+\(G_\pi=s\mathcal P_{c_0}|_Z\) acts diagonally on the spanning
+eigenvectors and satisfies
+\begin{equation}\label{eq:operators}
+ \begin{split}
+ v_\ell\bigl(\iota(M_g^3 G_\pi|_\pi)\bigr)&\le r_{\rm in}B_\ell,\\
+ \iota\!\left(M_g^3
+       \langle y_a,G_\pi\operatorname{pr}_Z y'_b\rangle\right)
+      &\in\OO_{\overline{\Q}_\ell}
+      \qquad(1\le a,b\le d_Z).
+ \end{split}
+\end{equation}
+The scalar in the first line denotes the eigenvalue on \(\pi\).
+In the second line, the first two factors of \(M_g\) are for the
+label and the return. The third pays for the stabilizer orders
+in the original class sum, which divide \(M_g\) by reduction
+at the chosen primes. The left Weyl coordinates are integral
+at the conjugate embedding and the right ones at \(\iota\).
+This gives integrality of every pairing in the second line.
+
+Take a spanning eigenbasis \(z_1,\ldots,z_{d_Z}\) and put
+\(M=M_g^3\), \(\gamma=r_{\rm in}B_\ell\log\ell\). In each diagonal
+position some \(\iota(MG_{z_i})\) has norm \(\ge e^{-\gamma}\).
+Divide the entries at that position by one of maximal norm: cancellation
+modulo the maximal ideal excludes one proper coefficient hyperplane.
+Over the infinite residue field avoid their finite union and lift the
+coefficients integrally. The resulting diagonal operator has
+determinant norm \(\ge e^{-d_Z\gamma}\). By \eqref{eq:operators} its
+pairing matrix is integral, and factors as the left evaluation matrix
+times this operator times the coordinates of the projected vectors.
+Taking determinants proves \eqref{eq:tested-det}.
+
+\subsection{Compression to a Gram determinant}
+
+\begin{corollary}[The compressed Gram determinant]\label{cor:original-level-gram}
+Let \(Z=Z_{j,\xi}\) be the rank-\(r\) cut and let \(B\colon \mathcal T\to V\)
+be a linear map from the tables with their given Weyl products.
+Write \(h=h_j\) for the hook integer of those products. Suppose
+\(B^*|_Z\) is injective and \(BB^*Z\) satisfies
+\eqref{eq:fit-split-test}. Suppose also that, for each embedding
+\(\phi\colon \C\hookrightarrow\C_\ell\), \(B\zeta\) is integral at \(\phi\)
+whenever the conjugate coordinates of \(\zeta\) in every table
+component belong to the Weyl lattices transported at
+\(\phi\circ\mathrm{conj}\). Under the hypotheses of
+Proposition~\ref{prop:original-level-denominator},
+\begin{equation}\label{eq:compressed-gram}
+ \left|\iota\det\bigl(h\operatorname{pr}_ZBB^*|_Z\bigr)\right|_\ell
+       \le\exp(d_ZrB_\ell\log\ell).
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+In each component let \(G\) represent the kernel \(P(Y^{\mathsf t}X)\)
+of the rational Weyl form, and \(F\) the Fischer pairing of the
+integral minor basis. The monomial pairing
+\(\delta_{\alpha\beta}\alpha!\) is integral and makes transposed
+substitutions adjoint. Evaluation at \(1\) sees only the highest
+row weight; its tableaux must use rows \(1,\ldots,i\) in each
+height-\(i\) column, so its line is generated by \(P\), with \(P(1)=1\).
+Thus \((P,q)_{\rm Fischer}=h q(1)\), \(h=(P,P)_{\rm Fischer}\).
+Substitution gives \((P(Y^{\mathsf t}X),q(X))_{\rm Fischer}=h q(Y)\),
+i.e. \(GF=hI\); tensor products multiply the \(h\)'s.
+
+Weak approximation in the unitary group gives rational transports
+\(\delta_c\) into the integral charts simultaneously above \(\ell\)
+(use the open cosets of the inverse representatives). Write \(C_c\)
+for their unitary weight actions. In each component choose \(f_{c,i}\)
+supported there with conjugate coordinates \(C_c^{-1}Fe_i\).
+Thus \(Bf_{c,i}\) is integral at all embeddings, and unitarity
+of \(C_c,\overline C_c\) for the real matrix \(G\) gives
+\[
+ \langle f_{c,i},\zeta\rangle
+    =h\,\overline{(C_c\overline{\zeta_c})_i}.
+\]
+Set \(\lambda_{c,i}(z)=\langle f_{c,i},B^*z\rangle\). Injectivity of
+\(B^*|_Z\) makes these span \(Z^\vee\). Choose a basis of them of
+maximal determinant norm at \(\iota\), with dual vectors \(z_b\).
+By row replacement every \(\lambda_{c,i}(z_b)\) is integral there.
+The display then makes \(hB^*z_b\) integral in the required conjugate
+coordinates, so \(y'_b=hBB^*z_b\) is integral at \(\iota\) and passes
+the split tests. With \(y_a=Bf_{c_a,i_a}\) from the chosen basis,
+the tested matrix is precisely the matrix of
+\(h\operatorname{pr}_ZBB^*|_Z\) in the \(z_b\) basis, proving
+\eqref{eq:compressed-gram}.
+\end{proof}
+
+If \(u\) is the lift with image \(Z\), write its matrix
+in an orthonormal basis of \(Z\). Multiplication of the
+three matrices of the compressed product gives
+\[
+ \det(u^*u)\det(h\operatorname{pr}_ZBB^*|_Z)
+       =h^{d_Z}\det\!\bigl((B^*u)^*(B^*u)\bigr).
+\]
+The determinants on the left are nonzero by injectivity
+of \(u\) and \(B^*|_Z\). This identity is used to replace
+the single-lift volume in the comparison of twists.

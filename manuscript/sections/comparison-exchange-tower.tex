@@ -1,0 +1,345 @@
+\subsection{The constant term for one plane}
+\label{sec:exchange-one-plane}
+Let \(W_+=\mathbb H\oplus W\) and \(V_+=\mathbb H\oplus V\)
+have adapted hyperbolic frames, written \(A\) and \(X\).
+Put \(N=\dim W=2d\), \(r=\dim V\), and \(e=r-d\).
+The complementary rank on both levels is \(b=N-r\).
+Use a fixed integral ordering \(\sigma\) of \(b+r\) and the
+corresponding ordering \(\sigma_+\) of \(b+r+2\). At the marked
+split places, \(P_A=(k_A,I_A,\ell_A)\) has integral inverse, with
+row blocks \(k_A',I_A',\ell_A'\), and similarly for \(X\).
+For an integral \(b\)-by-\(N\) matrix \(s\), the enlarged
+standard row datum on \(\operatorname{Hom}(W_+,V_+)\) is
+\(\chi^{-1}\) of the determinant obtained by stacking \(sI_A'\)
+and the variable rows. It is zero unless this matrix is integral
+and invertible over the local integer rings. The smaller
+datum is defined by the same rule with \(s\).
+Let \(I_+(v';sI_A')\) and \(I(v;s)\) denote the
+two quotient integrals with these data and with splitting
+characters \((a_+,a_+)\) and \((a,a)\), where
+\(a=\nu^{-1}\upsilon_1^d\) and \(a_+=a\upsilon_1\).
+
+The constant term along \(A\) uses quotient probability, pushed forward
+from \(\mathbb A_E^N/E^N\) and \(\mathbb A_E/E\) (center map \(b+\bar b\)).
+For the target Levi \(m_X(c,h)\) acting by \(c^{-1},h,\bar c\), the
+density is \(c_{\rm Iw}|c|_E^{r+1}d^\times c\,dh\,dk\):
+the horizontal and central modular factors are \(|c|_E^{-r}\)
+and \(|c|_E^{-1}\). Here \(c_{\rm Iw}>0\) is fixed, \(d^\times c\)
+is quotient Haar modulo \(E^\times\) with counting measure, \(dh\)
+the given unitary quotient measure, and \(dk\) the fixed maximal
+compact measure.
+
+Let \(m_A(u,g)\) act by \(u,g,\bar u^{-1}\); assume \(u=1\) or \(r=N\).
+The center mean forces the rational vector \(x\in V_+\) contracted with
+\(k_A\) to be isotropic. At \(x=0\) the marked stacked rows all kill
+\(k_A\), so the determinant test vanishes. Unfold the single orbit of
+isotropic lines (Witt extension), writing \(x=\xi k_X,\ \xi\in E^\times\).
+The horizontal change by conjugate transpose and \(\xi\) preserves
+probability on its compact additive quotient. It takes both pairs to
+their common zero term, retaining \(\xi\) on \(k_X k_A'\). Denote
+this slice by \(\mathcal L_+(\xi)\), and its Fourier dual on
+\(\ell_X\ell_A'\) by \(\mathcal L_-(\xi)\).
+Self-dual Poisson summation identifies the periodizations after
+the other zero terms; both converge absolutely at fixed group
+arguments by the mixed-model estimate and both vanish at zero
+by the finite calculation below. Thus the constant term is
+\(c_{\rm Iw}\) times the quotient Iwasawa integral of
+\[
+ \Theta_0(c,h,k)=|c|_E^{r+1}
+ \sum_{\xi\in E^\times}
+ \theta\!\left(\mathcal L_\beta(\xi)
+     \omega_{a_+,a_+}\bigl(m_A(u,g),m_X(c,h)k\bigr)f'\right)
+\]
+with either sign. Compact radical representatives, the primitive-row
+bound and finite receiver volume permit the first integral interchange.
+For unfolding, group by isotropic line before taking absolutes: the
+nonnegative quotient formula bounds the sum of the absolute grouped
+terms by the integral of \(|\Theta_0|\) established below.
+
+The common isotropic coordinates eliminated in the Hom
+space are the three blocks from \(W\) to \(k_X\), from
+\(\ell_A\) to \(k_X\), and from \(\ell_A\) to \(V\).
+The determinant on these coordinates is
+\[
+ D=c^{-(N+1)}\bar u^{r+1}\det(h)/\det(g).
+\]
+The last eliminated coordinate multiplies this determinant by
+\(\overline{cu}\) for \(\mathcal L_+\) and by \((cu)^{-1}\)
+for \(\mathcal L_-\). The mixed-model zero term contributes
+\(\upsilon(\det)^{-1}|\det|_E^{1/2}\) on the eliminated
+coordinates. This follows by changing variables in the
+self-dual Fourier integral and taking its half-density,
+with the splitting character \(\upsilon\). Its angular
+factors agree for the two polarizations because
+\(\upsilon(\bar x)=\upsilon(x)^{-1}\). The two residual slice
+arguments become \(\xi cu\) and \(\xi\overline{cu}^{-1}\),
+respectively. Combining the zero-term multiplier with the two
+splitting characters gives, on putting \(x=cu\),
+\[
+     |u|_E^{r+1}\nu_{\rm bc}(x)|x|_E^{-d-1_{\{\beta=-\}}}
+\]
+times the lower Weil action with characters \((a,a)\).
+In this calculation the contribution of the two new Levi
+determinants to the splitting characters is
+\(a_{+,{\rm bc}}(x)^{-1}=\nu_{\rm bc}(x)\upsilon(x)^{-N-2}\).
+The extra factor is
+\(\upsilon(u)^{r-N}|u|_E^{(N-r)/2}=1\)
+in the stated range of \(u\).
+
+For the fixed Weil scale idele write
+\[
+ \mathbf a_f=\alpha,\qquad \mathbf a_\tau=(2\pi\operatorname{Im}\tau(j_E))^{-1/2}.
+\]
+At \(\mathbf a\,y\), the slice \(\mathcal L_\beta\) has real
+vector \(\mathcal S_\beta(y_\infty)v'\), the mixed-model slice
+at its last coordinate, with the other new coordinates zero.
+Its finite vector is the smaller standard vector times
+\begin{equation}
+  \lambda_\beta G_\chi\,
+  1_{\{y_f\ {\rm integral\ off}\ S\cup\bar S\}}\,
+ \frac{\chi^{-1}_0(y_S)}{\chi^{-1}_0(\varpi_S\bar y_S)} .
+ \label{eq:exchange-line-slice}
+\end{equation}
+Here \(\chi^{-1}_0\) extends the inverse character by zero
+from the local integer units, and the quotient is assigned
+zero if the denominator vanishes. The nonzero \(\lambda_\beta\)
+is the value of the adapted mixed-model vacuum on the
+remaining vacuum. It depends on the two frames and the Weil
+normalization. To verify \eqref{eq:exchange-line-slice}, express the stacked matrix
+in the two adapted frames. In the common order \(1,N,1\)
+the result is block upper triangular, with diagonal
+\(y_S,[s;Y],t\), or \(t,[s;Y],y_S\) in the other
+polarization. The off-diagonal mixed-model integrals at
+frequency zero are over integral lattices of volume one.
+More explicitly, the target change of row coordinates sends
+\((v,z_b,z_r,w)\) to \((z_b,k_Xv+I_Xz_r+\ell_Xw)\),
+with the fixed row orderings applied. If \(Q_\sigma\) is
+this change of rows, then the determinant character of the
+frame change is \(\chi^{-1}(\det(P_A^{-1}Q_\sigma))\)
+and has modulus one. The remaining scalar integral at \(v\in S\)
+is
+\[
+ \int_{\mathcal O_v}(\chi_v^{-1})_0(t)
+                   \psi_{0,v}(\bar y_vt)\,dt
+    =g_v\chi_v(\varpi_v\bar y_v)
+                     1_{\{\varpi_v\bar y_v\in\mathcal O_v^\times\}},
+\]
+where the bar on \(y_v\) reads the conjugate local component.
+Here \(\psi_{0,v}\) has conductor \(\mathcal O_v\), and \(g_v\)
+is the normalized residue Gauss sum for
+\(t\mapsto\psi_{0,v}(\varpi_v^{-1}t)\). Partition into residue
+classes, using translation by \(\varpi_v\mathcal O_v\) to
+obtain zero when the frequency has valuation below \(-1\).
+When the frequency is integral, the sum of the tame
+character is zero. The unit case follows by scaling the
+residue variable. Thus \(G_\chi\) is the product of the
+\(g_v\) times the indicated frame character, and
+\(|G_\chi|^2=\prod_{v\in S}q_v^{-1}\). At all other places
+the vacuum gives the integral support in \eqref{eq:exchange-line-slice}.
+
+Let \(c_0\) be the finite idele supported on \(\bar S\)
+with \(\bar c_0|_S=\varpi_S\), and put
+\(K=c_0^{-1}\mathbf a\), with \(c_0\) extended by one
+at infinity. The factor in \eqref{eq:exchange-line-slice} after
+\(\lambda_\beta G_\chi\) is \(F(y_f c_0)\), where
+\[
+ F(z)=1_{\{z\ {\rm integral\ off}\ S\cup\bar S\}}
+           \frac{\chi^{-1}_0(z_S)}{\chi^{-1}_0(\bar z_S)} .
+\]
+For \(s_0>1\) the absolutely convergent finite integral
+\[
+ \int F(z)\nu_{\rm bc}(z)|z|_{E,f}^{s_0}\,d^\times z
+       =\eta_\beta L^S(s_0,\nu)
+\]
+follows by partition into translates of the finite units indexed by
+integral divisors off \(S\cup\bar S\): the tame factors cancel on
+units and each translate gives its Euler coefficient. The unit mass
+\(\eta_\beta\) uses the finite Haar factor after fixing multiplicative
+Haar at infinity, independent of character and support.
+
+For real \(\sigma_0\) put \(\Theta_{\sigma_0}
+=|cu|_E^{\sigma_0}\Theta_0\). In the \(+\) polarization put
+\(s_0=e+1+\sigma_0\), and in the \(-\) polarization put
+\(s_0=-e-\sigma_0\). Unfold the \(\xi\)-sum against
+\(E^\times\backslash\mathbb A_E^\times\), then use
+\(y=t_\beta(\xi'cu)K^{-1}\), where
+\(t_+(x)=x\), \(t_-(x)=\bar x^{-1}\), and
+\(\xi'=t_\beta(\xi)\). These involutions take rational
+units to rational units and preserve multiplicative Haar.
+Moreover \(\nu_{\rm bc}\circ t_\beta=\nu_{\rm bc}\).
+The finite part after this change of variable is the preceding
+Tate integral. The real part is the integral of the lower
+theta evaluation on
+\[
+  \prod_\tau(a_\tau/|a_\tau|)^{2\mu_\tau}
+                   \prod_\tau|a_\tau|^{2s_0}\,
+  \mathcal S_\beta(a)\,
+        \omega_\infty(1,k_\infty)v'
+        \qquad (a\in E_\infty^\times).
+\]
+Denote the integral of this vector over \(k,a\) by
+\(\mathcal C_\beta(s_0)v'\).
+The finite part of \(k\) fixes the larger standard datum
+under the large splitting character, since left
+multiplication of its variable rows changes the character
+by the inverse factor. For the real integral use the
+mixed-model estimate
+\[
+ (1+\|a\|)^M\,\operatorname{mom}_j(\mathcal S_\beta(a)v)
+       \le C_{j,M}\operatorname{mom}_{j+M}(v).
+\]
+It follows by expressing a real oscillator vector by
+Heisenberg translates of its Gaussian, slicing each
+translated Gaussian, and using the weighted triangle
+inequality. The compact set of \(k_\infty\)-translates has
+uniform moment bounds. Thus each moment is integrable
+at infinity for all bounded \(s_0\) and at zero for
+\(s_0\ge1\). The lower theta evaluation is uniformly
+bounded in \(h\) by a fixed moment times a constant for
+\(g,s\), as its finite standard rows are surjective.
+These bounds justify absolute unfolding for \(s_0>1\)
+and give the formula
+\begin{equation}
+ \int \Theta_{\sigma_0}
+   =\eta_\beta\lambda_\beta G_\chi\,\nu_{\rm bc}(K)
+                     |K|_E^{s_0}L^S(s_0,\nu)\,
+                  I(\mathcal C_\beta(s_0)v';s)(g).
+ \label{eq:exchange-line-mellin}
+\end{equation}
+
+Choose \((\beta,z)=(+,e+1)\) if \(e\ge0\) and
+\((\beta,z)=(-,-e)\) if \(e<0\). Set \(L=z+1\).
+Formula \eqref{eq:exchange-line-mellin} and its absolute-integrability proof
+give convergence for the original periodized integrand
+at \(\sigma_-=-e-L\) and \(\sigma_+=L-e-1\). These have
+\(\sigma_-<0<\sigma_+\). The two endpoints use the two
+polarizations of the same sum. Their absolute values dominate
+the Mellin integrand on the closed intervening interval.
+Consequently the original Mellin integral is absolutely
+convergent and continuous there, and holomorphic for complex
+parameters with real part in the open interval.
+The right side of \eqref{eq:exchange-line-mellin} is continuous as \(s_0\downarrow1\)
+by the mixed-model estimate and the continuation of
+\(L^S(s_0,\nu)\) at one \cite[\S4.4]{TateThesis}. Hence \eqref{eq:exchange-line-mellin} also holds at
+\(\sigma_0=0\) in the critical case \(z=1\), by taking the
+limit of the entire finite Tate factor. This use of
+continuity takes place after periodizing.
+
+Writing \(f_{\rm cone}=\mathcal C_\beta(z)v'\), the constant
+term is \(\gamma I(f_{\rm cone};s)(g)\), where
+\[
+ \gamma=c_{\mathrm{Iw}}\eta_\beta\lambda_\beta G_\chi\,
+                     \nu_{\rm bc}(K)|K|_E^zL^S(z,\nu).
+\]
+The value at one is nonzero by the positive angular weight
+and the Hecke nonvanishing argument for
+\eqref{eq:exchange-normalized-values}. Since
+\(|K|_E=|\mathbf a|_E\prod_{v\in S}q_v\), the Gauss norm and
+the quotient of consecutive products in
+\eqref{eq:exchange-normalized-values} give
+\[
+ |\gamma|^2\Pi_S(\nu,e)
+ = C_{\rm step}\Pi_S(\nu,e+1),\qquad
+ C_{\rm step}=\bigl|c_{\mathrm{Iw}}\eta_\beta
+                       \lambda_\beta|\mathbf a|_E^{z}\bigr|^2>0 .
+\]
+For negative \(e\) the quotient of products is the same
+because \(\Pi_S(\nu,-j)=\Pi_S(\nu,j)^{-1}\).
+All the factors in \(C_{\rm step}\) are independent of the
+tame character and the marked set.
+
+\paragraph{Composition with the small-side term.}
+Use the small kernel with source \(W_+\) and target \(U'\) of
+rank \(b\). The splitting characters are
+\((\nu\upsilon_1^{d+1},\upsilon_1^b)\). Its finite test on
+the opposite halves of the split pairs is the transpose of
+the standard column datum for \(sI_A'\). In the constant
+term at \(m_A(1,g)\), every nonzero isotropic vector in \(U'\)
+has zero contribution. Indeed the corresponding zero-term
+functional is invariant under the translations along that
+isotropic direction in the target mixed model. At a marked
+place the variables in the named datum are surjective onto
+\(U'\), so the row obtained by contracting with the nonzero
+isotropic vector is nonzero on the support. Averaging the
+Heisenberg phase over a sufficiently large compact additive
+subgroup at that place kills this finite test. Such a subgroup
+exists by compact support and avoidance of zero. The zero
+vector contributes the lower standard column datum for \(s\),
+the real slice at zero and the fixed nonzero vacuum factor
+\(v_A\) of the adapted splitting of \(\operatorname{Hom}(W_+,U')\).
+Here \(I_A'I_A=1\) gives the lower finite test. The same
+uniform target bound justifies the two quotient integrals.
+
+Suppose an identity at the enlarged ranks has coefficient \(c_+\)
+and \(D_+|c_+|^2=\Pi_S(\nu,e+1)\ell(\nu)\).
+If \(V_+\) is put in the adapted frame from another model
+of the same signs, move the rational points and the finite
+frame together. This preserves the given group measures and
+multiplies the kernel by a unitary determinant phase
+\(a_{\rm mov}\). With the moved large integral equal to
+\(a_{\rm mov}\) times the original one, the coefficient at
+the smaller ranks is
+\[
+ c=a_{\rm mov}\,v_Ac_+/\gamma,\qquad
+ D_{\rm low}=D_+ C_{\rm step}/|v_A|^2,\qquad
+ D_{\rm low}|c|^2=\Pi_S(\nu,e)\ell(\nu).
+\]
+The real vectors are \(f_{\rm cone}\) and the small slice at
+zero. Successive adapted one-plane removals give the product
+of these relations. The zero slices compose because the
+isotropic coordinates are a direct sum with the same
+self-dual measures.
+
+The same removal is onto on the determinant vectors used
+in the rank-zero specialization. For the lower determinant
+vector let its two sign-block exponents at \(\tau\) be
+\(j_\tau,j_\tau+2k_0\), with \(\mu_\tau=k_0+j_\tau\)
+and \(\dim W_+=2(k_0+q_{W_+})\).
+Extend its linear coefficient matrix \(F_0\) to
+\[
+ G=-\mathbf a_\infty^{-1}(k_Ak_X^*+\ell_A\ell_X^*)
+                          +I_AF_0I_X^*
+\]
+in the real coordinates. The equal-sign determinants use
+this enlarged matrix. On the positive part of the real
+oscillator variables the mixed slice evaluates at
+\(Iu_+-(L+K)a\), where \(I,L,K\) are the middle and
+isotropic blocks of its adapted mixed frame. This follows
+by slicing the Gaussian and its coherent translates.
+In the hyperbolic frame the two extra sign-block
+diagonal entries are both \(a_\tau\). Indeed the added
+two-by-two block is \(a_\tau 1_2\), which is unchanged by
+the unitary change from a hyperbolic to a sign frame.
+The remaining determinant blocks are those of \(F_0\).
+The extra conjugated polynomial factor is therefore
+\(\bar a_\tau^{2\mu_\tau}\) and the Gaussian contributes
+\(\exp(-\sum_\tau|a_\tau|^2)\).
+On the target real compact subgroup the vacuum exponents
+are \(-j_\tau,-j_\tau-2k_0\), canceled by the two
+determinant powers. Multiplying by the cone weight gives
+the original vector times
+\[
+ \exp(-\sum_\tau |a_\tau|^2)
+                 \prod_\tau |a_\tau|^{2(\mu_\tau+z)} .
+\]
+Its integral is finite and strictly positive. Dividing the
+enlarged vector by this integral, including the fixed compact
+volume, gives the claimed preimage.
+
+Finally, in reversing the small pair for the formulation in
+\eqref{eq:comparison-normalized-global-exchange}, choose
+the fixed finite integral idele \(t\) of norm \(-1\), and
+use \((1,t\alpha/\bar\alpha)\epsilon_WY^*\epsilon_U\)
+on the Hom space, where \(\epsilon_W,\epsilon_U\) are its sign
+matrices. This identifies the normalized oscillator models up
+to the fixed phase \(d_{\rm flip}\) of modulus one and preserves
+the unitary quotient measures. Evaluation at the conjugate
+marked half inserts scalar multiplication by \(t\) in the
+column test, hence the phase \(\chi(t)^b\).
+The swapped small kernel with second character
+\(\upsilon_1^b\) is then
+\(d_{\rm flip}\chi(t)^b a(\det g)^{-1}\) times the
+small integral with characters \((a,a)\) in their original
+order. The large kernel with characters \((a,a)\) differs
+from the manuscript's \((a,1)\) by the same
+factor \(a(\det g)^{-1}\).

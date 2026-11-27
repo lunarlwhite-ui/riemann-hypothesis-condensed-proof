@@ -1,0 +1,1099 @@
+\subsection{Complementary forms at the principal level}
+\label{sec:completion-rows}
+
+Use the principal level on the enlarged group to construct a map
+\(r_0\) onto the original principal space. For its test forms \(\phi\)
+and the opposite algebraic forms \(\Xi\) at the principal final level
+of the original group, we prove the identity
+\begin{equation}\label{eq:completion-period}
+ I_\vartheta\int \Xi\,\Theta_\vartheta^{\rm pr}(r_0\phi)\,d\mu
+      =\frac{\alpha}{d(\vartheta)}\,T_\vartheta(\Xi,\phi).
+\end{equation}
+Here \(\Theta_\vartheta^{\rm pr}\) is the chain on all principal-level
+forms, \(I_\vartheta\) is the principal index of the final test,
+and \(\alpha\) is common to all twists. The terminal expression
+\(T_\vartheta\) is a finite sum of the pairings of the two
+definite columns described below.
+
+\paragraph{Restriction at one fixed deeper level.}
+Let \(\mathcal M=(\bar\pi)\) be the product of the marked places,
+with \(\bar\pi\pi=g\). For \(b_1\) as in
+Section~\ref{sec:denominators}, take \(\mathfrak b=\mathcal M^{b_1}\).
+Use principal level \(K(\mathfrak b)\) on the enlarged group
+\(U(Y_0\oplus\langle1\rangle)\). At each infinite place let
+\(C_v,C'_v\) be the unit-vector matrix coefficients of the
+assigned types on \(Y_0\) and on the enlarged group, respectively.
+The smaller type has doubled parameter \(2\lambda_v\) from
+Section~\ref{sec:hermitian-spaces}. The enlarged type is the opposite
+of the parameter \(2\lambda_v+1\), with the last coordinate included.
+
+There is a single real point \(\omega=(\omega_v)_v\) for which
+the restrictions \(y\mapsto \phi((y\oplus1)\omega)\), tested against
+forms of the original small type and level \(K(\mathcal M)\),
+separate that space. We prove this at the stated finite level.
+Put
+\[
+ q_*=(\sqrt g)^{\lceil x\rceil},\quad A_*=r^4,\quad
+ d_*=q_*^{20A_*(f+1)},\quad E_*=(2r+1)^2,\quad L_*=\lceil20b\rceil.
+\]
+For sufficiently large \(x\) the scales give
+\[
+\begin{gathered}
+ 20E_*<A_*,\qquad 2f(r+1)+2\le A_*,\\
+ q_*\ge\max\{10^{12},f,2000(r+L_*+1)^6\},\\
+ q_*\ge g\,c_{\rm cusp}^2,\\
+ 10^{30}(E_*\log q_*)^3\le r^7,\qquad
+ |\bar\pi^{b_1}|_v=(\sqrt g)^{b_1}\ge d_*^{3r+2}.
+\end{gathered}
+\]
+Here \(c_{\rm cusp}=8fr\operatorname{rd}_E+48r^6 f^2N_{\mathfrak D}+1\)
+is the constant for the short-vector displacement at rational
+principal level. Take \(N_{\mathfrak D}=N_1d\). The different
+of \(\Q(\zeta_{N_1d})\) divides \((N_1d)\), so transitivity
+of the different places this integer in the absolute
+different of \(E\). The inequalities follow from
+\(x^5\le r\le3x^5\), \(f\le N_1=O(x^{11}\log x)\),
+\(20\log b\le\log g\le22\log b\),
+and \(b_1\ge b\). Here \(\log q_*=O(x\log b)\)
+and \((\log b)^{100}\le x\). Also \(b\) dominates every fixed
+power of \(x\). The gaps at the two types exceed \(r^7+500(r+1)^3\).
+
+In each real sign basis the first \(k-1\)
+lowest weights of the two positive parameters \(2\lambda_v\) and
+\(2\lambda_v+1\) are zero on positive coordinates. Indeed, in
+dimension \(n=r\) or \(r+1\), the first \(k-1\) weights receive
+the correction \((n-1-2i)/2-(p-1-2i)\), where \(p=n-m/2\).
+The remaining \(m\) and \(m+1\) lowest weights have signs
+\((-1)^i\) in their indicated order and are strictly decreasing
+in \([-3w_0(v),-w_0(v)]\). The gaps \(w_{j+1}-w_j=2r^8\)
+dominate the corrections bounded by \(2(r+1)\).
+Write \(A_i\) for these \(m\) negative weights on the small group,
+and \(B_k\) for the \(m+1\) positive weights of the opposite
+enlarged type, in decreasing order. Reversal of the enlarged
+list preserves its signs, since \(m\) is even. Concatenate the
+\(B\)-list and the \(A\)-list. For each node \(t\) put
+\(D_t=\prod_{s\ne t}|t-s|\), and put
+\(P_i(X)=\prod_{a\ne i}(X-A_a)\), \(P_A(X)=\prod_a(X-A_a)\).
+Use the real matrix with columns
+\[
+ M_{ki}=\frac{\sqrt{D_{A_i}}P_i(B_k)}
+                  {P_i(A_i)\sqrt{D_{B_k}}},
+ \qquad v_k=\frac{P_A(B_k)}{\sqrt{D_{B_k}}}.
+\]
+The leading-coefficient identity for Lagrange interpolation on
+\(2m+1\) decreasing nodes is
+\(\sum_j(-1)^j P(t_j)/D_{t_j}=[X^{2m}]P\) for
+\(\deg P\le2m\). Apply it to \(P_iP_j\), \(XP_iP_j\),
+\(P_iP_A\), and \(P_A^2\). With the indicated sign matrices this gives
+\[
+\begin{gathered}
+ M^*J_B M=J_A,\qquad M^*J_B\diag(B_k)M=J_A\diag(A_i),\\
+ M^*J_Bv=0,\qquad v^*J_Bv=1 .
+ \end{gathered}
+\]
+Thus \(U_v=(M\ v)\), extended
+by the identity on the zero weights, is unitary for the Hermitian
+forms. Take \(\omega_v=U_v^{-1}\). All distinct weights have
+distance at least \(1\) and at most \(6w_0(v)\), so
+\(\|\omega_v\|\le(r+1)^2(6w_0(v))^{2m+1}\) and
+\(\|\omega_v\|^2\le q_*\).
+If \(g'=\omega_v^{-1}(g\oplus1)\omega_v\), the upper block
+of the conjugated large lowest-weight operator is the small one.
+Their weighted traces on \((g-1)^k\) and \((g'-1)^k\) agree
+for every \(k\ge1\).
+
+With \(V_v=\vol\{g:\|g-1\|\le1\}\) in the fixed Haar measure,
+the real periods satisfy
+\begin{equation}\label{eq:completion-restriction-real}
+ \left|\int C_v(g)\overline{C'_v(\omega_v^{-1}(g\oplus1)\omega_v)}
+          \,dg\right|\ge V_v q_*^{-20E_*}.
+\end{equation}
+Here are details of the estimate in this setting. Put
+\(T=E_*\log q_*\) and \(\epsilon=10^{-13}/T\).
+The row identity of \(J\)-unitarity, for \(Z=g-1\), is
+\[
+ 2\Re Z_{ii}=-\sum_j|Z_{ij}|^2
+                  +2\sum_{\epsilon_j\ne\epsilon_i}|Z_{ij}|^2 .
+\]
+There is the same column identity. Weight the identities for
+\(g,g'\) by minus the small lowest weights and the large lowest
+weights and add. The traces cancel. If the sum of their off-sign
+Hilbert--Schmidt squares is at most \(\epsilon^2\), each of the
+row and column projections on the nonzero-weight coordinates has
+norm at most \(\sqrt6\,\epsilon\). The common compression to the
+zero-weight coordinates is \(D\), and \(D^*D-1\) has norm at most
+\(6\epsilon^2\) by the same unitary identity. Multiplying both
+groups on the left by the inverse polar factor on this common
+positive block therefore puts both matrices within
+\(5\epsilon\) of \(1\) in Hilbert--Schmidt norm. Neither
+coefficient changes, as its vector is fixed by the compact group
+on this zero-weight block. The logarithmic phases agree by the
+weighted trace equalities for all powers. Both are imaginary.
+Equation~\eqref{eq:real-gaussian-coeff}, with this \(T\), gives
+a product within \(\frac14 u+4e^{-100T}\) of a real \(u\ge0\).
+In the remaining region the fourth-power decay in
+\eqref{eq:real-coefficient-decay} gives absolute value at most
+\(e^{-100T}\), since \(r^7\ge10^{30}T^3\). Independently the
+absolute value is at most \((2/\|g\|)^{16E_*}\). For the integrand
+\(k(g)\) this yields on both regions
+\[
+ 4|k(g)|\le 8\{\Re k(g)+16q_*^{-50E_*}(2/\|g\|)^{8E_*}\}.
+\]
+Cover \(\|g-1\|\le1\) by at most \(q_*^{18E_*}\) right translates
+of \(\|g-1\|\le q_*^{-8}\), using an operator-norm packing in
+real dimension \(2r^2\) and \(\|g^{-1}\|=\|g\|\).
+On the small ball the two coefficients have modulus at least
+\(1/2\), by the near-identity coefficient estimate, since
+\(\|g'-1\|\le q_*\|g-1\|\).
+The same packing gives
+\(\vol\{\|g\|\le R\}\le(1+4R^2)^{2r^2}V_v\) for \(R\ge1\).
+Dyadic summation bounds the integral of
+\((2/\|g\|)^{8E_*}\) by \(16^{8E_*}V_v\).
+Thus
+\(\Re\int k\ge V_v(q_*^{-18E_*}/8-
+16^{8E_*+1}q_*^{-50E_*})\ge V_vq_*^{-20E_*}\), proving the
+claimed nonvanishing.
+
+To use these periods, suppose \(F\) is orthogonal to all the
+indicated restrictions and put \(S=\sup |F|\).
+Let \(e(u)=\prod_v \deg_v\overline{C_v(u_v)}\) be the smaller
+real coefficient idempotent. The tail estimate gives
+\[
+ J_*=\int |e(u)|\prod_v\|u_v\|^{2A_*}\,du
+        \le(8q_*^{2r^2}2^{2A_*})^f .
+\]
+Indeed \(|C_v(u)|\le(2/\|u\|)^{4A_*}\). Layer integration of
+the square of the normalized coefficient gives
+\(\int\deg_v(2/\|u\|)^{2A_*}\le8q_*^{2r^2}2^{2A_*}\).
+This is the operator-norm packing bound with ball at the
+radius where \(|C_v|\ge1/2\), followed by Schur orthogonality.
+
+At a point \(p\) with first minimum at least \(d_*^{-3r}\),
+take the Poincar\'e series on the enlarged group at level
+\(K(\mathfrak b)\), centered at \((p\oplus1)\alpha\) with real
+\(\alpha\). Divide its restriction period by
+\(\vol K_{U(Y_0)}(\mathfrak b)\). The identity term is
+\[
+ G_\alpha(p)=\int F(pu)
+       \prod_v\overline{C'_v(\alpha_v^{-1}(u_v\oplus1)\omega_v)}\,du .
+\]
+The off-diagonal terms are bounded by
+\[
+ \frac{10 S}{d_*}
+   \prod_v \left(32\|\alpha_v\|^2\|\omega_v\|^2\right)^{A_*}V_v .
+\]
+For this estimate, unfold the rational translates on the quotient
+by \(U(Y_0)\). Their last columns are distinct rational vectors.
+Among translates with nonempty finite support, differences of
+last columns lie in \(\bar\pi^{b_1}\) times the moved lattice of
+\(Y_0\oplus\langle1\rangle\). Their real lengths are at least
+\(d_*^2\), since this lattice has first minimum at least the
+smaller of \(1\) and the first minimum of \(Y_0\).
+The identity translate has last column of length \(1\).
+The complex dimension of the column space is \(f(r+1)\).
+For a nonidentity last column of length \(\lambda\),
+the real decay and the preceding norm-ball estimate bound its
+integrated contribution by \(S L_\alpha(d_*/\lambda)^{A_*}\),
+where \(L_\alpha=\prod_v(32\|\alpha_v\|^2\|\omega_v\|^2)^{A_*}V_v\).
+For the real estimate, split the \(2A_*\)-moment of the
+operator decay into two \(A_*\)-moments. The first is bounded
+by the length of the last column divided by \(d_*\).
+The integral of the second is bounded by \(16^{A_*}V_v\) at
+each place. Indeed if \(\|B( u_0\oplus1)\|\le R\), every
+\(u\) with \(\|B(u\oplus1)\|\le R\) satisfies
+\(\|u_0^{-1}u\|\le R^2\), and the norm-ball packing estimate
+and dyadic summation give the bound uniformly in \(B\).
+The finite coset on the unfolded small group is a translate of
+\(K_{U(Y_0)}(\mathfrak b)\) and so has its exact volume.
+For completeness, divide the columns into shells
+\(2^{k-1}d_*^2\le\lambda<2^kd_*^2\), \(k\ge0\).
+Packing disjoint balls of radius \(d_*^2/2\) gives at most
+\((1+2^{k+1})^{2f(r+1)}\) columns in the \(k\)-th ball. Hence
+the sum of \((d_*/\lambda)^{A_*}\) is at most \(10/d_*\),
+using \(d_*\ge\max(f,20)\) and \(A_*\ge2f(r+1)+2\).
+This proves absolute unfolding and the stated error.
+
+The period is zero by orthogonality. Insert
+\(\alpha=(u\oplus1)\omega\) and integrate against \(e(u)\).
+Fubini and the rank-one identity
+\[
+ \int e(u)F(puv)\,du=\prod_w C_w(v_w)\,F(p)
+\]
+give \(F(p)\) times the product of the integrals in
+\eqref{eq:completion-restriction-real}. Since
+\(32\|\alpha_v\|^2\|\omega_v\|^2
+ \le (2q_*)^3\|u_v\|^2\),
+division by that product gives
+\[
+ |F(p)|\le \frac{10 S}{d_*}\,
+           (2q_*)^{3A_* f}q_*^{20E_* f}J_* < S/2.
+\]
+
+\paragraph{A cusp displacement bound.}
+Let \(F\) be a form of the prescribed discrete-series type on a
+Hermitian space of rank \(r\), fixed by rational principal level
+\(K(M)\). Write \(\lambda(p)\) for its first minimum at \(p\), in
+the combined Euclidean norm over the \(f\) infinite places.
+Choose \(N_{\mathfrak D}>0\) in the absolute different of \(E\), and
+put \(C=8fr\operatorname{rd}_E+48r^6f^2N_{\mathfrak D}+1\).
+If \(0<\delta\le1\) and
+\[
+ \lambda(p)<(\delta/(MC^2))^r ,
+\]
+then \(|F(p)|\) is bounded by the supremum of
+\(|F(pu)-F(p)|\) for \(\max_v\|u_v-1\|\le\delta\) and \(u_f=1\).
+
+Select \(E\)-independent lattice vectors at real successive-minimum
+indices \(1,2f+1,\ldots,2f(r-1)+1\). Their length product to the power
+\(2f\) is bounded by the product of all \(2fr\) minima. Minkowski's
+second theorem on the Euclidean ball, with covolume
+\((\operatorname{rd}_E/2)^{fr}\), bounds their length product by
+\((8fr\operatorname{rd}_E)^{r/2}\). Adjoin a shortest vector and sort
+the \(r+1\) lengths \(s_0,\ldots,s_r\). Since
+\((\prod s_a)^2\le\lambda(p)^2 C^r<(\delta/(MC))^{r+1}\), some
+\(i\le r-i\) has \(s_i s_{r-i}<\delta/(MC)\). The first \(i+1\)
+vectors pair integrally with the first \(r-i+1\), with modulus \(<1\)
+at every embedding, so their spans are orthogonal. Their dimensions
+are at least \(i,r-i\), hence they are a nonzero isotropic space and
+its orthogonal complement. Write \(A,Y\) for integral column frames
+padded to square matrices. Then \(\|A_v\|\le\sqrt r\,s_i\),
+\(\|Y_v\|\le\sqrt r\,s_{r-i}\); let \(J\) be the standard Gram matrix.
+
+For a matrix \(T=YcMA^*\) put
+\[
+ \mathcal E_J(T)=1+2(T-T^*-T^*JT)J .
+\]
+These elements fill the unipotent radical. In Witt coordinates
+\(A\oplus C_0\oplus A^\vee\), \(TJ\) has arbitrary blocks \(B,D\)
+in positions \((1,3),(2,3)\); the three radical blocks of
+\(\mathcal E_J(T)\) are \(2D,-2D^*J_{C_0},2(B-B^*-D^*J_{C_0}D)\).
+Using \(A^*JY=A^*JA=0\) gives the law
+\(\mathcal E_J(S)\mathcal E_J(T)=\mathcal E_J(S+T-S^*JT)\),
+including central parameters.
+
+Approximate any adele by an element of \(E\) with integral finite
+error and archimedean error at most \(4f^2N_{\mathfrak D}\). First
+clear the finite part, then round in \(2f\) independent integers
+of lengths \(\le2fN_{\mathfrak D}\) by transference
+(Lemma~\ref{lem:small-columns}, dual minimum \(\ge N_{\mathfrak D}^{-1}\)).
+Let \(c_0,d_0\) be the resulting entrywise approximants to \(c\)
+and to \(d=-Mc_0^*Y^*JYc\), respectively. Left multiplication by the rational
+\(\mathcal E_J((A d_0-Yc_0)MA^*)\) leaves
+\(T_{\rm res}=(Y(c-c_0)-A(d-d_0))MA^*\).
+Its finite entries lie in \(M\OO\); at infinity
+\(\|T_{\rm res}\|\le8Mr^2f^2N_{\mathfrak D}s_i s_{r-i}\le\delta/6\).
+Since \(\|\mathcal E_J(T)-1\|\le4\|T\|+2\|T\|^2\), each radical
+coset has a representative in \(K(M)\) and in the indicated real ball.
+
+The constant term of \(F=R(e)F\) on this radical vanishes: disintegrate
+real Haar measure along its conjugate, using cuspidality of the real
+discrete-series coefficient on each translate as in
+Section~\ref{sec:seesaw-projections}. The radical quotient has finite
+volume and \(e\) is integrable. Averaging \(F(pu)-F(p)\) over the
+probability quotient with the representatives just obtained proves
+the bound by finite-level invariance.
+
+For first minimum less than \(d_*^{-3r}\), apply the rational
+cusp displacement at \(M=g\), with radius \(d_*^{-2}\), since
+\(g\,c_{\rm cusp}^2\le q_*\le d_*\).
+This displacement bounds \(|F(p)|\) by the supremum of
+\(|F(pu)-F(p)|\) for \(\max_v\|u_v-1\|\le d_*^{-2}\).
+To bound the difference, reproduce \(F\) with \(e\) and translate
+the integration variable. For the product of unit-vector
+coefficients the difference without the formal degrees has
+global Lipschitz bound \(q_*^2d_*^{-2}\) here, by the individual
+bounds \(100(r+L_*+1)^5\|u_v-1\|\) and \(f\le q_*\).
+Its square is bounded by this bound times the sum of the
+absolute values of the two coefficient products. The
+fourth-power tail then bounds the integral of the difference
+with the formal degrees by \(2q_* J_*/d_*\).
+Thus \(|F(p)|\le(2q_*/d_*)J_* S<S/2\) also at these points.
+It follows that \(F=0\).
+
+\paragraph{The initial diagonal period.}
+For \(z=0,1\) write \(V_{a,b}\), \(Z_{a,b}\) for the two grids,
+with respective ranks \(r+(a+b)t\) and
+\(r+1+a(t+1)+b(t-1)\). The path at index \(j\) starts at
+\((0,m)\), descends to \((0,j)\), then lifts to \((j,j)\),
+in both grids. At \((j,j)\) the larger group is the smaller
+one with a line of sign \((-1)^j\) added. Pair the outputs
+by the bilinear integral over the smaller quotient of
+\(F(y)\Phi((y\oplus u^j)g_\infty)\). Here \(u\) is the finite
+flip scalar of the common modulus \(\mathfrak bQ\), and
+\(g_\infty\) is a real point of the larger diagonal group.
+Denote this pairing by \(\mathcal P_j\).
+At place \(v\), use \(\lambda_v(i)\) of
+Section~\ref{sec:hermitian-spaces}, extending its formula to \(i=r\)
+on the larger grid. In grid \(z\) at \((a,b)\) the inherited
+coordinate \(i\) has sign \((-1)^{A_i+\min(A_i,b)}\), where
+\(A_i=(i+1-k)_+\), and all added coordinates have positive sign.
+Before a common shift the doubled parameters in the three blocks
+are
+\[
+ \begin{array}{ll}
+ 2\lambda_v(i),&0\le i<r+z,\\
+ 2w_l(v)+t-1-2s,&1\le l\le a,\quad 0\le s<t+z,\\
+ -2w_l(v)+t-1-2z-2s,&1\le l\le b,\quad 0\le s<t-z.
+ \end{array}
+\]
+The shift is \(-((a+b)\bmod 2)\) on \(V\) and \(1\) on \(Z\).
+Use the opposite of this parameter for the forms on both paths.
+A vertical edge uses the joint harmonic for the displayed
+parameters, with the descent carrying the opposite types.
+A horizontal edge uses the joint harmonic for the opposite
+parameters. In rank \(n\) the splitting character is
+\(\mu_l^0\vartheta^l\upsilon_1^{\lfloor n/2\rfloor}\) on the
+vertical \(V\) and horizontal \(Z\) edges, and
+\(\mu_l^0\upsilon_1^{\lceil n/2\rceil}\) on the other two kinds.
+Here \(l=b+1\) on a vertical edge and \(l=a+1\) on a horizontal edge.
+
+In the matching convention of Section~\ref{sec:seesaw-projections},
+after centering, the doubled inherited entries to be matched are
+\(2(\lambda_v(i)+w_{b+1}(v))+z\) on a vertical edge and
+\(2(w_{a+1}(v)-\lambda_v(i))-z\) on a horizontal edge, with
+opposite values on the dual side of the pair. On a vertical edge
+the sign of an inherited coordinate changes precisely when
+\(A_i>b\), which is also when its centered entry is negative.
+On a horizontal edge both signs agree and all inherited centered
+entries are positive. The entries in the old added blocks have
+positive centered value in each case, since successive \(w_l(v)\)
+differ by \(2h_2\). All matched entries have absolute value greater
+than the rank increment. The new block is the consecutive doubled
+string \(d-1,d-3,\ldots,1-d\), in one of its two orders, where
+\(d=t-z\) vertically and \(d=t+z\) horizontally. The opposite-sign
+gaps exceed the ranks and the moment thresholds of the real
+coefficient estimates, since the ranks are at most \(2n_m\) and
+the gaps between opposite signs in the undoubled parameters are at
+least \(h_2/2\). Thus the projection and rapid-decrease argument of
+that section applies to the grid edges.
+
+Write \(R_*=\OO_E/\mathfrak b Q\),
+\(R_0=\OO_E/\mathcal M Q\), and \(R_1=\OO_E/\mathfrak b\).
+The first row of \(V\) uses \(R_0\). The first row of \(Z\)
+uses \(R_1\), and uses the untwisted characters. At the nodes
+\((0,i)\) set
+\[
+ w_{z,i}=|\mathrm{GL}_{n_{z,i}}(R_z)|,\qquad
+ I_{0,i}=|\mathrm{GL}_{n_{0,i}}(R_*)|,\qquad
+ I_{1,i}=w_{1,i},
+\]
+where \(n_{z,i}\) is the rank at that node. These \(I\)'s are
+the node indices in the common residue groups: the level is
+the identity on the \(V\) first row and is the kernel of
+reduction to \(R_1\) on the \(Z\) first row. The reduction
+\(R_*\to R_0\) reflects invertibility and is onto on matrices.
+Thus
+\[
+ w_{0,i}=\kappa_i I_{0,i},\qquad
+ \kappa_i=\left(\frac{|\OO_E/\mathcal M|}{|\OO_E/\mathfrak b|}
+                                      \right)^{n_{0,i}^2}.
+\]
+In particular \(\kappa_i\) is independent of \(Q\).
+
+Let \(D_z\) denote the first-row descent with each step
+weighted by \(w_{z,i}\). On these first rows the bilinear
+adjunction follows by integrating the same theta kernel
+first in one variable and then in the other, with exactly
+the same factor \(w_{z,i}\) on both sides. The kernel
+convergence with rapidly decreasing forms permits Fubini.
+The weighted chain on the enlarged group is injective at
+\(K(\mathfrak b)\) by the first-arrow doubling argument
+and the undivided square identity of
+Section~\ref{sec:weighted-triangle}. In the enlarged
+triangle the base rank is \(r+1\), each added block has
+size \(t-1\), and the character is untwisted with ceiling
+instead of floor in its rank shift. The ranks of the two
+corners are equal, and their parities are even. Thus the
+same centered lists have the required opposite signs,
+with the unmatched consecutive block of length \(t-1\).
+The first receiver has rank \(r+t>2(r+1)\), and
+the left-inverse test at the deeper modulus gives its
+sharp doubling mass.
+Each step preserves this principal
+level by its inclusion indicator and determinant covariance.
+If a form is orthogonal to the image of \(D_1\), testing
+against the conjugate of its weighted lift makes its squared
+norm zero. Hence \(D_1\) maps the definite space of the larger
+grid onto the enlarged group at \(K(\mathfrak b)\).
+
+Let \(P_{\mathcal M}\) denote probability averaging over
+\(K(\mathcal M)\) on the smaller group. If \(y\) is already
+fixed by \(K(\mathcal M Q)\) and \(s\in K(\mathcal M)\), lift
+the inverse of its reduction modulo \(\mathfrak b\) to an
+element \(v\) supported at the marked pairs. Then
+\(v\in K(\mathcal M Q)\) and \(sv\in K(\mathfrak b)\).
+The diagonal period is invariant under simultaneous
+translation of the two inputs by \(sv\) and
+\(\operatorname{diag}(sv,1)\), by change of the integration
+variable. The larger input is fixed by the latter, and
+\(y\) is fixed by \(v\). Its pairing is therefore unchanged
+by \(R(s)\), and hence by \(P_{\mathcal M}\).
+This proves that restriction at the real point \(\omega\),
+followed by the Petersson projection on the original
+real type and level, represents the diagonal pairing
+even for smaller tests of level \(K(\mathcal M Q)\).
+Denote the composite of this map with \(D_1\) by \(r_0\).
+It is twist-independent and onto by the fixed-depth
+restriction argument.
+
+We give the coefficients in the start of the grid calculation.
+For a residue matrix tuple \(S=(S_e)_e\), write
+\(F_0(S)\) for the period \(\mathcal P_0\) of the two
+unweighted point descents from \(\Xi,\phi\).
+Let \(\Phi_0(F)=\sum_S F(S)\), with one choice
+\(S_e\) per first-row edge reducing to its coordinate inclusion
+in \(R_z\). This replaces each inclusion indicator by the sum
+of its residue indicators in \(R_*\), without changing the
+Schwartz function. In particular
+\[
+ \mathcal P_0(D_0\Xi,D_1\phi)
+       =\left(\prod_{i<m} w_{0,i}w_{1,i}\right)\Phi_0(F_0).
+\]
+Give an edge from \(P\) to \(P'\) its determinant character
+\(\chi_e\), the tame part of the corresponding rank character.
+On the vertical edges it carries \(\vartheta^{i+1}\) in \(V\)
+and is untwisted in \(Z\). On the horizontal edges it is
+untwisted in \(V\) and carries \(\vartheta^{a+1}\) in \(Z\).
+For a tuple of bases \(a\), put
+\[
+ S(a)_e=a_{P'}^{-1}S_ea_P,\qquad
+ \chi_{\mathcal E}(a)=\prod_{e\in\mathcal E}
+           \chi_e(\det a_{P'}/\det a_P).
+\]
+The finite Weil action on a point datum gives exactly
+this ratio. It follows by changing bases along each
+descent that \(F_0(S(a))=\chi_{\mathcal E_0}(a)F_0(S)\)
+when the two final basis changes are identities and
+the larger initial basis change extends the smaller by \(1\).
+
+Choose such bases \(a(\boldsymbol x)\) by taking the
+product of residue cosets modulo the \(I_{z,i}\)-index
+node levels for both rows and all \(i<m\), choosing the
+representatives, and replacing the larger initial matrix
+by the block extension of the smaller one.
+The number of terms is still \(\prod_{z,i<m}I_{z,i}\).
+Take
+\[
+ \Lambda_0(F)=\sum_{\boldsymbol x}
+     \chi_{\mathcal E_0}(a(\boldsymbol x))
+          \Phi_0\bigl(F(S(a(\boldsymbol x)^{-1}))\bigr).
+\]
+At \(F_0\) each character cancels its inverse, so
+\(\Lambda_0(F_0)=(\prod_{z,i<m}I_{z,i})\,\Phi_0(F_0)\).
+For an arbitrary \(F\), translating by an admissible family
+of bases permutes the cosets. The difference of two representatives
+is in the appropriate node level. The raw inclusion sum
+is equivariant under those levels, since their reductions
+are identities in \(R_z\). The larger row is untwisted.
+This proves
+\(\Lambda_0(F(S(a)))=\chi_{\mathcal E_0}(a)\Lambda_0(F)\)
+for any family admissible at the diagonal and final nodes.
+Every nonzero coefficient is a root of unity and the matrices
+on the twisted edges have left inverses. There are at most
+\(q_R^{4m}\) summands, where \(q_R=|R_*|^{(2n_m)^2}\).
+
+The grid period at stage \(j\) includes a factor \(I_{0,m}\)
+from the common modulus in the initial test \(\Xi\).
+Consequently the stage-zero identity is
+\[
+ w_{0,m}\mathcal P_0(D_0\Xi,D_1\phi)
+   =\left(\prod_{i=0}^m\kappa_i\right)
+                  I_{0,m}\Lambda_0(F_0).
+\]
+The first-row adjunction and the definition of \(r_0\)
+identify the left side with
+\[
+ I_\vartheta\int\Xi\,\Theta_\vartheta^{\rm pr}(r_0\phi),
+ \qquad I_\vartheta=w_{0,m}=[K_0:K(\mathcal M Q)].
+\]
+In this identity the test belongs to the principal
+\(K(\mathcal M Q)\) level. The receiving space for the
+chain norm has the larger subgroup \(J_m\), given by
+the marked identity reduction and the block parabolic at \(Q\).
+Its level character is trivial on \(K(\mathcal M Q)\),
+so the same chain vector is fixed and can be tested at that
+principal level. If one computes its class-sum norm there,
+each \(J_m\)-class gives a combined weight multiplied by
+\([J_m:K(\mathcal M Q)]\). The point test uses the principal
+index in \eqref{eq:completion-period}.
+
+\paragraph{The shift from \(j\) to \(j+1\).}
+The path indices and the allowed changes of bases are as
+above at each \(j\). We make the point-sum normalization of
+the square exchange explicit. For a square concatenate its
+two input block matrices into \(Y\), and use the output block
+matrix \(X\) with rows corresponding to the complementary
+coordinate block. Put
+\[
+ \delta_\chi(X,Y)=\chi(\det h)/|\mathrm{GL}_b(R_*)|
+\]
+when \(X\) is the last block of rows of \(h^{-1}\) and \(Y\)
+the first \(b\) columns of \(h\), and put it equal to zero
+otherwise. The square's \(\chi\) is the inverse of the
+product of its two adjacent edge characters.
+The two orders of the lifts satisfy the square law on
+partner data, with scalar \(\kappa/c_{\square}(\vartheta)\).
+Thus if one block of \(Y\) has a left inverse, its lifted
+value in the old order is this scalar times the sum, over \(X\),
+of \(\delta_\chi(X,Y)\) times the new-order value. Indeed \(Y\)
+can be completed to an invertible matrix, and the sum over
+all bases \(Yh\) in the kernel formula gives its determinant
+covariance, with \(|\mathrm{GL}_b(R_*)|\) cancelling.
+If a left inverse of \(Y\) is supported on one block, stacking
+it over \(X\) gives an invertible matrix after multiplication
+by the completing matrix. Its inverse gives a left inverse
+of the opposite block of \(X\).
+
+For the weighted tuple sum this formula can be used with
+coefficients that are roots of unity. In each free orbit
+of \(Y\) under changing its \(b\) columns, choose one
+representative. Multiply the graph kernel by the function
+which is \(|\mathrm{GL}_b(R_*)|\) at the representative
+and zero elsewhere. Its probability mean on every orbit
+is \(1\). The graph covariance is
+\[
+ \delta_\chi(f^{-1}Xg,g^{-1}Yh)
+ =\chi(\det f\,\det h/\det g)\,\delta_\chi(X,Y).
+\]
+Therefore inserting this function gives the same value in
+the tuple sum after averaging the column basis, using
+\(\Lambda(F(S(a)))=\chi_{\mathcal E}(a)\Lambda(F)\).
+For the square with the extra line the basis change on
+that line is \(1\), so the additive Fourier factor there
+is unchanged during this averaging. The new coefficient,
+if nonzero, is the indicated determinant character times
+the additive Fourier character. Both have finite order.
+The two new matrix choices give at most \(q_R^2\) terms.
+The substitution of this same covariance in the tuple
+sum proves equivariance for the new path, since the two
+pairs of opposite edges have the same characters.
+
+Moving one descent past \(j\) lifts on the \(V\) path,
+and moving the other past \(j\) lifts on the \(Z\) path,
+each requires \(j\) applications of this square formula.
+They give scalars \(\kappa_{j,z}/c_{j,z}(\vartheta)\)
+with \(c_{j,z}\) costing \(j\) squares, and add \(2j\) matrix
+choices to the exponent in each grid. At the diagonal
+crossing use the complementary-rank square once more.
+One line has sign \(-(-1)^j\) and is changed to its
+opposite sign at the next diagonal. On this rank-one
+factor the reversal formula is
+\begin{equation*}\tag{\ref*{eq:completion-period}a}\label{eq:completion-grid-flip}
+ \theta^{\langle-u_0\rangle,V'}[D,P](k,y)
+   = c_{j,\mathrm f}(\vartheta)\,
+     \theta^{V',\langle u_0\rangle}[\widehat D,P'](y,ku),
+ \qquad
+ |c_{j,\mathrm f}|^2\,|R_*|^{\operatorname{rk}V'}=1.
+\end{equation*}
+Here \(u_0=(-1)^{j+1}\), \(V'=V_{j+1,j}\),
+\(k=(1,u^j)\), and \(s'=\operatorname{rk}V'=r+(2j+1)t\)
+is even. The input characters are
+\((1,\mu_{j+1}^0\upsilon_1^{s'/2})\). The output characters
+are \((\mu_{j+1}^0\vartheta^{j+1}\upsilon_1^{s'/2},\upsilon_1)\).
+Use the unnormalized finite Fourier transform
+\(\widehat D(Y)=\sum_X D(X)\psi(\tr(YX))\).
+Here \(\psi\) is the primitive residue character transported by
+the opposite-line polarization, including the unit change of
+coordinate on that line. The Fourier coefficients below use the
+same character at this crossing.
+Take \(P'\) to be the signed transpose for the corresponding
+opposite real polarization. This is the
+line case of opposite-pair Fourier inversion. The ratio
+of its squared modulus to the untwisted one is an integral
+power of \(\operatorname N Q\).
+\paragraph{Pullback of the period in the real variable.}
+For \(\mathbf x=(\vartheta,\Xi,\phi)\), let \(P_j(g;\mathbf x)\) be the period
+\(\mathcal P_j\) of the two path outputs, with \(I_{0,m}\Xi\) in
+the first input, combined by the tuple functional \(\Lambda_j\).
+Here \(g\in U(Z_{j,j})_\infty\). At each step we choose
+\(\Lambda_{j+1}\) by the preceding finite matrix operations.
+For any numbers \(\mathcal T(\mathbf x)\), we will use the implication
+\begin{equation*}\tag{\ref*{eq:completion-period}b}\label{eq:completion-pullback}
+ \begin{aligned}
+ &\bigl[\forall q\in U(Z_{j+1,j+1})_\infty\ \exists b_{j+1}(q)\in\C\
+           \ \forall\mathbf x\quad P_{j+1}(q;\mathbf x)=b_{j+1}(q)\mathcal T(\mathbf x)\bigr]\\
+ &\quad\Longrightarrow\quad
+  \bigl[\forall g\in U(Z_{j,j})_\infty\ \exists b_j(g)\in\C\
+           \ \forall\mathbf x\quad P_j(g;\mathbf x)=b_j(g)\,\mathcal T(\mathbf x)/d_j(\vartheta)\bigr].
+ \end{aligned}
+\end{equation*}
+
+We use right convolution on the real receiving group, in the
+convention
+\[
+ R(a)F(y)=\int a(q)F(y(q,1))\,dq .
+\]
+On any grid edge let \(L_Q\) denote the lift with an arbitrary real
+polynomial \(Q\) and the same finite datum as the lift \(L\) with the
+edge harmonic. There is \(a_Q\in C_c\) on the real receiving group
+such that \(L_Q=R(a_Q)L\) on the specified source type. The function
+\(a_Q\) is independent of the finite datum and the twist. Indeed,
+the source coefficient idempotent projects to the chosen source
+coefficient line tensored with the corresponding target series.
+The Cartan calculation of Section~\ref{sec:comparison-rallis}
+shows that the projected harmonic is nonzero. By the real correspondence
+it spans the highest line in the target lowest type. For a projected polynomial
+vector take the finite sum of its target compact types. The projection
+of the real translates of the projected joint harmonic spans that
+finite-dimensional space, by irreducibility of the target series.
+Average a finite spanning set of those translates against smooth
+probability bumps supported in sufficiently small neighborhoods of
+the translating points. Their compact-type projections still span.
+The compact-type projector is convolution on the maximal compact
+group by a finite sum of dimension-weighted conjugate characters.
+Composing it with the bumps gives a compactly supported smooth
+convolution on the real group. This expresses the projected
+polynomial vector exactly as the action on the projected joint
+harmonic of such a convolution. Right covariance of the theta kernel
+gives \(R(a_Q)\) in the stated convention.
+The coefficient-moment argument of
+Section~\ref{sec:seesaw-projections} justifies insertion of the
+source idempotent on each edge.
+
+We spell out the implication used in both seesaws. In a double
+integral with outer variable \(y\) and inner variable \(z\), write the
+kernel identity at the identity real translate as
+\[
+ N(y)\theta_{-}[p](J(y),z)=M(z)\theta_{+}[Q](y,J'(z)).
+\]
+The finite data on the two sides may depend on the tuple. The
+weights \(N,M\) are moderate and the maps \(J,J'\) have polynomial
+height bounds. For forms \(F(y),G(z)\), integrating against this
+product, and applying \(L_Q=R(a_Q)L\), gives the exact identity
+\begin{equation*}\tag{\ref*{eq:completion-period}c}\label{eq:completion-seesaw-convolution}
+ \begin{aligned}
+  &\int N(y)F(y)(D_pG)(J(y))\,dy\\
+  &\qquad=\int a_Q(q)\left(\int M(z)G(z)(LF)(J'(z)(q,1))\,dz\right)dq,
+ \end{aligned}
+\end{equation*}
+where \(D_p\) is descent with the kernel on the left. In these
+integrals the forms are rapidly decreasing and bounded. For a
+real theta vector \(v\) and fixed finite datum, the bound on the
+kernel is \(O(\|v\|H_1^A H_2^A)\), in the oscillator norm of
+Section~\ref{sec:seesaw-projections}, with \(H_1,H_2\) the
+reciprocals of first minima cut off below at \(1\). For this
+bound apply the height-reducing dilations of
+Section~\ref{sec:exchange-top} in both arguments and then use
+rational reindexing on the bounded-height set. The dilations and
+their inverses lie in a fixed compact set and there are
+\(O(1+\log(H_1H_2))\) of them, giving the polynomial bound by
+boundedness of the oscillator operators on compact sets. Block
+inclusion with a fixed line multiplies height by at most its
+fixed height, since the minimum of the direct sum is the smaller
+of the two minima. Reindexing the basis preserves the height.
+Hence the rapid decrease of \(F,G\) times the moderate weights
+dominates the kernel by an integrable product on the two
+finite-volume quotients. In the convolution integral, absolute
+convergence follows also from
+\[
+ \|a_Q\|_1\|LF\|_\infty\int |M(z)G(z)|\,dz<\infty .
+\]
+On an intervening square one takes a Petersson product of the
+two convolutions on the middle group. For forms of the same type
+with coefficient idempotent \(e_M\), Schur orthogonality gives
+\[
+ \langle R(a)F,R(b)G\rangle
+ =\langle F,G\rangle
+   \int\!\!\int \overline{a(h)}b(k)
+       \frac{\overline{e_M(h^{-1}k)}}{e_M(1)}\,dk\,dh.
+\]
+Indeed, right invariance reduces the inner product of translates
+to the translate by \(h^{-1}k\), whose coefficient on the fixed
+vector line is \(\overline{e_M(h^{-1}k)}/e_M(1)\). The coefficient
+is bounded and the convolution functions are integrable. The
+point kernels use the same product estimate when a form on the
+middle group supplies rapid decrease.
+For the integrals with no form on the middle group, the partner
+data are left invertible on the column side and surjective on the
+row side. The decay from the Heisenberg difference estimate of
+Section~\ref{sec:exchange-top} then bounds the kernel uniformly in
+that variable, with polynomial height growth in the two corner
+variables. Their rapidly decreasing test forms and the finite
+quotient volumes again give an integrable bound. Thus the changes
+of integration order in the square and in
+\eqref{eq:completion-seesaw-convolution} are valid.
+
+If the new weighted periods at all their real points are
+\(b(q)\mathcal T(\mathbf x)\), the old weighted period in
+\eqref{eq:completion-seesaw-convolution} is
+\(\mathcal T(\mathbf x)\int a_Q(q)b(q)\,dq\). When \(\mathcal T\) has a nonzero coordinate,
+define \(b(q)\) by that coordinate of the period divided by the
+corresponding \(\mathcal T(\mathbf x)\). This is continuous by dominated
+convergence and bounded by the integrable bound for the inner
+period. If \(\mathcal T\equiv0\), one may take \(b=0\). Finite tuple sums
+commute with every integral above. Right translation of the
+descent output by any real \(g\) replaces \(p\) in its kernel by
+the Weil translate of its real vector by \((g,1)\), leaving the
+finite datum fixed. The original double integral is continuous
+linear in that vector by the same integrable bound. The translated
+polynomial vector is Schwartz. Its Hermite expansion converges in
+Schwartz seminorms, as one sees by applying powers of the harmonic
+oscillator to estimate the coefficients. The Gaussian coefficient
+norm is continuous in these seminorms, so finite polynomial vectors
+approximate the translated vector in this norm. Thus identities on
+a spanning set of polynomials imply the same common scalar relation
+for every translate. Indeed, project to
+any finite set of triples \(\mathbf x\). The line spanned by the
+corresponding values of \(\mathcal T\) is closed. Taking the limit on a
+set containing one fixed nonzero coordinate and any other
+coordinate gives a single coefficient for every triple.
+
+Here are the two applications of this calculation. Put
+\(A=V_{j,j}\), \(B=Z_{j,j}\), \(C'=Z_{j,j+1}\),
+\(C=V_{j+1,j}\), \(D=V_{j+1,j+1}\), and \(E'=Z_{j+1,j+1}\).
+There is a sign-preserving coordinate identification
+\(e:U(C')\to U(C)\): their ranks are \(r+(2j+1)t\) and their
+negative indices are both \(\lfloor(m-j)/2\rfloor\). Use this
+identification on the finite matrix arguments as well. Let
+\(J_j(y)=y\oplus u^j\) in \(U(B)\) and
+\(J_{j+1}(z)=z\oplus u^{j+1}\) in \(U(E')\), with the sign
+bases at the two diagonals understood.
+
+After moving the two descents, the smaller input on \(A\) has
+just descended from \(V_{j,j+1}\), and the larger input is the
+descent from \(C'\) to \(B\). Factor a polynomial of the latter
+kernel as \(Q\) on the \(A\)-columns times \(p\) on the extra
+column, and split its point matrix into an \(A\)-block and a
+column \(X_L\). Such products span the polynomials. Restriction
+along \(J_j\) factors the kernel into the kernel for \((A,C)\),
+at \((y,e(z))\), times the line kernel of
+\eqref{eq:completion-grid-flip}. On reversing the line write
+\(W_{p,D_L}(z)\) for the kernel of \((C,\langle(-1)^{j+1}\rangle)\)
+at \((e(z),(1,u^{j+1}))\), with the signed transpose of \(p\) and
+line datum \(D_L\). This is a moderate function of \(z\).
+In \eqref{eq:completion-seesaw-convolution} we have
+\(N=1\), \(J=J_j\), \(J'=e\), and
+\(M=c_{j,\mathrm f}W_{p,\widehat{\mathbf1}_{X_L}}\).
+The receiving group for the convolution is \(U(C)_\infty\).
+Here the first splitting character on the old extra line is
+trivial, and the shared untwisted rank shifts on \(A,B\) agree
+because their ranks are odd and even, respectively, and differ by
+one.
+
+In this intermediate period expand the line datum as
+\[
+ \widehat{\mathbf1}_{X_L}=\sum_k\psi(\tr(kX_L))\mathbf1_k.
+\]
+For each \(q\in U(C)_\infty\) the square identity changes the
+path from \(V_{j,j+1}\) through \(A\) to \(C\) into the path
+through \(D\) to \(C\). Its scalar is
+\(\kappa_{j,\square}/c_{j,\square}(\vartheta)\).
+The new tuple has one matrix in the edge into \(D\) and one in
+the edge into \(E'\). In the latter matrix the row block over
+\(D\) is the residue datum for the descent \(D\to C\) and the
+remaining row is the new \(k\). The determinant kernel with the
+Fourier factor \(\psi(\tr(kX_L))\), and the orbit normalization
+above, give precisely \(\Lambda_{j+1}\). These choices are
+independent of the real polynomial and translate.
+
+For the resulting intermediate period use the seesaw with
+\(N=W_{p,\mathbf1_k}\), \(J=e\), \(M=1\), and
+\(J'=J_{j+1}\). A polynomial \(Q\) for the descent from \(D\)
+to \(C\), multiplied by the signed transpose of \(p\) on the
+extra row, supplies the real polynomial for the lift from
+\(C'\) to \(E'\). The direct-sum identity for its kernel is the
+matching identity for this seesaw with scalar one.
+Indeed the large target splitting character gains precisely
+\(\upsilon_1\) from the extra row, since \(D\) has odd rank and
+the rank of \(E'\) is one more. The convolution group now is
+\(U(E')_\infty\). Thus whenever the hypothesis of
+\eqref{eq:completion-pullback} holds, the intermediate period
+after the square has coefficient obtained by integrating
+\(b_{j+1}(q)\) against that convolution, first for polynomial
+descent data at the identity and then for every real translate
+in \(U(C)_\infty\) by the density argument. The first seesaw
+pulls this intermediate coefficient back to every real point
+of \(U(B)\) by the same argument. The two path descents and the
+square contribute their fixed numerators
+\(\kappa_{j,0}\kappa_{j,1}\kappa_{j,\square}\) to \(b_j\).
+The multiplier depending on the twist is
+\[
+ d_j(\vartheta)^{-1}
+   =\frac{c_{j,\mathrm f}(\vartheta)}{c_{j,0}(\vartheta)
+             c_{j,1}(\vartheta)c_{j,\square}(\vartheta)}.
+\]
+This proves \eqref{eq:completion-pullback}.
+
+The numerator factors have costs \(j,j,1\), and the
+denominator costs zero. On a grid square \((a,b)\) the
+complementary character is
+\((\mu_{a+1}^0\mu_{b+1}^0\vartheta^{h+1})^{-1}\) with \(h=b\)
+on \(V\) and \(h=a\) on \(Z\). We may bound the cost by \(4j+2\),
+the common allowance for the increase in tuple exponent.
+The path integrals and these scalars are defined for
+\(\eta=\vartheta^{j+1}\) on the twisted square with the same
+\(Q\) in all moduli. Iteration gives
+\(d(\vartheta)=\prod_{0\le j<m} d_j(\vartheta)\) and
+tuple order \(4m+2m^2\). Therefore
+\[
+ \operatorname{ht}\bigl(|d(\vartheta_\iota)/d(1)|^{-2}\bigr)
+       \le4m^2t x^{999}.
+\]
+
+\paragraph{Conversion on the definite columns.}
+Write \(I^{\rm end}_{z,a}\) for the node index at \((a,m)\)
+in the common residue group. The starting value
+\(I^{\rm end}_{0,0}\) is \(I_{0,m}\). Every other
+\(I^{\rm end}_{z,a}\) equals the order of its general linear
+group over \(R_1\) and is independent of the twist.
+Let \(n^{\rm end}_{z,a}\) be the rank of the group at \((a,m)\).
+For any of these definite groups, write \(K\) for its node level,
+\(I_K=[K_0:K]\), and set
+\begin{equation*}\tag{\ref*{eq:completion-period}d}\label{eq:completion-class-average}
+ \mathcal I_K f=\sum_{c\in\operatorname{Cl}(K)}
+    \frac{1}{|\operatorname{Aut}_K(c)|}\int_K f(ck)\,dk_K,
+ \qquad dk_K=I_K\,dk|_K .
+\end{equation*}
+Here \(dk\) is the finite Haar measure with \(\vol K_0=1\), so
+\(dk_K\) is a probability measure. The integrand on the finite
+quotient is left invariant under rational points and smooth on the
+right. For a subgroup \(K'\subset K\) fixing it, the compact average
+is the mean over \(K/K'\). Decomposing each double coset into the
+\(K'\)-classes gives \(\mathcal I_K f=[K:K']^{-1}\Sigma_{K'}f\),
+with the class weights of \eqref{eq:exchange-class-level}.
+
+For a fixed tuple let \(E_{z,a}\) be the algebraic chain of point
+lifts from \((0,m)\) to \((a,m)\), with the scaled vacuum at each
+edge. Each point lift is \(\mathcal I_{K^{\rm end}_{z,a}}\) applied
+to the product of its polynomial matrix kernel with the source
+value. Compact Schur orthogonality for the two highest-vector
+coefficients gives the reciprocal of the source Weyl dimension.
+Their joint harmonic is proportional to the coefficient of the
+polynomial matrix kernel, with a fixed proportionality at infinity.
+The finite part of the analytic measure has mass
+\((I^{\rm end}_{z,a})^{-1}\) on the node level. Hence the analytic
+edge is \(\beta_{z,a}/(I^{\rm end}_{z,a}
+\nu_{\rm vac}^{\,n^{\rm end}_{z,a}n^{\rm end}_{z,a+1}})\)
+times the analytic vector of the algebraic edge, where
+\(\beta_{z,a}\) is fixed and \(\nu_{\rm vac}\) is the vacuum scale.
+In particular the unweighted analytic chain through \(a\) is
+\(C_{z,a}I^{\rm end}_{z,a}/I^{\rm end}_{z,0}\) times the analytic
+vector of \(E_{z,a}\), with
+\[
+ C_{z,0}=1,\qquad
+ C_{z,a+1}=\frac{\beta_{z,a}C_{z,a}}
+ {\nu_{\rm vac}^{\,n^{\rm end}_{z,a}n^{\rm end}_{z,a+1}}
+     I^{\rm end}_{z,a+1}(1)} .
+\]
+The finite probability means occur even for a tuple whose individual
+point kernels have smaller stabilizing levels.
+
+At the final diagonal we compare the displayed doubled parameter of
+\(V\) with the opposite of that of \(Z\). At each place, the
+positive added block of \(V\) centered at \(2w_l\) has \(t\) entries.
+The opposing \(Z\) block has \(t-1\) entries placed between them.
+The steep \(Z\) entries \(2w_{l+1}-2h_2-1\), for \(1\le l\le m\),
+each precede the corresponding block in descending order. They lie
+between adjacent centers, since \(w_{l+1}-w_l=2h_2\). The steep
+\(Z\) entry \(2w_1-2h_2-1\) precedes the remaining \(k-1\) bounded
+entries on each side. Those entries on \(Z\) are the entries on \(V\)
+shifted down by one, after reversing their order before negation.
+On the negative side the steep \(V\) entry \(2h_2-2w_l\) precedes
+the block centered at \(-2w_l\). There the \(t+1\) entries of \(Z\)
+surround the \(t\) entries of \(V\). These lists alternate from
+the largest \(Z\) entry to the smallest \(Z\) entry. This gives
+the compact branching of the larger weight to the dual of the
+smaller one. Expanding the highest minors in the extra row gives
+the integer branching map, choosing the number of columns meeting
+that row from the differences of successive interlaced weights.
+Compose it with integral duality to obtain the matrix
+\(B_{\rm end}\). Its extra-line determinant exponents \(L_v\) are
+bounded by the number of boxes plus the absolute determinant
+exponent of the larger weight.
+
+Write \(\rho_0,\rho_1\) for the two real Weyl actions in the scalar
+coefficient realizations, with highest-vector functionals
+\(\ell_0,\ell_1\). For every \(q\in U(Z_{m,m})_\infty\), compact
+averaging over \(U(V_{m,m})_\infty\) gives
+\[
+ \begin{aligned}
+  &\int \ell_0(\rho_0(a^{-1})v_0)\,
+       \ell_1(\rho_1(q^{-1}(a^{-1}\oplus 1))v_1)\,da\\
+  &\qquad=\beta(q)\,v_0^{\mathsf t}B_{\rm end}v_1
+     \qquad\text{for all }v_0,v_1.
+ \end{aligned}
+\]
+Indeed the integral projects the two functionals onto their
+one-dimensional invariant branching space. Only the larger real
+functional is translated by \(q\). Thus \(\beta(q)\) is independent
+of both finite point values and \(\vartheta\), and the diagonal
+period for algebraic inputs is \(\beta(q)/I^{\rm end}_{0,m}\) times
+\(\mathcal I_{K^{\rm end}_{0,m}}\) of the branching pairing of their
+point values. Its larger argument is \(\diag(h,u^m)\) if its smaller
+argument is \(h\). For the two chains, let \(T_\vartheta(\Xi,\phi)\)
+be this algebraic class integral of the point chains \(E_{z,m}\),
+combined by \(\Lambda_m\), which is the tuple functional at stage
+\(m\). The factor \(I_{0,m}=I^{\rm end}_{0,0}\) in \(P_m\) gives
+the exact terminal identity, for every \(q\) and every triple.
+\begin{equation*}\tag{\ref*{eq:completion-period}e}\label{eq:completion-end-real-period}
+ P_m(q;\vartheta,\Xi,\phi)
+  =\underbrace{\beta(q)\,C_{0,m}C_{1,m}
+       \frac{I^{\rm end}_{1,m}}{I^{\rm end}_{1,0}}}_{b_m(q)}
+     T_\vartheta(\Xi,\phi).
+\end{equation*}
+Indeed the first-column ratio \(I^{\rm end}_{0,m}/I^{\rm end}_{0,0}\)
+cancels the first-input index against the final measure factor
+\((I^{\rm end}_{0,m})^{-1}\). The other column's ratio occurs once,
+and is independent of the twist. Each compact mean in
+\eqref{eq:completion-class-average} has mass one.
+
+To expand \(T_\vartheta\), keep the compact means at the intermediate
+nodes and final diagonal inside each tuple until summing over the
+tuples. Under changes of finite frames at these nodes, let \(a_P\)
+be the reductions of the compact elements. The finite action on
+the point kernel sends the datum for \(S\) to that for \(S(a^{-1})\)
+with scalar \(\chi_e(\det a_{P'}/\det a_P)\) at edge \(e:P\to P'\).
+The starting values are fixed at their levels. At the final
+diagonal the frame changes are paired by block extension with
+\(1\) on the line, which fixes the branching pairing. Thus the
+product of the edge scalars is canceled by
+\(\Lambda_m(F(S(a^{-1})))=\chi_{\mathcal E_m}(a)^{-1}\Lambda_m(F)\).
+Rational frame changes cancel between adjacent kernels and at the
+pairing by Weyl equivariance. Therefore for fixed class representatives
+the combined integrand is constant in all these compact variables.
+Its probability mean equals its value at the identities. The
+remaining class weights are all \(1\), by the trace argument in
+Section~\ref{sec:hermitian-spaces}, since the levels lie in principal
+level at the marked places and the ranks are at most \(2n_m\).
+This gives a sum of at most
+\[
+ q_R^{4m+2m^2}
+ \prod_{a=0}^{m}\#\operatorname{Cl}(K_{0,a}^{\rm end})
+ \prod_{a=0}^{m-1}\#\operatorname{Cl}(K_{1,a}^{\rm end})
+\]
+terms, weighted only by the tuple's root-of-unity coefficients.
+
+For integral inputs the derivative operators on the
+scaled vacuum are integral after multiplication by the
+same fixed integer at each step:
+\[
+ \nu_0=(g^{b_1})^{2f(2n_m)^2}(d\,g^{b_1})^{b_1r^4}.
+\]
+Indeed the finite Fourier expansion of an indicator at
+rank pair \(s,s'\) costs \((g^{b_1})^{2fss'}\) to put it
+in the standard integral vacuum module away from
+\(\operatorname NQ\). In that module the integral jet
+estimate costs \((d\,g^{b_1})^B\) for \(B\) boxes.
+The displayed common integer is a multiple of these
+two factors because \(s,s'\le2n_m\) and \(B\le b_1r^4\). The modulus divides
+the rational ideal generated by \(\operatorname NQ\,g^{b_1}N_1\).
+At a place prime to \(\operatorname NQ\), both the flip scalar
+and its inverse are integral after multiplying by
+\(g^{b_1}N_1\): its finite parameter is the quotient of
+the conjugate of the modulus generator times \(\alpha\)
+by the original, and \(N_1\alpha,\alpha^{-1}\) are integral.
+Consequently multiplication by
+\[
+ N_{\rm end}=\nu_0^{2m}\prod_v
+                        (g^{b_1}N_1)^{m|L_v|}
+\]
+clears every term on either grid and in the branching
+pairing. The ranks are at most \(2n_m\), the number of
+boxes is at most \(b_1r^4\), and the determinant exponents
+are bounded by \(\lceil20b\rceil\). The integral vacuum
+derivative estimate and these bounds give
+\(\log N_{\rm end}\le x^{99}b^2\). For \(\vartheta=1\)
+each derivative operator and the branching pairing have
+norms at most \(\exp(x^{99}b^2)\).
+For the terminal class counts use the Gram and overlattice
+count of Section~\ref{sec:short-comparison} in rank at most
+\(2n_m\). At the trivial twist these levels contain the
+rational principal subgroup of modulus \(g^{b_1}\).
+The logarithm of each count is
+\(O(f^2 n_m^2\log x+fn_m^2b_1\log g)\), which is
+at most \(x^{99}b^2\) since \(b_1=O(b)\). The number of tuple choices is
+\(|R_*|^{(2n_m)^2(4m+2m^2)}\). These factors, with the
+two grids of length \(m\), give after every conjugation
+\[
+ |\sigma T_1(\Xi,\phi)|
+       \le\exp(x^{200}b^2)\sqrt{B_\Xi B_\phi},
+\]
+where \(B_\Xi,B_\phi\) bound the squared point norms of
+the original two algebraic inputs at the displayed embedding \(\sigma\).
+
+\paragraph{Point tests and complementary rows.}
+Starting with \eqref{eq:completion-end-real-period}, apply
+\eqref{eq:completion-pullback} backwards with the successive
+products of the \(d_j\)'s in the denominator. The resulting
+function \(b_0\) is defined on \(U(Z_{0,0})_\infty\) and satisfies
+\[
+ P_0(g;\vartheta,\Xi,\phi)
+   =b_0(g)T_\vartheta(\Xi,\phi)/d(\vartheta)
+ \qquad (g\in U(Z_{0,0})_\infty).
+\]
+Evaluating at the restriction point \(\omega\) in the stage-zero
+identity gives \eqref{eq:completion-period} with
+\(\alpha=(\prod_{i=0}^m\kappa_i)b_0(\omega)\). Each \(\kappa_i\)
+is a positive ratio of indices. If the original space is zero the
+completion is empty. Otherwise take a nonzero form in that space
+and a preimage \(\phi\) under \(r_0\). At \(\vartheta=1\) the chain
+is injective, so its image is nonzero on some definite class.
+The opposite-weight point form on that class can be chosen with
+nonzero pairing, by the nondegenerate Weyl duality below. The left
+side of \eqref{eq:completion-period} is therefore nonzero for this
+test, proving \(\alpha\ne0\).
+
+Use a spanning set of short integral point forms \(\phi\)
+on the enlarged definite input at \(K(\mathfrak b)\).
+The Weyl lattice transference bound gives squared conjugate
+point norms at most \(\exp(x^{99}b^2)\), as it uses rank
+at most \(2n_m\) and at most \(b_1r^4\) boxes.
+Take an opposite-weight point form \(\Xi\) on the smaller
+definite group at its principal \(K(\mathcal M Q)\) level,
+supported at the class \(h\) with value \(v\).
+Schur orthogonality for the unit highest line makes
+\(I_\vartheta\int\Xi\,\Theta_\vartheta^{\rm pr}(r_0\phi)\)
+equal to
+\[
+ d_{\rm Weyl}^{-1}v^{\mathsf t}A_{\rm W}
+                      \Theta_\vartheta^{\rm pr}(r_0\phi)(h).
+\]
+Here \(A_{\rm W}\) is the integer duality matrix for the
+opposite weights. It is the integral Weyl Gram matrix
+composed with the dual isometry given by complementary
+minors. There is an integer matrix \(C_{\rm W}\) with
+\(C_{\rm W}A_{\rm W}=a_{\rm W}1\), where \(a_{\rm W}\) is
+the hook integer, and
+\(\log a_{\rm W}\le x^{99}b^2\). These point tests give
+all coordinate tests after multiplication by \(a_{\rm W}\).
+
+Set \(z=d(1)a_{\rm W}N_{\rm end} r_0\phi/
+(\alpha d_{\rm Weyl})\). Then
+\[
+ v^{\mathsf t}A_{\rm W}
+  \bigl((d(\vartheta)/d(1))\Theta_\vartheta^{\rm pr}z\bigr)(h)
+       =a_{\rm W}N_{\rm end}T_\vartheta(\Xi,\phi).
+\]
+Fix a coefficient prime \(\ell\nmid\operatorname NQ\)
+and use a representative of \(h\) integral above \(\ell\).
+Such a representative is obtained by rational weak
+approximation as in Section~\ref{sec:denominators}.
+An integral Weyl value at this representative gives an
+integral point form, by the rational and compact
+transformation laws. Take the integer tests whose rows
+under \(A_{\rm W}\) are \(a_{\rm W}\) times the coordinate
+tests, then cancel \(a_{\rm W}\). The resulting coordinates
+are integral, and transport by the finite representative
+gives membership in the receiving Weyl lattice. The
+argument works at every coefficient embedding over
+\(\ell\). For \(\vartheta=1\) the duality
+isometry lets us take the test vector of the same squared
+conjugate norm as the value it pairs against, with the
+pairing equal to that squared norm. Therefore the
+archimedean estimate gives squared norm at most
+\(\exp(x_1^2b^2)\) at every class, since \(x_1\ge x^{10^6}\).
+The rescaling is independent of \(\phi\), so these
+vectors span the full principal space before projection.
+
+Finally apply the integral projection \(|\GG|e_0\) of
+Section~\ref{sec:short-projection}. The marked translations lift
+to \(\diag(s,1)\) at the final rank and to the identity on the
+twist support, preserving the receiving Weyl lattices with
+their original character. At the trivial twist, the class-sum norm
+after this operation is at most
+\(\exp(x_1^2b^2+x^{99})\): the projection is contractive
+on the permutation representation after any conjugation,
+and the order of \(\GG\) and the original final class
+count together have logarithm bounded by the \(x^{99}\)
+allowance. These projected vectors span \(W\) and satisfy
+\eqref{eq:completion-inputs}.

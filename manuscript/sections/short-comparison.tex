@@ -1,0 +1,296 @@
+\section{Divisibility and the short family}
+\label{sec:short-comparison}
+
+\subsection{Small integral columns}
+
+At each \(\tau\in A\), the column representation of \(X_0\) is
+one row of length \(a\); elsewhere it is trivial, with no determinant
+twist. In the integral monomial coordinates \(z^{\mathbf m}\) of an
+evaluation vector the Weyl norm squared is \(\|z\|^{2a}\), by the
+multinomial theorem: dualizing the differential metric with highest
+norm squared \(a!\) gives coefficient \(a!/\mathbf m!\).
+
+\begin{lemma}\label{lem:small-columns}
+The subspace \(C_N=R_N C\) is spanned by columns integral
+at all finite embeddings and with every conjugate of each
+value of squared Weyl norm at most \(\exp(\calB)\).
+\end{lemma}
+\begin{proof}
+For a finite class \(h\) its lattice \(L=E^k\cap h\widehat{\OO}_E^k\)
+is Hermitian self-dual at every finite place. Its real dual is
+\(2\mathfrak D_E^{-1}L\) (the metric is half the trace), so
+\(N_1d\,L^*\subset L\): the relative different divides \(N_1\),
+and the different of \(K\) divides \(d\). A nonzero vector of \(L\)
+has length at least one, since its Hermitian square is a nonzero
+algebraic integer. Transference in real rank \(2fk\)
+\cite[Theorem~2.1]{BanaszczykTransference} therefore supplies a real
+spanning family of length \(\le2fkN_1d\); choose an \(E\)-basis
+\(v_1,\ldots,v_k\) from it.
+
+Evaluate at each \(\tau\in A\) on \(\sum_j t_{\tau j}\tau(v_j)\),
+independently taking \(t_{\tau j}\) from more than \(a\) roots of
+unity. These integral tensors span: a functional vanishing on that
+grid is a polynomial of degree \(\le a\) in each variable and is
+identically zero. Every conjugate has squared norm
+\(\le(2fk^2N_1d)^{2a|A|}\). Trivial stabilizers permit support on
+a single class; unitary change of representative transports its
+lattice. The \(f\) central differences in \(R_N\) preserve
+integrality and multiply this squared bound by at most \(4^f\).
+Its logarithm is \(O_{q_0,d}(fa\log x)\le\calB\).
+
+\end{proof}
+
+\subsection{Projection and the class-sum norm}
+\label{sec:short-projection}
+
+The integral coordinates at \(g'\) are
+\(\Gamma(g',\iota)\iota(\phi(g'))\), where \(\Gamma\) is the
+action of \((g')^{-1}\) using \(u\mapsto\iota(\overline{v(u)})\)
+at \(v\). Translating by a lattice stabilizer acts by an integral
+invertible Weyl matrix, including its determinant power.
+Thus one may check each class at a single representative.
+
+In \(|\GG|e_0\) the coefficient from an irreducible type \(\tau\)
+at \(s\) is \((\dim\tau)\tr\tau(s^{-1})\), an algebraic integer
+of absolute value \(\le(\dim\tau)^2\) in every conjugate.
+Since \(\sum_\tau(\dim\tau)^2\le|\GG|\), the coefficient
+\(\ell^1\)-norm is at most \(|\GG|^2\).
+By \eqref{eq:lift-equivariance}, applying \(|\GG|\rho(e_0s)\)
+preserves each finite integral bound and multiplies a pointwise
+squared Weyl bound \(M'\) by at most \(|\GG|^4\).
+
+To count classes in rank \(n\le n_m\), the same transference
+argument gives an \(E\)-basis of length \(\le U=2fnN_1d\).
+Packing integral Gram entries (first minimum at least one)
+in a real \(2f\)-ball of radius \(\sqrt f\,U^2\) gives at most
+\((1+2\sqrt f\,U^2)^{2fn^2}\) Gram matrices. The lattice lies
+between the basis lattice \(A'\) and its Hermitian dual.
+Hadamard at each embedding and the index norm formula give
+\(|(A')^\vee/A'|\le U^{4fn}\). Each intermediate subgroup has at
+most \(2fn\) generators by lifting it to the free abelian dual;
+hence at most \(U^{8f^2n^2}\) choices occur for a fixed Gram matrix.
+Reduction modulo \(gN\) adds at most \((gN)^{2fn^2}\) choices for
+any level containing its principal level. The logarithm is
+\(O(f^2n_m^2\log x+fn_m^2\log(gN))\le x^{50}\), since
+\(n_m=O(x^{11/2}), f=O(x^{12})\) and \(\log(gN)=O(x^{1/2+\varepsilon})\).
+The class weights are at most one and \(\log|\GG|=O(fr^2\log g)\);
+the class-sum squared norm after projection is thus \(\le e^{x^{99}}M'\).
+
+\subsection{Accumulation of the local losses}
+
+For a prime \(p\) and \(0<u\le a\) write
+\[
+ P_p(u,\tau)=\frac{1-\chi_d(p)}2
+ \sum_{\substack{e\ge1\\ e\ {\rm odd}\ {\rm or}\ p=d}}
+   \bigl(u/p^e-w([-p^e]\tau)\bigr)_+ .
+\]
+We have \(P(u,\tau)=2\sum_p P_p(u,\tau)\log p\).
+For an inert prime only odd powers occur. At the ramified
+prime \(d\) every power occurs with weight \(\log d\), which
+accounts for the factor \(1/2\) in \(P_d\).
+There is no contribution from split primes. All the sums
+are finite, with support in \(p<x_1\), because
+\(w(\tau)\ge a/x_1\). Define the gain
+\[
+ G_p=m\left(\sum_{\tau\in A}P_p(a,\tau)
+                   +k\sum_{\tau\in\Phi}P_p(w(\tau),\tau)\right).
+\]
+It is zero outside the nonsplit primes below \(x_1\).
+For these primes put
+\[
+ c_p=3fa(\log b)^2\frac{\xi_p}{p},
+ \qquad
+ \xi_p=
+ \begin{cases}
+ m,&p\equiv 1\text{ or }-1\bmod m,\\
+ 1,&\text{otherwise}.
+ \end{cases}
+\]
+Put \(c_N=4mfb\), and put \(c_p=0\) at the other primes.
+The level prime \(N\) is greater than \(x_1\).
+
+\begin{lemma}\label{lem:sum-local-loss}
+The summed losses satisfy \(\sum_p c_p\log p\le\calB\).
+\end{lemma}
+\begin{proof}
+To bound the sum of \(\xi_p/p\) over the nonsplit primes,
+extend the ordinary terms to all integers below \(x_1\).
+For the two special classes use
+\(m/(mj-1)\le2/j\) and \(m/(mj+1)\le1/j\) for \(j\ge1\);
+in either class \(j\le x_1\). The resulting sum is at most
+\(4(1+\log x_1)\). Using \(\log N\le30m\log b\) and
+\(m^2\le4x\) gives
+\[
+ \sum_p c_p\log p
+ \le12fa(\log b)^2(1+\log x_1)\log x_1
+             +480fa\log b.
+\]
+Divide by \(fa(\log b)^3\) and use
+\(\log x_1=(\log b)^{1/6}\). The ratio tends to zero.
+\end{proof}
+
+Let \(Q_0\) be the restriction of the Poincaré map to \(C_N\),
+multiplied by the common seesaw constant.
+Put \(Q_s=|\GG|\rho(e_0s)Q_0\).
+For an embedding \(\iota\colon \C\hookrightarrow\C_\ell\) write
+\(C_{\iota}^{\rm int}\) for the columns integral at \(\iota\),
+using the transported Weyl lattices on \(X_0\).
+
+\input{sections/marked-scale}
+
+\subsection{The conjugate size of a lift}
+\label{sec:short-conjugate-size}
+
+For \(X_j\to X_{j+1}\) differentiate the Taylor series at zero at
+scale \(\bar\pi_g c_{\rm jet}\) (Appendix~\ref{sec:theta-period}).
+The Schur diagram retains columns of height \(\le n_j\); full source
+columns are determinants. The kernel exponents on target and source
+are respectively \(n_j/2-w_{j+1}(v)\) and
+\(n_{j+1}/2-w_{j+1}(v)+a_{v,n_j}\). For \(j\ge1\) the latter is
+\(n_{j-1}/2-w_j(v)\) since \(a_{v,n_j}=h-(t+1)\);
+at the first step use \(e_0=0\).
+
+Write \(d_{j,v,i}\) for the row lengths (from zero) and
+\(\rho_{v,i}\) for the descending squared singular values of \(Z_v\).
+Unitary invariance reduces the squared Weyl operator norm to a
+diagonal matrix. Each tableau column uses distinct entries, so
+\(\|S_\kappa(Z)\|^2\le\prod_{v,i}\rho_{v,i}^{d_{j,v,i}}\),
+also for full-height columns. Differentiation of the Fock reproducing
+exponential and Appendix~\ref{sec:arch-theta-conjugates} express a
+conjugated coefficient as
+\[
+ \pi^{-H_j}\int_{\C^{H_j}}P(c'\bar z)e^{-\|z\|^2/2}F'(z)\,dz,
+ \qquad H_j=fn_jn_{j+1},\quad |c'|^2=g/\Omega ,
+\]
+where \(P\) is the Schur matrix coefficient polynomial and \(F'\)
+the conjugated finite theta datum satisfying \eqref{eq:conjugate-vacuum-bound};
+use \(\pi_g\bar\pi_g=g\).
+Both pairing vectors are conjugated. Real Weyl Gram matrices
+allow composition with complex conjugation if \(K\) is moved.
+The finite determinant characters have modulus one in each conjugate:
+by the norm-one class-group argument a power of each value is a
+product of conjugates of rational norm-one elements.
+
+Put \(L_0=a+1\). Keeping the \(d\)-th exponential term gives
+\[
+ t^d\le d!(g/\Omega)^d
+       \exp\bigl(d/L_0+(\Omega t/g)e^{-1/L_0}\bigr).
+\]
+Use this for the squared singular values of \(c'Z\), of sum
+\((g/\Omega)\|z\|^2\). After taking the square root the residual
+Gaussian integrates to at most \((2L_0+2)^{H_j}\).
+Thus the log squared norm is at most
+\[
+ \sum_{v,i}J(d_{j,v,i})+2H_j\log(2L_0+2)
+       +2C_d(N_1n_jn_{j+1}+1)^2+\sum_{v,i}d_{j,v,i}/L_0 .
+\]
+The last three terms summed over \(j\) are \(O_{q_0,d}(x^{60})\):
+use \(n_m=O(x^{11/2}),\,N_1=O_{q_0}(x^{11}\log x),\,
+ f=O_{q_0}(x^{12}),\,d_{j,v,i}\le2a\) and
+\(\log L_0=O(\log b+\log x)\).
+
+To read the main term, the column counts in
+Section~\ref{sec:hermitian-spaces} give
+\[
+ d_{j,v,i}\le
+ \begin{cases}
+ a_{v,1}+2b+h_2^2,& i=0,\\
+ w_0(v)+h_2^2,&0<i<k,\\
+ h_2^2,&i\ge k.
+ \end{cases}
+\]
+In fact the height-\(k\) contribution is at most
+\(w_0(v)+h\), and the other tall columns contribute
+at most \(n_m h\), whose sum with \(h\) is \(<h_2^2\).
+Also \(w_1(v)\le 2b\) for large \(x\).
+Since \(g>\Omega\) for large \(x\), increasing an
+integer input to \(J\) by \(c\) costs at most
+\(c(\log(2a+1)+\log(g/\Omega))\) in the indicated
+range. The extra height costs summed over all arrows
+are \(O_{q_0,d}(mfb\log b)\). Hence the total
+factorial part and level adjustment are bounded by
+\[
+ m\sum_{v\in A}J(a)+mk\sum_v J(w_0(v))-|A|a\log N
+                         +O_{q_0,d}(mfb\log b).
+\]
+For the level adjustment use \eqref{eq:short-branch-norm}
+and \(q_v\ge a_{v,1}-2b\). Indeed the square of the
+absolute branching factor is \(N^{-\sum_v q_v}\).
+All additional terms \(mfb\log b\) are \(o(\calB)\),
+since \(m=O(\sqrt{x})\) and \(a\ge xb\).
+
+In taking the class sums the number of choices at the
+intermediate stages is at most \(\exp(mx^{50})\).
+The coefficient sum in the trivial twist is at most
+\(\exp(x^{60})\) in each conjugate by
+Section~\ref{sec:seesaw}. Thus, applying the estimate
+to the integral columns of Lemma~\ref{lem:small-columns}
+and using the bounded class-sum and projector factors,
+we obtain
+\begin{equation}\label{eq:short-unscaled}
+ \|(\Theta_1Q_s z)^\sigma\|^2
+   \le \exp\!\left(H_N+2\sum_pG_p\log p+2\calB+x^{99}\right).
+\end{equation}
+In this inequality the two contributions to \(2\calB\)
+are the input norm and the cumulative weight error.
+The identity between the main factorial term and
+\(H_N+2\sum_pG_p\log p\) follows directly from the
+definition of \(G_p\).
+
+\subsection{The common short family}
+
+We combine the conjugate length bound \eqref{eq:short-unscaled}
+on the integral spanning set \(S\) of Lemma~\ref{lem:small-columns}
+with Lemma~\ref{lem:short-finite-comparison}. The latter applies
+at each \(\ell,\iota\) to every integer \(\beta<G_\ell-c_\ell+1\).
+It supplies a submodule of determinant cost at most
+\(c_\ell\dim C\) whose ramified columns have integral lifts
+after multiplication by \(\ell^{-\beta}\), uniformly in the
+allowed twists at \(\ell\).
+
+The rational scalar is fixed before the family is selected:
+\[
+ u=\prod_p p^{\lfloor c_p-G_p\rfloor},\qquad P_s=uQ_s .
+\]
+From \eqref{eq:short-unscaled} and Lemma~\ref{lem:sum-local-loss},
+the squared lengths of \((\Theta_1P_s z)^\sigma\) are at most
+\(\exp(H_N+4\calB+x^{99})\). The bound for \(H_N\) in
+Section~\ref{sec:parameter-choice} makes this at most
+\(\exp(H-m\mathcal R+\mathcal B_{\mathrm{cov}})\) for large \(x\).
+
+For a finite tuple chosen from the sets \(P_s S\), \(s\in T\)
+with \(T\subset\GG\), put \(e_\ell=|T|(\dim C)c_\ell\log\ell\).
+At \(\ell\) use \(\beta=-\lfloor c_\ell-G_\ell\rfloor\).
+The quotient \(u/\ell^{-\beta}\) is an \(\ell\)-adic unit.
+For each translate choose its preimages in \(S\) as the columns of
+\(F:R^h\to C_\iota^{\rm int}\), where \(R=\OO_\iota\). Take a full
+lattice \(B\subset M\) of cost at most \((\dim C)c_\ell\). Put
+\(H=B+FR^h\) and \(K=F^{-1}B\). Smith reduction over the valuation
+ring makes \(H\) finite free. Thus \(R^h/K\cong H/B\) is finitely
+presented by \(B\hookrightarrow H\), so \(K\) is finitely generated,
+hence free by Smith reduction, of rank \(h\) since the quotient is torsion.
+The two square presentations have the same zeroth Fitting ideal. In
+integral coordinates this gives, for a basis matrix \(U\) of \(K\),
+\[
+ v_\ell(\det U)=v_\ell(\det B)-v_\ell(\det H)\le(\dim C)c_\ell .
+\]
+Here lattice determinants use any basis. The columns of \(FU\) lie in
+\(B\cap C_N\), so Lemma~\ref{lem:short-finite-comparison} gives integral
+lifts after scaling by \(u\). The direct sum of the transposed blocks
+satisfies \eqref{eq:index} with the stated \(e_\ell\).
+
+In particular the bound \(e_\ell\) is common to all embeddings
+and twists at \(\ell\). By Lemma~\ref{lem:sum-local-loss},
+\(\sum_{\ell\in U}e_\ell\le|T|(\dim C)\calB\) for any finite
+set \(U\) of primes.
+
+Finally, the rank estimate in Section~\ref{sec:spanning}
+uses the images of the same \(Q_s\), since their common
+nonzero multiplier preserves the images. Choose the set
+\(T\) with \(|T|\dim C\le5D\log(1+b^2)\), and a basis
+\(y_1,\ldots,y_n\) of \(\sum_{s\in T}\im P_s\) from the union
+of the \(P_sS\), with \(n\ge(1-4/b^2)D\).
+The index estimate gives \eqref{eq:short-index}. Hadamard's
+inequality with the squared length bound gives
+\eqref{eq:short-vol} for every \(\sigma\) on this same tuple.
+This proves Proposition~\ref{prop:short}.

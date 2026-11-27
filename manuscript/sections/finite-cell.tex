@@ -1,0 +1,918 @@
+\subsection{Finite measures for the open cell}
+\label{sec:finite-cell-measures}
+
+Put \(n=\varrho+1\). In this subsection and the next, write
+\(A_f^0=\prod_{w\in S_f}E_w\), where \(S_f\) is closed under
+conjugation and contains all places over \(g\). We may enlarge it
+to make the finitely many rational pivots under consideration
+units off \(S_f\), and to make all specified changes of lattice
+basis integral off \(S_f\). Write \(R=\prod_{w\in S_f}\OO_w\),
+\(I(a)=\operatorname{md}(a)^{-1}\) for the inverse additive
+modulus on \(A_f^0\), and
+\[
+ D(a)=[R:R\cap a^{-1}R].
+\]
+The Haar measures on \(A_f^0\) and its skew subspace give their
+integer rings volume one. In the finite lattice frame, the
+character \(\psi(z)=\psi_f(-z/\varpi)\), with \(z\) extended
+by zero, is self-dual for this measure. Indeed, \(\varpi\)
+generates the different. The trace pairing on the local integer
+rings is surjective, also at places above two, since
+\(E/E^+\) is unramified there.
+
+Use the disintegration of Section~\ref{sec:open-cell-coordinates},
+with \(\theta_n=\lambda\) normalized by \(\lambda(H_0\cap K)=1\);
+\(K\) is the integral stabilizer at \(S_f\).
+Write \(\Theta_l=\theta_{\ge l}\) and \(\Theta=\Theta_0\).
+For \(a<\varrho\) a congruence ball of scalar depth \(u=\bar u\)
+has \(\eta_a\)-mass \(m_a(u)=\operatorname{md}(u)^{d_a+1/2}\);
+the extra half comes from the skew coordinate.
+Then \(m_g=\prod_{a<\varrho}m_a(g)\) is the mass of
+\(\mathsf U\cap K(g)\).
+
+For \(m_f=3n+2\) and \(k=\iota+2m_f+3\), the smaller
+unimodular middle lattice has an integral basis with at
+least \(m_f+1\) hyperbolic planes. The residue trace
+pairing supplies a unit-norm vector, whose orthogonal
+projection splits it off integrally. Units of the fixed
+ring are norms, so repeated splitting gives a diagonal
+unit basis and the indicated hyperbolic planes. At the
+last floor the plane spanned by the distinguished definite
+vector and \(z\) has an isotropic vector pairing with \(x\)
+by its \(z\)-coordinate, by the trace-one construction.
+
+For the first coordinates \(u\in R^{m_f+1}\) of these
+planes with content \(J\), the variable complementary
+coordinates \(v\) give a norm term \(\operatorname{Tr}(\bar u\cdot v)\)
+of density at most \([R:J]\). Its image is
+\(\operatorname{Tr}(J)\), of index at most \([R:J]\) in the
+fixed integer ring. The \(u\)'s have measure at most
+\([R:J]^{-m_f-1}\), giving the uniform norm density bound
+\(\zeta_R(m_f)=\sum_{J\ne0}[R:J]^{-m_f}\).
+This argument works in the product of the local rings.
+
+The mass of \(\mathsf U\cap K\) is one and
+\([\mathsf U\cap K:\mathsf U\cap K_1]=1/m_g\), with \(K_1=K(g)\).
+Unfolding this subgroup leaves \(\Theta(\mathsf U K)\)
+for \(M(K)\). A nonempty last stabilizer fiber is a coset of
+\(H_0\cap K\), of mass one. Starting each preceding quotient
+at a point of \(K\) by a stabilizer translation, its orbit
+points are integral, so enlarging to the integral norm fiber
+costs at most \(\zeta_R(m_f)\). Conversely unit pivots with
+integral remaining coordinates have mass at least
+\(\vol(R^\times)\) and have representatives in \(K\).
+For the last step, if \(u\) is isotropic with \(h(u,x)\) the
+\(z\)-coordinate and \(\beta=h(u,e)\in R^\times\), the map
+\[
+ x\longmapsto x+u h(e-z,x)
+   -\beta^{-1}\bigl(e-z+h(e-z,e)u\bigr)h(u,x)
+\]
+preserves the form for \(h(e,e)=h(z,z)\) and sends \(e\) to
+\(z\). Its inverse is integral by unimodularity. Thus
+\begin{equation}\label{eq:finite-cell-haar}
+ \vol(R^\times)^n\le M(K)\le\zeta_R(m_f)^n\le 1+2^{-n}.
+\end{equation}
+For the last bound use \(\zeta_R(s)\le\zeta_E(s)\le
+\zeta(s)^{[E:\Q]}\), \(\log\zeta(s)\le2^{1-s}\) for \(s\ge3\),
+and \(n[E:\Q]\le2^{2\varrho}\) with \(m_f=n+2\varrho+4\).
+
+Set \(K_1=K(g)\) in this finite group. Define
+\(\chi_g(ux)=\psi(g^{-1}\sigma(u))\) for \(u\in\mathsf U\)
+and \(x\in K_1\), and set it equal to zero elsewhere.
+Here \(\sigma\) is the sum of the specified simple-root
+entries. For \(K_1\subset Z\subset K\), define
+\[
+ W_Z(y)_a=\chi_g(ya^{-1}),\quad a\in K_1\backslash Z,
+ \qquad
+ R_Z=\frac{M(Z)M(K_1)}{m_g^2}.
+\]
+The character is trivial on \(\mathsf U\cap K_1\), so these
+formulas are independent of the choices of representatives.
+The phases in the following identity follow by multiplying
+out \(\chi_g(uy)\) and \(\chi_g(uyx)\) on the same
+congruence coset:
+\begin{equation}\label{eq:finite-cell-phase-pair}
+ m_g\pa{W_Z(y)}{W_Z(yx)}
+   =\int_{\mathsf U}1_Z(uy)\chi_g(uyx(uy)^{-1})\,du .
+\end{equation}
+We take the Hermitian pairing to be linear in its second
+argument. Each common nonzero coordinate contributes a
+coset of \(\mathsf U\cap K_1\) on the right. Write
+\(P_Z=\iint|\pa{W_Z(y)}{W_Z(y')}|^2\,d\Theta(y)\,d\Theta(y')\).
+For fixed \(y\) with \(u_0y\in K\), the inner product
+vanishes unless \(y'\in\mathsf U K_1u_0y\). That set of
+unipotent cosets has measure \(M(K_1)/m_g\). Also,
+\(m_g|\pa{W_Z(y)}{W_Z(y')}|\le\int_{\mathsf U}1_Z(uy)\,du\le1\).
+Squaring and unfolding once gives
+\begin{equation}\label{eq:finite-cell-pairing-norm}
+                m_g P_Z\le R_Z .
+\end{equation}
+
+\subsection{The finite Fourier estimates}
+\label{sec:finite-cell-fourier}
+
+Use \eqref{eq:open-cell-floor-form} with \(V=W_Z\). Write
+\(\gamma_j(p,q)\) for its head factor and \(k_l^\Delta\) for
+\(K_l^\Delta\), where \(\Delta=w_q^{-1}w_p\).
+For \(\phi=1\) or \(\phi(s)=\psi(\xi h(e_j,s e_j))\) put
+\begin{equation}\label{eq:finite-cell-form}
+                 \mathcal I_j(p,q;\phi)=\mathcal I_j^{\rm loc}(p,q;\phi).
+\end{equation}
+Only the first \(j\) pairs carry the diagonal change \(\Delta\).
+Write \(k^\Delta(y,y')=\pa{W_Z(y)}{W_Z(\Delta y')}\).
+
+We give the estimates for these integrals in a depth
+\(\alpha\) with \(\alpha=\bar\alpha\in R\cap(A_f^0)^\times\).
+Size \(i\) means membership in \(\alpha^{-i}R\) in every
+entry, and \(L_\alpha=2/\operatorname{md}(\alpha)\).
+The two heads at this depth have the inverses of all
+initial products of size one. On the support of the
+form, \(x\) belongs to a conjugate of \(\mathsf U\)
+times \(K_1\). Write \(B_x=(x-1)/g\). For a pair
+\((y,yx)\) let \(\mathfrak a_a(y,x)\) be the ideal of
+\(e_a^*\)-coordinates of vectors \(u\) with earlier
+dual coordinates zero such that
+\[
+          y^{-1}u\in R^r,\qquad
+          y^{-1}u-(yx)^{-1}u\in gR^r .
+\]
+The ideals are compact open. Let \(s_0=\iota-(3n+2+m_f)\) and
+\(P_l(y,x)=\prod_{a<l}\vol(\mathfrak a_a(y,x))^{s_0}\).
+For either pairing \(k\) the nonnegative function
+\(Z_j(k;x)\) is the sum for \(j\le l\le\varrho\) of
+\[
+  \int P_l(y,x)|k_{l+1}(y,yx)|^2
+           \ d(\theta_l*\cdots*\theta_0)(y).
+\]
+Set
+\[
+ \mathcal D_j(x)=
+ L_\alpha^{3\cdot10^6n^3}
+ \prod_{a<j}m_a(p_a^{-1})^2
+ Z_0(k^1;x)Z_j(k^\Delta;x).
+\]
+In an absolute-value bound for \(\mathcal I_j\) denote the
+resulting integrand after the \(y,\sigma,\tau\) integrations
+by \(F(x)\), so the bound is \(\gamma_j\int F\,dM\).
+The unweighted majorant is obtained by placing absolute
+values inside all three of these integrals.
+
+We use the following three estimates. For the first take
+\(B_x\) of size one in a second depth \(\alpha'\).
+For the second assume that at every contributing pair in
+the unweighted majorant some ideal \(\mathfrak a_a\) with
+\(a\ge j\) has volume at most \(v^2\), \(v<1\).
+For the third assume \(k\ge t+10^8n^4\).
+\begin{align}
+ \gamma_j\int F(x)\,dM(x)&\le
+   e R_Z L_\alpha^{1500000n^3+1}L_{\alpha'}^{50000n^2}
+   &&\text{if } F^2\le e^2\mathcal D_j ,
+                       \label{eq:finite-cell-weighted-l2}\\
+ F^2&\le v^{2s_0}L_\alpha^{19998n}\mathcal D_j
+   &&\text{for the capped majorant},\label{eq:finite-cell-floor-cap}\\
+ \gamma_j\int F\,dM &\le
+    e^t R_Z L_\alpha^{10^9n^4}
+   &&\text{if }F^2\le e^{2s_0}\mathcal D_j,
+                         \quad 0<e\le1 .
+                       \label{eq:finite-cell-shell}
+\end{align}
+In \eqref{eq:finite-cell-shell}, \(F\) is also bounded
+by the unweighted majorant. The bound applies without
+a cap when \(e=1\).
+
+A close-pair kernel in the rank-\(\iota\) orthonormal block contains
+a saturated \(Y\) of rank \(\ge\iota-3\varrho\). Indeed write
+\(x=h^{-1}uhk_1\), \(u\in\mathsf U,\ k_1\in K_1\), and write \(B\)
+for the coordinate inclusion. For \(y_0\in K\) kill the dual
+block of \(hy_0^{-1}Bw\) and first block of
+\((u^{-1}-1)hy_0^{-1}Bw\) (at most \(2\varrho\) equations).
+The former kills the other difference blocks, leaving
+\((y_0x)^{-1}Bw=k_1^{-1}y_0^{-1}Bw\); at most \(\varrho\)
+additional conditions kill earlier dual entries. Intersection
+of the kernel with \(R^\iota\) is a direct summand.
+For the inverse weight the content of \(Y^*u_0\) lies in
+\(\mathfrak a_a\). For the positive weight each floor value \(c\)
+makes \(cu_0\) pair integrally with \(Y\), since the two
+integral close-pair pairings agree modulo \(g\); thus the ideal
+volume is at most reciprocal content volume. In a basis extending
+\(Y\) a fixed content \(J\) has probability \(\le[R:J]^{-\rank Y}\)
+at unit scale. Summing and scaling bounds the content-index moment by
+\[
+ \zeta_R(\rank Y-s_0)\operatorname{md}(\alpha)^{-i(\iota-s_0)}
+ \quad\text{at size }i,\qquad \rank Y-s_0\ge m_f+5.
+\]
+For the complementary coordinates, integrating over the norm fiber
+at size \(i\) costs \(L_\alpha^{99n(i+6)}\) by the hyperbolic-plane
+density argument of \eqref{eq:finite-cell-haar} translated from a
+point in each nonempty scaled fiber (for volume measure just count
+coordinates). Gram and inverse basis changes cost four size units.
+For \(\theta_a\) meeting \(\mathsf Q_{a+1}K\), the box matrix and
+its inverse bound the inverse-weight size by seven, giving
+\(L_\alpha^{10^4n}\), invariant on left \(\mathsf Q_{a+1}\)-cosets.
+
+Earlier unipotents fix the coordinates
+\(v,\beta-\tau_0 h(v,v)\), \(\tau_0+\bar\tau_0=1\), in the
+\(e_a^*\)-column of \(u_a(v,\beta)-1\), the skew origin in
+\eqref{eq:real-heis}. Dividing the column by \(u\) at size \(i\)
+and setting \(v=uv'\) costs \(m_a(u)L_\alpha^{i+2}\):
+subtract two points in the skew fiber, using its modulus
+\(\operatorname{md}(u)^{1/2}\) at a nonsplit place and the larger
+component valuation at a split pair for the same upper bound.
+On a positive-weight shell
+\(g^{-1}(y_0x(y_0x')^{-1}-1)=y_0(B_x-B_{x'})(y_0x')^{-1}\)
+has size at most fourteen. The rank, fiber and skew estimates there
+give \(m_a(g)L_{\alpha'}^{4600n}\) per step.
+
+A Weyl change scales the unipotent column by \(-1/\bar p_a\).
+The head minor in columns \(0,\ldots,a\), on the first \(a\) dual
+rows and one more row, is \(p_0\cdots p_a\) times the last dual-column
+entry (earlier columns are unitriangular). Two box representatives
+give minors of size \(\le9n\); the inverse initial-product hypothesis
+and successive leading minors bound the column and \(p_a^{\pm1}\)
+by size \(10n\). Apply the inverse content bound to the scaled columns:
+the two boxes and skew fiber add at most
+\(2\cdot99n(20n+10)+20n+2\) to the exponent per step.
+Iteration over \(\eta_{<j}\) costs
+\(L_\alpha^{10^6n^3}\prod_{a<j}m_a(p_a^{-1})\) for the inverse
+\(P_j\)-integral, with all remaining factors fixed by \(\mathsf Q_j\).
+
+For the cap, at floor \(l\) split the remaining squares into
+the current \(P_l|k_{l+1}|^2\) and the continuation at \(l+1\).
+Use Cauchy--Schwarz with \(P_l^{1/2}P_l^{-1/2}\). The first capped
+floor has \(P_{l+1}/P_l\le v^{2s_0}\) in the square, while the
+preceding inverse integrations cost at most \(L_\alpha^{10^4n\varrho}\).
+Use ordinary floor mass for the other pairing (\(L_\alpha^{9999n}\)
+before squaring). In the \(M_j\)-product Cauchy--Schwarz pairs each
+remaining square function with its opposite inverse \(P_j\)-weight.
+Both preceding inverse bounds, including the pivot factors, fit
+inside \(\mathcal D_j\); the ordinary loss squared is
+\(L_\alpha^{19998n}\). This proves \eqref{eq:finite-cell-floor-cap}.
+
+For \(Z_j\), change \(yx\) to \(y'\) in the \(l\)-summand and use
+\(M=\eta_{<l}*\rho_l\). The modulus of the kernel is invariant
+under this translation; each earlier positive integration costs
+\(m_a(g)L_{\alpha'}^{4600n}\). On cosets meeting the shell use
+\(\rho_l=\eta_l*\rho_{l+1}\): the next stabilizer pairs the
+Heisenberg vector with its orbit point, so Plancherel on the
+orthonormal block costs \(I(\xi u)^\iota\) at frequency \(\xi\)
+and scale \(u\). The complementary Cauchy--Schwarz fibers and skew
+variable cost \(L_{\alpha'}^{99n(j'+6)+99n(i+12)+j'+2}\),
+where \(i+6,j'\) are the orbit and relative-column sizes.
+Thus the step costs at most
+\(m_l(u)L_{\alpha'}^{100n(i+j'+31)}I(\xi u)^\iota\), hence
+\(m_l(g)L_{\alpha'}^{4600n}\) for \(u=g,\xi=g^{-1},i=1,j'\le14\).
+The last stabilizer costs one. Summing at most \(n\) terms yields
+\[
+ \int Z_j(k;x)\,dM(x)
+ \le L_{\alpha'}^{50000n^2}m_g
+       \iint|k(y,y')|^2\,d\Theta(y)\,d\Theta(y').
+\]
+The twisted square changes variables by \(y'\mapsto\Delta y'\).
+Each Weyl pivot density \(\operatorname{md}(c)^{d_a}dc\) contributes
+the factor \(\operatorname{md}(p_a/q_a)^{d_a+1}\). The square-root
+normalization becomes
+\[
+ \gamma_j(p,q)\prod_{a<j}\left[m_a(p_a^{-1})
+       \operatorname{md}(p_a/q_a)^{(d_a+1)/2}\right]
+ =\operatorname{md}(\textstyle\prod_{a<j}q_a)^{-1/2}\le L_\alpha .
+\]
+Cauchy--Schwarz and \eqref{eq:finite-cell-pairing-norm} give
+\eqref{eq:finite-cell-weighted-l2}.
+
+To sum the shells, let \(J=cR\) be the ideal of
+denominators of the entries of \((1,B_x)\). Its
+modulus is \(\operatorname{md}(c)=[R:J]^{-1}\).
+Use \(\alpha'=c\bar c\), so
+\(L_{\alpha'}=2\operatorname{md}(c)^{-2}\).
+If \(d_a\) generates a floor ideal for a nonzero pair
+at floor \(a\ge j\), put \(D_0=\prod_{a\ge j}d_a\).
+The close-pair conditions and the two heads give
+\[
+          (\alpha^{10n+1}D_0\bar D_0)^{99n} B_x
+                              \in M_r(R).                 \tag{*}
+\]
+Here and in this shell calculation the entries of
+\(g^{-1}\) have size one when \(j>0\). To check \((*)\),
+choose unipotent translates of both members of the
+pair in the box and in the same congruence coset,
+using a common nonzero coordinate of \(W_Z\).
+For each dual column before \(j\), use the column of
+the translate bounded by the head minor calculation.
+For the later columns, choose a close-pair vector with
+the earlier dual entries zero and the current entry
+\(d_a\). Divide this vector by \(d_a\).
+In the depth \(\alpha^{10n+1}D_0\bar D_0\), all these
+vectors and their images under the difference of the
+two unipotents divided by \(g\) have size at most six.
+Indeed the first rows use the head estimates and
+multiplication by \(g^{-1}\), while for the last rows
+the difference on the vector is the sum of its
+close-pair difference and the difference of the two
+box matrices divided by \(g\). The middle and dual
+blocks of the unipotent difference vanish on the
+nondual columns. Subtracting earlier rows in the
+triangular dual vectors, then using the unitary adjoint
+to recover the other nondual columns, bounds the
+relative unipotent difference by size
+\(6+4+(2\cdot6+8)\varrho\). Multiplying by the box
+matrices and adding their relative difference still
+gives size at most \(99n\). This is \((*)\).
+
+Take \(v^{400n^2}=\operatorname{md}(c)
+L_\alpha^{(10n+1)99n}\). If \(v<1\), equation \((*)\)
+forces some floor volume to be at most \(v^2\).
+Otherwise
+\(\prod_{a\ge j}\operatorname{md}(d_a)^{198n}
+ >v^{396n^2}\ge v^{400n^2}\), incompatible with the
+minimal denominator ideal. Thus \eqref{eq:finite-cell-floor-cap}
+applies on this shell with the stated \(v\).
+Combining it with the assumed cap replaces \(e\) in
+\eqref{eq:finite-cell-weighted-l2} by at most
+\(L_\alpha^{9999n}\min(1,e,v)^{s_0}\).
+Since \(s_0\ge t+400n^2\cdot200000n^2\), this is at most
+\[
+ e^t L_\alpha^{9999n+(10n+1)99n\cdot200000n^2}
+           \operatorname{md}(c)^{200000n^2}.
+\]
+After the cost \(L_{\alpha'}^{50000n^2}\), the remaining
+power of \(\operatorname{md}(c)\) is \(100000n^2\).
+The ideal sum is at most two, and all powers of
+\(L_\alpha\), including the factor two, are bounded
+by \(10^9n^4\). This proves \eqref{eq:finite-cell-shell}.
+
+The Fourier loss arises on the same orthonormal
+coordinate space. For the additive factor in
+\eqref{eq:finite-cell-form} its phase is the pairing of
+\(\sigma^{-1}e_j\) and \(\tau^{-1}e_j\).
+Choose a common representative in \(G^{(j)}\) for the
+two comparisons with the box. The preceding head
+column calculation and triangular substitution give
+sizes at most \(60n^2\) and \(99n^2\) for the two
+box representatives. The orbit vectors have at most
+six more in their sizes, so their pairing has size
+at most \(200n^2\). Fix the complementary coordinates
+and apply Plancherel in the orthonormal coordinates of
+the second vector. Integrating the complementary
+coordinates by Cauchy--Schwarz gives a square factor
+\(I(\eta)^\iota\) if \(\psi(\eta z)=\psi(\xi z)\) for
+all \(z\) of size \(200n^2\). The fiber costs in the
+two boxes are bounded by
+\(L_\alpha^{99n(60n^2+12)+99n(99n^2+12)}\), and the
+rest is the same two inverse-weight integrations
+that give \(\mathcal D_j\). Thus the absolute integrand
+satisfies \(F^2\le I(\eta)^\iota\mathcal D_j\).
+
+If the two heads differ in their last entry,
+\(j=a+1\), the unweighted form has the same assertion
+with
+\[
+                \xi=g^{-1}(p_a^{-1}-q_a^{-1}).
+\]
+Indeed \(\Delta=w_q^{-1}w_p\) scales the simple-root
+entry at that step by \(p_a/q_a\), and the difference
+of the two phase coefficients on this root is
+\(-\xi p_a\). The earlier head factors fix the root
+group of the step. In the Heisenberg integral use the
+scale \(p_a^{-1}\), so the measured frequency is
+\(-\xi\). The column estimate yields the same fiber
+bound, and the factor \(m_a(p_a^{-1})\) is the factor
+for this step in \(\mathcal D_j\). Thus this is an
+estimate on the actual unweighted integral after the
+last head entries differ. In the two Fourier
+calculations, when \(e=\min(1,\sqrt{I(\eta)})<1\)
+one has \(F^2\le e^{2s_0}\mathcal D_j\) since
+\(s_0\le\iota\).
+
+For either calculation the nonzero majorant forces
+all head determinants \(P_l=\prod_{a<l}p_a\) and
+\(Q_l=\prod_{a<l}q_a\) to be integral at \(S_f\).
+They are leading minors of the corresponding integral
+position, as in the head column computation.
+Put \(B_p=\prod_{l\le j}P_l\), \(B_q=\prod_{l\le j}Q_l\)
+and \(\alpha=g B_p B_q\overline{B_p B_q}\). This
+makes both heads and \(g^{-1}\) of the required depth.
+The head weight is
+\[
+ H_j(p)=\prod_{l=1}^j I(P_l)^{K_h/2}1_{R}(P_l),
+ \qquad K_h=n^6.
+\]
+In the direct Fourier estimate let \(B_0=\alpha^{200n^2}\).
+At each local factor let \(\eta=\xi\) if \(\xi/B_0\)
+is nonintegral there and let \(\eta=B_0\) otherwise.
+Then the characters agree on \(B_0^{-1}R\), and
+\(\xi/\eta\in R\). Also \(w=B_0/\eta\) and \(\xi w\)
+are in \(R\). In the unequal-head case use
+\(\eta=\xi\) and \(w=B_0\), since the head bound
+ensures \(B_0\xi\in R\).
+In both cases
+\[
+    \min(1,I(\eta))\le \operatorname{md}(w)
+                            \operatorname{md}(B_0^{-1}),
+      \qquad I(\eta)\le I(\xi).
+\]
+Apply \eqref{eq:finite-cell-shell} with exponent
+\(t+12\) and \(t=K_*=k-n^7\). Since \(w\) clears
+the denominator of \(\xi\),
+\(\operatorname{md}(w)\le D(\xi)^{-1}\).
+This gives \(I(\xi)^{K_*/2}/D(\xi)^6\).
+The remaining depth cost is at most
+\(L_\alpha^{2\cdot10^9n^4}\). For \(4E\le K_h\),
+\[
+ L_\alpha^E
+ \le (2/\operatorname{md}(g))^{K_h}H_j(p)H_j(q),
+\]
+by the formula for \(\alpha\).
+Here \(n^6\ge8\cdot10^9n^4\) and
+\((2/\operatorname{md}(g))^{K_h}\le b^{fn^9}\),
+since \(\operatorname{md}(g)=g^{-2f}\) and \(g\le b^{23}\).
+Consequently in both cases
+\begin{equation}\label{eq:finite-cell-frequency}
+        |\mathcal I_j|
+       \le R_Z\,\frac{b^{fn^9}I(\xi)^{K_*/2}}{D(\xi)^6}
+                      H_j(p)H_j(q).
+\end{equation}
+The shell estimate with \(e=1\) bounds the absolute
+majorants and justifies the changes of integration order.
+
+\subsection{The bottom term for the marked vectors}
+\label{sec:finite-cell-bottom}
+
+In the measure \(M\) above let
+\[
+ \mathcal K(Z)=\int\left|\int_Z\chi_g(yxy^{-1})\,dM(y)\right|^2
+                                                        dM(x),
+ \qquad v_0=\vol(R\setminus R^\times).
+\]
+The integral over \(x\in K_1\) is exactly
+\(M(Z)^2M(K_1)\), by normality and the value of
+\(\chi_g\) on \(K_1\). For \(x\notin K_1\) we claim
+that each nonzero untwisted kernel pair meets a
+floor whose ideal has volume at most
+\(e_0=\min(v_0,1/2)\).
+
+A common nonzero \(W_Z\)-coordinate gives \(u,v\in\mathsf U\)
+with \(A=uy,\ B=vyx\in K\) congruent modulo \(g\).
+Each floor ideal lies in \(R\): \(u\) preserves the earlier dual
+zeros and the current dual coordinate and sends the close-pair
+vectors into \(R^r\). A proper ideal has index at least two and
+is contained in the nonunits. Otherwise normalizing a vector
+at each floor and applying \(u\) produces an integral triangular
+dual frame \(w_a\) with \((V-1)w_a\in gR^r\), \(V=vu^{-1}\),
+by the close-pair congruence. The same holds for \(V^{-1}-1\)
+on the integral triangular frame \(Vw_a\).
+For both differences the middle and last rows vanish on nondual
+columns, hence vanish modulo \(g\) by triangular substitution.
+The identity \(V^{-1}-1=J^{-1}(V-1)^*J\) with unimodular \(J\)
+then gives the remaining nondual columns of \(V-1\); substitution
+on \(w_a\) gives the dual columns. Thus \(V\in K_1\), forcing
+\(x=A^{-1}V^{-1}B\in K_1\), as claimed.
+
+The conjugacy average is \(m_g k_0^1(1,x)\) by
+\eqref{eq:finite-cell-phase-pair} and Haar disintegration.
+The cap just proved, with Cauchy--Schwarz at the
+first capped floor, gives
+\(1_{G\setminus K_1}|k_0^1(1,x)|^4\le
+ e_0^{2s_0}\mathcal D_0(x)\).
+Use \eqref{eq:finite-cell-shell} at depth \(1\), where
+\(L_\alpha=2\), with exponent \(t+1+n+10^9n^4\).
+When \(k\ge t+10^{10}n^4\) this yields
+\[
+ \int_{G\setminus K_1}|k_0^1(1,x)|^2\,dM(x)
+    \le R_Z e_0^{t+1+n+10^9n^4}2^{10^9n^4}
+    \le R_Z v_0^{t+1}2^{-n}.
+\]
+Combining with the exact integral on \(K_1\) gives
+\begin{equation}\label{eq:finite-cell-conjugacy}
+    \mathcal K(Z)\le M(Z)M(K_1)
+                   \bigl(M(Z)+2^{-n}v_0^{t+1}\bigr).
+\end{equation}
+
+Take \(Z\) to fix the prescribed nonzero residue vector at each
+\(w\in\Sigma\) (inverse adjoint at \(\bar w\)), and equal \(K\)
+elsewhere. It contains the projection of \(\Omega_\Sigma\).
+At a marked pair \(\mathrm{GL}_r(\F_{g_0})\) is transitive on
+nonzero vectors, so \(M(Z)/M(K)=1/(g_0^r-1)\).
+By \eqref{eq:finite-cell-haar}, \(M(K)\ge2^{-n}\); also
+\(v_0\le2/g_0\le b^{-9}\). With \(t=k-10^{10}n^4\) both
+\(M(Z)/M(K)\) and \(2^{-n}v_0^{t+1}/M(K)\) are at most
+\(b^{-6k}/2\), using \(g_0\ge b^{10}\), \(r>k\) and the
+standing bound for \(k/n^9\). Equation~\eqref{eq:finite-cell-conjugacy}
+and \(\mathcal K(K)\ge M(K)^2M(K_1)\) therefore yield
+\(\mathcal K(Z)/M(Z)\le b^{-6k}\mathcal K(K)/M(K)\) at this
+pair. Multiplication over pairs gives \(b^{-6k|\Sigma|}\).
+For full \(K\) apply the same equation with \(t=0\) and
+\eqref{eq:finite-cell-haar}; \(2^{1-n}\le b^{-6}\) gives
+\begin{equation}\label{eq:finite-cell-bottom}
+ \mathcal I_0(1)/R_Z=\mathcal K(Z)/(M(Z)M(K_1))
+ \le(1+b^{-6})b^{-6k|\Sigma|}.
+\end{equation}
+The full-\(K\) estimate on the marked pairs gives the conjugacy
+average in Appendix~\ref{app:local}.
+
+\subsection{The top kernel and the genus average}
+\label{sec:finite-cell-packets}
+
+Take the correlation \(C_p(l)\) of
+Section~\ref{sec:open-cell-coordinates} for \(V=W_Z\), with
+\(M^{\rm top}=M^{\rm mid}=\lambda*\theta_\varrho\).
+Let \(L\) be a compact open additive subgroup of
+\(A_f^0\). The top finite kernel for heads with common
+last entry \(t\) is
+\[
+ J_n(p,q;t,L)=\frac{1}{R_Z\vol(L)}
+       \int_{h(z,l^{-1}z)-t\in L}
+          \pa{C_p(l)}{C_q(l)}\,dM^{\rm top}(l).
+\]
+It is a positive semidefinite matrix on such heads.
+In the defining correlation the two arguments
+belong to \(\mathsf U K\) and differ by the full Weyl
+element and a middle-group element. The leading-minor
+bounds and triangular substitution confine \(y\) to a
+compact set uniformly for heads near \(p\).
+Right invariance under \(K_1\) then gives local
+constancy of \(C_p(l)\) for nearby heads and small
+right translations of \(l\), uniformly in \(l\).
+Together with the open slab condition this also gives
+continuity of the top kernel.
+
+For \(j\le\varrho\) put \(J_j=\mathcal I_j(p,q;1)/R_Z\).
+The common-pivot identities of Section~\ref{sec:open-cell-coordinates}
+apply to these forms. In the last one the slab average multiplies
+the Fourier integral by
+\(\vol(L)^{-1}\int_L\psi(-\xi u)\,du\), of modulus at most one and
+equal to one at \(\xi=0\). The two correlation variables are
+confined to the full-head compact set just described, and the
+successive floor-mass bounds give absolute integrability.
+Together with \eqref{eq:finite-cell-frequency} and
+\eqref{eq:finite-cell-bottom} this gives the finite factors
+for \eqref{eq:iterated-poisson}.
+
+We record the sharp estimate for a finite sum of
+rational packets. Fix \(t\in E^\times\) with
+\(|v(t)|>N\) at all infinite places, and write
+\[
+        \beta=(t\bar t-N^2)/N,\qquad
+        G_t=\prod_{v\in\Phi}(|v(t)|^2-N^2)^{k-1}.
+\]
+For the genus average, suppose finitely many
+pairs \((c,y)\) with \(y\in E^k\) of norm \(\beta\),
+and with \(h_c^{-1}y\) integral off \(S_f\), are
+assigned lower weights \(a_{c,y}\ge0\).
+A weight is valid when a neighborhood of the
+corresponding norm \(-N\) vector at \(S_f\), saturated
+by \(H_0\cap K_1\), has value at least \(a_{c,y}\)
+for the nonnegative function being integrated.
+Denote this function by \(F\).
+Taking the maximum of the weights on these
+saturated compact open neighborhoods gives an
+invariant compactly supported locally constant
+function \(0\le\Psi\le F\).
+
+We use Weil's one-vector genus identity for the norm
+form on \(E^k\) in the convergent range \(k>2\), in
+the Hermitian case of type (I\(_2\)) with \(\epsilon=1/2\)
+\cite[\S52, Theorem~5 and \S44, Theorem~2]{WeilSiegel}.
+The group is definite, so the adelic quotient is
+compact. The actual column level is the inverse image
+of \(K_1\) in \(H_0\). Its class stabilizers are trivial.
+In fact they are finite, and at a split marked place
+the kernel of reduction of \(\mathrm{GL}_k(\Z_{g_0})\)
+has no torsion, by the logarithm on
+\(1+g_0 M_k(\Z_{g_0})\). Thus the genus integral with
+probability Haar measure is the average over the
+\(\#\{c\}\) classes.
+
+The measure on the norm fiber in this identity is
+the quotient of the additive volume on \(E^k\) by
+that on \(E^+\). In the infinite coordinates, the
+measure induced by Euclidean volume on the fiber
+of norm \(v(\beta)>0\), as a density with respect to
+the norm variable, is
+\(\pi^k v(\beta)^{k-1}/(k-1)!\).
+One may use a radial Gaussian as the infinite test
+and cancel its constant value on this fiber.
+In the finite coordinates on \(E^k\) give the
+integer rings volume one, with common factor \(v_E^k\)
+as in Appendix~\ref{app:poisson}. Use volume one
+for the inverse different in the conjugation-fixed
+Fourier variable. The Fourier dual to covolume-one
+additive measure on \(E^+\) gives that inverse
+different mass \(|D_{E^+}|^{1/2}=|D_E|^{1/4}\).
+This accounts for the common factor \(|D_E|^{1/4}\)
+in the fiber formula. The character in this formula
+is \(\psi_f(a(Q(y)-\beta)/2)\) with \(a=\bar a\),
+\(Q(y)=\sum_i y_i\bar y_i\). It is the trace
+character of \(E^+\), since the two conjugate
+contributions are equal.
+
+We bound the product of the finite densities off
+\(S_f\). At the remaining places use the test of
+integral vectors. If \(J_a\) is the annihilator ideal
+for the pairing \((u,v)\mapsto\psi_f(a\bar u v)\)
+on the integer ring, differencing two vectors gives
+\[
+ \left|\int_{\OO} \psi_f(a y\bar y/2)\,dy\right|
+                                  \le[\OO:J_a]^{-1/2}.
+\]
+Indeed, after the substitution \(y'=y-u\), the
+integral in \(y\) is zero unless \(u\in J_a\).
+For a prescribed ideal \(J\), the (a)'s lie in
+at most \([\OO:J]\) cosets of the real inverse
+different, by the characters on \(\OO/J\).
+Thus the absolute Fourier integral in the \(k\)
+independent variables is bounded by
+\(\zeta_E(m_f)\le1+2^{-n}\), by summing over the
+ideals supported off \(S_f\).
+Here \(k\ge 2(m_f+1)\), and this argument also
+establishes absolute convergence of the density
+integrals.
+
+At \(S_f\) write a point in the standard middle
+coordinates as \((y,-\tau/N)\), so
+\(h(z,e)=\tau\) and
+\(Q(y)=\tau\bar\tau/N-N\) on the \(-N\) quadric.
+The change to the integral middle coordinates
+replaces one positive vector by
+\(\bar\pi^{-1}e+N^{-1}z\), with
+\(\pi\bar\pi=N\). Its inverse basis matrix has
+determinant \(\bar\pi\). The full Jacobian in
+\((y,\tau)\), including \(-\tau/N\), is
+\(\operatorname{md}(\bar\pi/N)=\operatorname{md}(\pi)^{-1}\).
+The norm variable is unchanged by this basis
+change, so the same factor applies to the
+coarea density. In particular the slab integral
+of \(\Psi\) equals \(\operatorname{md}(\pi)^{-1}\)
+times the integral over \(\tau\in t+L\) of the
+\(\Psi\)-tested norm fibers in the \(y\)-coordinates.
+The latter fiber integrals are continuous for
+\(\tau\) near \(t\), by the implicit function
+theorem on the nonzero norm fiber and compact
+support. Here \(\operatorname{md}(\pi)=N^{-f}\),
+since \(\pi\) is integral-unit off \(S_f\) and
+\(\pi\bar\pi=N\).
+On choosing \(L\) small enough, the loss in replacing
+the fiber at \(t\) by its neighborhood average can
+be absorbed by the strict inequality
+\(1+2^{-n}<1+b^{-6}\). We obtain
+\begin{equation}\label{eq:finite-cell-genus}
+  \sum_{c,y}a_{c,y}\vol(L)
+     \le (1+b^{-6})\#\{c\}\,c_* G_t
+         \int_{h(z,e)-t\in L}F(e)\,d\theta_\varrho(e),
+\end{equation}
+where \(c_*=(\pi^k/((k-1)!N^k))^f |D_E|^{1/4}v_E^k\).
+In the integral here \(\theta_\varrho\) denotes its
+pushforward to the quadric. The powers of \(N\)
+come from \(\beta_v^{k-1}\) at infinity and
+\(\operatorname{md}(\pi)\) at \(S_f\).
+
+Apply \eqref{eq:finite-cell-genus} to the nondegenerate
+packets \(w_p\sigma\) of Section~\ref{sec:open-cell-coordinates}.
+Their last entry \(t=h(z,\sigma z)\) satisfies \(|v(t)|>N\).
+Write \(\mathcal A_i(p)\) for the cut
+amplitude of this packet with prescribed head \(p\),
+left and right classes \(c,c'\), reduction \(\bar k_i\),
+and with the left unipotent translate integral
+off \(S_f\) in the left class lattice.
+Take finitely many distinct packets with common
+\(t=h(z,\sigma_i z)\). Enlarge \(S_f\) so that
+\(h_c^{-1}w_p\sigma_i h_{c'}\) is integral off \(S_f\)
+for the finite set of heads under consideration.
+Assume \(k_{i,S_f}\in Z\) for a lift of the
+reduction. It suffices that \(\bar k_i\) occur in
+\(\Omega_\Sigma\).
+
+Put \(l_i=(h_c^{-1}\sigma_i h_{c'})_{S_f}^{-1}\).
+For each \(b\in K_1\backslash Z\) there is a unique
+\(a\) with \(ab^{-1}\equiv k_i\pmod{K_1}\).
+The coordinate \((a,b)\) of \(C_p(l_i)\) is
+\(\gamma_\varrho(p,1)\) times
+\[
+ \int \chi_g(x)
+   \overline{\chi_g((h_c^{-1}w_p\sigma_i h_{c'})_{S_f}^{-1}
+                              x k_{i,S_f})}\,dM(x).
+\]
+This is the substitution \(y=xa\) in the defining
+correlation. Multiply this coordinate by the
+archimedean cut Bessel correlation at \(w_p\sigma_i\).
+The result is
+\(\gamma_\varrho(p,1)M(K_1)\mathcal A_i(p)\).
+To see this, insert the two class-unipotent
+partitions of unity on the real integral.
+At a finite point \(x\) each nonzero phase fixes
+a congruence condition on the unipotent translate
+in its own class. The left condition is
+\(h_c^{-1}u h_c x\in K_1\). The right one applies
+in the same manner to
+\((h_c^{-1}w_p\sigma_i h_{c'})^{-1}x k_i\).
+Multiplying the two congruences gives the original
+reduction of \(uw_p\sigma_i v^{-1}\).
+The needed rational translates of finite unipotents
+exist by additive approximation in the successive
+free row and skew coordinates of
+\eqref{eq:unipotent-covolume}. The factors on both
+sides of the product use the same simple-root
+character, by the product formula for
+\(\psi_E\), so the phases cancel. Each surviving
+first congruence contributes one coset of mass
+\(M(K_1)\).
+
+For a given positive semidefinite matrix \(R_{pq}\),
+define the fiber function on \(e=l^{-1}z\) by
+\[
+ F(e)=\int_{H_0}\sum_{a,b}\sum_{p,q}R_{pq}
+    \overline{C_p(hl)_{a,b}}C_q(hl)_{a,b}\,d\lambda(h).
+\]
+It is nonnegative and independent of the lift \(l\),
+by Haar invariance on \(H_0\). Integration of \(F\)
+over the slab is exactly the corresponding Gram
+combination of the unnormalized top kernels.
+The positive coordinates \(y_i\) of \(\sigma_i z\)
+have norm \(\beta\). The vector \(h_c^{-1}y_i\)
+is integral off \(S_f\) by the position condition
+and the integral change of basis there.
+For fixed \((c,y_i)\) the points \(l_i^{-1}z\)
+on the local quadric agree. If \(l_i l_{i'}^{-1}\)
+lies in \(K_1\), then \(\sigma_i^{-1}\sigma_{i'}\)
+is in \(H_0(E)\) and conjugates the two right
+class representatives modulo the original column
+level. Here integrality off \(S_f\) is needed,
+so that a local membership in \(K_1\) supplies
+the full adelic membership. Therefore the right
+classes agree, and their stabilizer being trivial
+forces \(\sigma_i=\sigma_{i'}\). With \((a,b)\) fixed,
+the reduction \(k_i\) agrees as well.
+Hence for each coordinate \((a,b)\) the
+corresponding cosets of \(H_0\cap K_1\) in the fiber
+are disjoint. Their measure is \(\lambda(H_0\cap K_1)\)
+apiece. Since the correlation is invariant under
+left multiplication of \(l_i\) by \(H_0\cap K_1\),
+they give lower bounds for the nonnegative Gram
+quadratic form in the fiber. The bounds persist
+near the point on the quadric: apply a common
+small right translation of the \(l_i\), using a
+local section of the orbit map, and use local
+constancy of \(C_p\) on the finite heads.
+This gives the neighborhoods required in
+\eqref{eq:finite-cell-genus}.
+
+For the exact factor let
+\(R_{pq}=\pa{\rho_{p}B_{p,i}}{\rho_q B_{q,i}}\),
+where \(B_{p,i}\) is the real cut correlation,
+and suppose these Gram matrices are independent
+of the middle matrix \(\sigma_i\) with the given
+\(t\). The real application below uses just this
+Gram identity. If
+\(\rho_p\gamma_\varrho(p,1)=r_0\sqrt{G_t}\),
+the contribution of each \((a,b)\) above is
+\(G_t M(K_1)^2 r_0^2\|\sum_p\mathcal A_i(p)\|^2\).
+Summing \(b\) and multiplying by the stabilizer
+measure gives the coefficient
+\[
+        \lambda(H_0\cap K_1)[Z:K_1]M(K_1)^2
+           =\frac{R_Z}{|\overline{\mathsf S}|\,|\bar U|},
+       \qquad |\bar U|=1/m_g .
+\]
+Indeed \(\lambda(H_0\cap K_1)=1/|\bar H_0|\)
+and \(|\overline{\mathsf S}|=|\bar H_0||\bar U|\).
+Integrating the fiberwise lower bound in
+\eqref{eq:finite-cell-genus}, with the same
+disintegration used in \(J_n\), now gives
+\begin{equation}\label{eq:finite-cell-packet}
+ r_0^2\sum_i\left\|\sum_p\mathcal A_i(p)\right\|^2
+   \le (1+b^{-6})C_*\Re\sum_{p,q}R_{pq}J_n(p,q;t,L),
+\end{equation}
+where \(C_*=|\overline{\mathsf S}|\,|\bar U|\,\#\{c\}\,c_*\).
+
+
+\subsection{The finite and real factors in the energy}
+\label{sec:finite-cell-energy}
+
+Write \(B_v\) for the number of real Bessel
+coordinates at \(v\), and \(B_\infty=\prod_v B_v\),
+so \(d_c=\#\{c\}B_\infty\).
+Put \(V(j)=\prod_{a=1}^j 2\pi^a/(a-1)!\), the volume
+before normalization to the compact-dual Haar measure.
+Then
+\[
+ c_G=\frac{V(k)}{V(r)}
+                      \frac{2\pi^k}{(k-1)!},\qquad
+ F_{\rm sc}=\prod_{v,a\le\varrho}
+                       l_{v,a}^{k+2(\varrho-a)},\qquad
+ r_0=\frac{c_G^{f/2}}{B_\infty}\,
+                \frac{F_{\rm sc}}{\prod_{v,a\le\varrho}l_{v,a}} .
+\]
+The factor at \(v\) in \eqref{eq:real-top-vector}, for scaled
+pivots \(l_{v,a}v(p_a)\) and \(N^{-1}v(t)\), is
+\[
+ \frac{\sqrt{c_G}}{B_v}
+ \bigl(|v(t)/N|^2-1\bigr)^{(k-1)/2}
+           \prod_{a<\varrho}|l_{v,a}v(p_a)|^{d_a}.
+\]
+Its product over \(v\) is \(\rho_p\) in
+\eqref{eq:finite-cell-packet}. Multiplying by \(\gamma_\varrho(p,1)\)
+gives \(r_0\sqrt{G_t}\) by the product formula on the \(S_f\)-units
+\(p_a\). The Gram form is independent of the choice of the middle
+isometry with last pivot \(t\), as proved after
+\eqref{eq:real-top-vector}. Its transitions, frequencies and bottom
+are \eqref{eq:real-pivot-recurrence}, \eqref{eq:real-band-bound} and
+\eqref{eq:real-band-bottom}.
+
+We first verify the mass normalization. The stabilizer
+of the enlarged lattice at \(N\) acts on the
+distinguished nonzero vector in the dual residue
+representation. Section~\ref{sec:hermitian-spaces}
+identifies its defining congruence with fixation
+of that vector. Each of the \(f\) factors gives
+index \(N^k-1\). The marked level then gives index
+\(|\bar H_0|\), independently of the condition
+at \(N\). With trivial class stabilizers as above,
+\[
+             \#\{c\}=|\bar H_0|(N^k-1)^f M_k .
+\]
+The ratio of two successive standard masses can
+be read from the same genus identity, using
+integral vectors of norm one in dimension \(j+1\).
+The orbit stabilizer gives the mass in dimension
+\(j\): an integral norm-one vector splits off an
+orthogonal unit line and its complement is unimodular.
+All local unimodular complements are in the standard
+genus, by the integral Hermitian basis argument above.
+The integral over the finite adelic inverse different of
+the fixed field contributes exactly \(v_E^{j+1}\). Indeed
+the character on \((\langle x,x\rangle-1)/2\) is trivial
+there for every integral vector in the given convention.
+The complement
+has absolute integral at most \(2^{-\varrho-1}\)
+times this term, by the ideal sum at exponent
+\(2\varrho+5\). Indeed \(8f\le2^\varrho\) and
+\(j\ge4\varrho+12\); the zeta argument following
+\eqref{eq:finite-cell-haar} applies. This gives
+\[
+ \log\frac{M_{j+1}}{M_j}
+  = f\log\left(
+        \frac{\operatorname{rd}_E^{j+1/2} j!}{(2\pi)^{j+1}}
+           \right)+\delta_j,qquad
+                         |\delta_j|\le2^{1-\varrho}.
+\]
+All bounds here hold on the chosen scales,
+since \(f\) is polynomial in \(x\) and \(\varrho\)
+grows at least as a positive constant times
+\(x^{1/2}\).
+
+For \(c_a=v_E/(\prod_v l_{v,a}^2)\) and
+\(E_0=d_c^2/(d_\infty M_r)\), insert
+\eqref{eq:unipotent-covolume} and the formula
+for \(C_*\) in \eqref{eq:finite-cell-packet}.
+With \(d_U=\varrho(k+\varrho)\) the quotient is
+\[
+ \begin{split}
+ \frac{C_*\prod_a c_a}{r_0^2\nu^2 E_0d_\infty}
+  ={}&(1-N^{-k})^{-f}\frac{M_r}{M_k}
+     \left(\frac{V(r)}{2V(k)}\right)^f
+       v_E^{k+n+2d_U}|D_E|^{1/4-\varrho/2} \\
+  ={}&(1-N^{-k})^{-f}\exp\left(\sum_{j=k}^{r-1}\delta_j\right).
+ \end{split}
+\]
+Use the consecutive compact volumes
+\(V(j+1)/V(j)=2\pi^{j+1}/j!\)
+and \(v_E=(2/\operatorname{rd}_E)^f\).
+The total exponent of \(v_E\) is one more than
+\(\sum_{j=k}^{r-1}j=k+n+2d_U-1\).
+Both logarithmic errors in the last line are
+\(o(b^{-9})\) on the chosen scales. In particular
+the quotient is at most \(1+b^{-9}\) for large
+\(x\).
+
+For a finite set of rational packets, apply
+\eqref{eq:finite-cell-packet} at each value of
+\(t\), using one small \(L\) that works for all
+the selected packets. Apply \eqref{eq:iterated-poisson}
+with \(i=\varrho\) to the product of the top forms,
+using \eqref{eq:finite-cell-frequency} for the
+finite majorant. The finite bottom is
+\((1+b^{-6})b^{-6k|\Sigma|}\) by
+\eqref{eq:finite-cell-bottom}. The real bottoms
+multiply to at most \((1+b^{-9})/d_\infty\)
+since \(f\le b/1000\).
+The bound at the end of Appendix~\ref{app:poisson}
+is \(b^{-6kf-10}/d_\infty\) for the frequency
+error divided by \(\prod_a c_a\).
+The cutoffs off \(S_f\) are removed first on
+each finite set of heads and packets by absolute
+convergence, then the heads are exhausted.
+The bound is uniform in these choices, so
+the result holds for the sum of the retained
+single-link squares in the nondegenerate open cell.
+Dividing by \(r_0^2\nu^2\), their sum is bounded by
+\begin{equation}\label{eq:finite-cell-single-link}
+ \begin{split}
+  &(1+b^{-6})(1+b^{-9})E_0
+     \left((1+b^{-6})(1+b^{-9})b^{-6k|\Sigma|}
+                          +b^{-6kf-10}\right)\\
+  &\hspace{24mm}\le (1+b^{-4})b^{-6k|\Sigma|}E_0 .
+ \end{split}
+\end{equation}
+This is the single-link estimate entering
+\eqref{eq:fixingset}. The subsequent coarse
+estimate and positive-type argument take place
+at the original finite quotient \(\GG\).
