@@ -1,0 +1,29 @@
+con-ron: reading challenge.ndjson
+con-ron: reading compact-solution.ndjson
+con-ron: parse done: 204583 fold records — the file's 204583, 0 built-in prelude records synthesised; store 93365065 expression, 13275 level, 1356780 name nodes t=77.114s (parse 77.114s)
+con-ron: checking: 204583 declarations on 2 workers t=77.116s
+con-ron: check 77139 (37%) t=107.117s
+con-ron: check 104916 (51%) t=137.117s
+con-ron: check 126417 (61%) t=167.119s
+con-ron: check 134359 (65%) t=197.121s
+con-ron: check 140948 (68%) t=227.160s
+con-ron: check 149050 (72%) t=257.165s
+con-ron: check 157073 (76%) t=287.171s
+con-ron: check 173621 (84%) t=317.171s
+con-ron: check 185988 (90%) t=347.171s
+con-ron: check 190948 (93%) t=377.177s
+con-ron: check 195371 (95%) t=407.229s
+con-ron: check 200415 (97%) t=437.389s
+con-ron: check 203219 (99%) t=467.428s
+con-ron: check done: 204583 declarations t=483.291s (check 406.177s)
+con-ron: done: parse 77.114s, check 406.177s, 2 workers t=483.291s
+con-ron: parse done: 52173 fold records — the file's 52173, 0 built-in prelude records synthesised; store 93365065 expression, 13275 level, 1356780 name nodes t=485.184s (parse 485.184s)
+con-ron: checking: 52173 declarations on 2 workers t=485.184s
+con-ron: check done: 52173 declarations t=501.235s (check 16.051s)
+con-ron: done: parse 485.184s, check 16.051s, 2 workers t=501.235s
+con-ron: accepted 52173 declarations, 5 axioms justified by the solution compact-solution.ndjson (204583 declarations accepted) (--verified)
+con-ron: theorem riemannHypothesis justified by the solution
+con-ron: theorem riemannZeta_eq_zero_re justified by the solution
+con-ron: theorem LFunction_ne_zero_of_half_lt_re justified by the solution
+con-ron: theorem LFunction_eq_zero_re justified by the solution
+con-ron: theorem LFunction_eq_zero_re_of_isPrimitive justified by the solution
