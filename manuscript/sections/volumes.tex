@@ -380,9 +380,9 @@ the unitary determinant phase \(\epsilon\) of the edge.
 Thus
 \[
  k''_{i,n}=
- \overline{\rho_{mathrm s}}\rho_{mathrm l}\epsilon
-       \frac{k_{mathrm e}}{c_{mathrm e}}\,
-       f_G\frac{f_{mathrm s}}{f_{mathrm l}} .
+ \overline{\rho_{\mathrm s}}\rho_{\mathrm l}\epsilon
+       \frac{k_{\mathrm e}}{c_{\mathrm e}}\,
+       f_G\frac{f_{\mathrm s}}{f_{\mathrm l}} .
 \]
 In its squared modulus the finite exponent of \(|R|\)
 is \(-t(2s+t)-s(s+t)+(s+t)(s+2t)=t^2\).
@@ -426,7 +426,29 @@ first-arrow Gram formula is
 \[
  w_0\langle a_{i,0}j_i x,a_{i,0}j_i y\rangle=\langle x,S_i y\rangle.
 \]
-Thus \(d_{i,0}a_{i,0}j_i x=j_{i+1}S_i x/w_0\).
+Here one must first return the descent to the starting space.
+Write \(\widetilde j_i\) for the opposite-space isometry on the
+entire ambient depth-zero space, whose restriction to \(W\) is \(j_i\).
+Set \(A=a_{i,0}\widetilde j_i\). For \(x\in W\), define
+\(v=\widetilde j_{i+1}^{-1}d_{i,0}Ax\) in the ambient space.
+Kernel adjunction
+from Section~\ref{sec:weighted-triangle}, before projection onto
+the marked types, gives
+\(\langle v,t\rangle=\langle Ax,At\rangle\) for every ambient
+test \(t\). For \(k\) in the original principal level, extending
+its residue action by the identity on the receiver complement
+preserves the inclusion datum under simultaneous translation;
+the determinant phase cancels in the Petersson product. Hence
+\(\langle v,R(k)t\rangle=\langle A R(k)^{-1}x,At\rangle
+=\langle v,t\rangle\), so \(v\) has the original level.
+On that level the doubling calculation below expresses the Gram
+operator by limits of convolutions away from the marked places.
+Each commutes with the marked idempotent, hence so does its limit.
+Since \(x=e_0x\), the representing vector \(v\) lies in \(W\).
+For \(t\in W\) self-adjointness of its Gram operator now gives
+\(w_0\langle v,t\rangle=\langle S_i x,t\rangle\).
+Nondegeneracy on \(W\) yields
+\(d_{i,0}a_{i,0}j_i x=j_{i+1}S_i x/w_0\).
 With \(b_{i,n}\) and \(k_{i,n}\) the scalars supplied by the
 weighted square and adjoint identities after \(n\) steps, those
 identities give

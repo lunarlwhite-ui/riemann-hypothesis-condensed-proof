@@ -189,15 +189,22 @@ last columns lie in \(\bar\pi^{b_1}\) times the moved lattice of
 \(Y_0\oplus\langle1\rangle\). Their real lengths are at least
 \(d_*^2\), since this lattice has first minimum at least the
 smaller of \(1\) and the first minimum of \(Y_0\).
-The identity translate has last column of length \(1\).
+The identity translate has last column of local length \(1\) at
+each infinite place and combined Euclidean length \(\sqrt f\).
+Every other last column has length
+\(\lambda\ge d_*^2-\sqrt f\ge d_*^2/2\).
 The complex dimension of the column space is \(f(r+1)\).
 For a nonidentity last column of length \(\lambda\),
 the real decay and the preceding norm-ball estimate bound its
 integrated contribution by \(S L_\alpha(d_*/\lambda)^{A_*}\),
 where \(L_\alpha=\prod_v(32\|\alpha_v\|^2\|\omega_v\|^2)^{A_*}V_v\).
 For the real estimate, split the \(2A_*\)-moment of the
-operator decay into two \(A_*\)-moments. The first is bounded
-by the length of the last column divided by \(d_*\).
+operator decay into two \(A_*\)-moments. If \(B_v\) is the local
+matrix for this column, then
+\(\prod_v\|B_v\|\ge\max_v\|B_v e_{\rm last}\|\ge\lambda/\sqrt f\),
+since each unitary operator norm is at least one. The first
+inverse moment is thus at most \((\sqrt f/\lambda)^{A_*}
+\le(d_*/\lambda)^{A_*}\).
 The integral of the second is bounded by \(16^{A_*}V_v\) at
 each place. Indeed if \(\|B( u_0\oplus1)\|\le R\), every
 \(u\) with \(\|B(u\oplus1)\|\le R\) satisfies
@@ -208,9 +215,10 @@ The finite coset on the unfolded small group is a translate of
 For completeness, divide the columns into shells
 \(2^{k-1}d_*^2\le\lambda<2^kd_*^2\), \(k\ge0\).
 Packing disjoint balls of radius \(d_*^2/2\) gives at most
-\((1+2^{k+1})^{2f(r+1)}\) columns in the \(k\)-th ball. Hence
-the sum of \((d_*/\lambda)^{A_*}\) is at most \(10/d_*\),
-using \(d_*\ge\max(f,20)\) and \(A_*\ge2f(r+1)+2\).
+\((1+2^{k+1})^d\) columns in the \(k\)-th ball, \(d=2f(r+1)\).
+The resulting geometric sum is at most
+\(3^d(2/d_*)^{A_*}/(1-2^{d-A_*})\le16/(3d_*^2)<10/d_*\),
+using \(d_*\ge\max(f,20)\) and \(A_*\ge d+2\).
 This proves absolute unfolding and the stated error.
 
 The period is zero by orthogonality. Insert

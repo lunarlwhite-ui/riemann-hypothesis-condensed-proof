@@ -1182,9 +1182,10 @@ averages are invariant under common left multiplication by
 and transform on the lower unipotent by the difference of the
 two Bessel characters, by absorption in the upper averages.
 Their absolute convergence follows from the quadric-mass bound
-below on the points whose first argument is brought into the
-norm box by the unipotent. Call \(y\) near at \(a\) when \(Q_a y\)
-meets that box. Set
+below. Call \(y\) near at \(a\) when \(Q_a y\) meets the norm box.
+At floor \(j\) a mixed estimate requires \(V'(y)\ne0\) to imply
+nearness at \(j\). The cut \(V\) satisfies this at every floor.
+Set
 \begin{equation}\label{eq:real-floor-form}
  \mathcal J_j^\phi(p,q)=
   \frac{\vol U(k)}{\vol U(r)}\,
@@ -1435,9 +1436,9 @@ For \(j\le\varrho\), define
 For a scalar weight \(|\omega|\le1\), let
 \(F_j(x)=\int|\mathcal F_j^\omega(x,g)|\,dm_j(g)\);
 let \(F_j^+(x)\) have the absolute values inside both
-floor integrations. The same notation includes the
-mixed kernel \(V,V'\) when needed. The relevant inequalities
-are
+floor integrations. The shell majorant also allows the mixed kernel
+\(V,V'\) under the stated nearness hypothesis. For \(V'=V\) the
+two oscillatory inequalities are
 \begin{equation}\label{eq:real-two-phases}
  \begin{array}{ll}
  F_j(x)^2\le(\pi^2/|\xi|^2)^{k-1}\mathfrak D_j(x)
@@ -1608,7 +1609,8 @@ beam coordinates. Thus on shell \(i\),
 \(e_0=(\pi R_c^{24})^k t^{-s}\).
 Set \(L'=T_{i+1}^{99n}\) in \eqref{eq:real-position-band}. The sum
 is at most twice its first-term majorant since \(s>10^9n^3\).
-When \(\|V'\|_2\le\epsilon |I|^{1/2}\), the quotient measure and
+For \(V'\) vanishing off the points near at \(j\), with
+\(\|V'\|_2\le\epsilon |I|^{1/2}\), the quotient measure and
 Cauchy--Schwarz bound the geometric kernel norm there by
 \(\epsilon(\lambda|I|)^2\). With
 \(\Theta=(\vol U(k)/\vol U(r))\pi^{(2\varrho+1)k}\) this gives
@@ -1725,7 +1727,8 @@ Pointwise,
                     2|\delta_{VV}|\,|\delta_{V,V-W}|.
 \]
 For the error use the positive mixed majorant in
-\eqref{eq:real-shell-estimate}, with \(j=0\), \(t=1\),
+\eqref{eq:real-shell-estimate}, with \(j=0\) (so \(Q_0=G\) and
+the support condition on \(V-W\) is automatic), \(t=1\),
 \(L=R_c\), and \(\epsilon=b^{-5r^2}\) from
 Lemma~\ref{lem:real-cutoff}. The contribution is bounded by
 \[

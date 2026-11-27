@@ -91,7 +91,9 @@ The set \(Q\) is the selected support of \(\xi\).
 \subsection{Galois representations for the cuts}
 \label{sec:fit-galois}
 
-Fix the coefficient place \((\ell,\iota)\).
+For the simultaneous choice of twists, fix a prime \(\ell\) and an
+isomorphism \(\iota:\C\xrightarrow{\sim}\overline{\Q}_\ell\);
+integral norms at this \(\iota\) use the inclusion into \(\C_\ell\).
 Normalize the valuation by \(v_\ell(\ell)=1\).
 The length \(\operatorname{len}_\ell\) is the length over the
 finite coefficient ring \(O\) divided by its ramification index.
@@ -616,22 +618,59 @@ Let \(D\) be the set of \(d\) test primes. Let \(Y_D\)
 be the cocycles with the \(C_v\) conditions, unramified
 outside \(B\cup D\), and let \(Y_\varnothing\) impose
 unramifiedness also at \(D\).
-Write \(\pi(g)\) for the test index for \(g\in U\).
-The power-residue and corestriction argument of
-Section~\ref{subsec:fo-ordered-places} applies to
-the \(U\)-trivial module \(A\). Drop the condition
-\(y(\gamma_i)=0\) when forming the evaluation
-annihilator. Local coboundaries satisfy the other old
-relations by unramifiedness and the scalar-action
-conditions on the slopes. An annihilator \(w=(w_j)\)
-of the old tame evaluations thus gives
-\(x(g)=w_{\pi(g)}\) with the equivariance above.
-This restriction determines \(w\), since each index
-is attained. For any cocycle \(y'\) with ramification
-added at distinct new split places and with the old
-local conditions, the sum of \(x(\varphi)(y'(\delta))\)
-there is zero. Here each \(\varphi\in U\) and \(\delta\)
-has the fixed tame orientation.
+Write \(\pi(g)\) for the test index with the same action as \(g\in U\)
+on these unit roots. We prove the required relation for the full
+module \(A\), before imposing \(y(\gamma_i)=0\).
+Let \(A^D=\operatorname{Hom}(A,\mu_m)\), with the contragredient
+action twisted by the cyclotomic character. Our fixed root identifies
+\(\mu_m\) additively with \(\tfrac1m\Z/\Z\).
+At \(B\) take the images of \(C_v\) in cohomology: the local
+coboundaries satisfy the old relations and ties. Away from \(B\)
+take the unramified condition, and compare it with the condition
+relaxed to all of \(H^1\) at \(D\) alone. The two structures give
+the classes of \(Y_\varnothing,Y_D\), respectively. At a test
+prime \(A,\mu_m\) are trivial Galois modules and the residue
+characteristic is prime to \(m\). Local Tate duality pairs the
+tame quotient with the unramified dual classes, by evaluation
+on the oriented inertia generator and arithmetic Frobenius.
+Coboundaries have zero tame value there. Poitou--Tate duality
+\cite[Theorem~I.4.10]{MilneADT}, applied to these two local
+structures, therefore identifies the annihilator of the tame
+image of \(Y_D\) with the image of the unramified Frobenius
+evaluations at \(D\) of the old dual Selmer group. Indeed
+orthogonality to the diagonal global image in the sum of the
+local \(H^1\)'s gives exactly the image of the dual global
+classes; imposing the unchanged local annihilators off \(D\)
+and quotienting by the unramified primal subgroups at \(D\)
+gives this restricted pairing.
+
+Choose such a dual class for \(w=(w_j)\). Its restriction \(x\)
+to \(U=G_K\) is an additive homomorphism independent of the
+cocycle representative, since \(U\) fixes \(A\) and \(\mu_m\).
+The cocycle identity on conjugates gives
+\(x(gug^{-1})(v)=x(u)(\epsilon(g)\rho(g)^{-1}v)\).
+To see \(x(g)=w_{\pi(g)}\), decompose the underlying finite
+abelian dual over \(K\) into cyclic groups of orders \(r'\mid m\)
+and identify them with \(\mu_{r'}\). Each component of \(x\) is a
+Kummer class in \(K^\times/(K^\times)^{r'}\), unramified off
+the places above \(T\). Its valuations thereaway are divisible by
+\(r'\). Triviality of the localized class group lets us divide
+out an \(r'\)-th power to obtain a localized unit representative.
+The action on its \(r'\)-th root is detected by the \(m\)-th
+unit roots. At the matching test Frobenius this action gives the
+prescribed dual coordinate \(w_{\pi(g)}\). Every index is attained.
+
+Finally let \(y'\) satisfy the old conditions with ramification
+allowed only at \(B\) and a new list of distinct split places
+outside \(T\cup D\); in particular it is unramified at \(D\).
+Pair its class with the chosen global dual class. The sum of local
+invariants is zero by reciprocity. The old local conditions
+annihilate one another at \(B\), and two unramified classes pair
+to zero elsewhere off the new list. Hence the sum at the new
+places is precisely the required zero sum of
+\(x(\varphi)(y'(\delta))\) with the same tame orientation. The
+field \(E\) has no real places. This is the split-prime relation
+used below for \(P,\bar P\).
 
 \paragraph{The prescribed conjugate pair.}
 Fix \(h\in H\) and \(t\in O\). At \(z_0h\) take a
@@ -793,14 +832,15 @@ have length bounded by that of
 residue classes of the inverse slope are excluded by the
 characteristic polynomial of the induced pencil on the
 paired evaluation space. To obtain this polynomial,
-take the sum of the kernels of \(sT-F\), lift its
-\(T\)-image to a free submodule of \(O^{2n_i}\), and lift
-the \(F\)-map of this sum to that submodule. If \(s\) is
-off the roots of the reduced characteristic polynomial,
-\(s\) minus the lifted endomorphism is invertible.
-Surjectivity onto the \(T\)-image bounds the length
-of the kernel of \(sT-F\) on the sum by the length
-of the kernel of \(T\). Excluding zero as
+put \(Z=\sum_s\ker(sT-F)\), \(H=T(Z)\); then \(F(Z)\subset H\).
+The preimage \(\widetilde H\) of \(H\) in \(O^{2n_i}\) is free of
+rank \(2n_i\). Lift reduction \(\widetilde H\to H\) through
+\(T:Z\twoheadrightarrow H\) to \(j:\widetilde H\to Z\), and lift
+\(Fj\) to an endomorphism \(B\) of \(\widetilde H\).
+If \(s\) avoids the roots of \(\det(sI-B)\) modulo the maximal
+ideal, \(sI-B\) is onto, so \((sT-F)Z=H\).
+As \(\ker(sT-F)\subset Z\), its length equals that of
+\(\ker(T|_Z)\subset\ker T\cap F^{-1}(TY)\). Excluding zero as
 well leaves a residue by the size of the residue field.
 On all other rows give the added prime zero slope. The
 sum of lengths at \(\varpi a\) decreases by at least one,

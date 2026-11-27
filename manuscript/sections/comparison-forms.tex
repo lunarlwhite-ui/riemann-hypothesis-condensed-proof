@@ -964,8 +964,9 @@ value on some short basis vector of its domain. The
 lengths of those vectors are bounded by the short-basis
 constant divided by the domain minimum. Estimate the
 norm of that image by the operator norm of the homomorphism
-in the coefficient frames. The fixed padding has minimum
-one. If \(\lambda(W_{j,x_{\mathrm{pt}}})\ge(5b^{24})^{-1/2}\), the
+in the coefficient frames. Each definite padding summand has minimum
+at least one by the product formula on its integral Hermitian norm.
+If \(\lambda(W_{j,x_{\mathrm{pt}}})\ge(5b^{24})^{-1/2}\), the
 nonzero displacements in the Fourier pairing have
 real Euclidean length at least \(M_0=b^7 x\).
 In fact multiplication by \(N_1/\overline{\pi_g}^{\,2}\)
@@ -1101,16 +1102,19 @@ Put \(V=I_{r+t}\), \(n=r+t\), and take
 a split place of \eqref{eq:fit-split-test}. Since the
 descent intertwines the marked projector, its value
 on \(\Xi\) lies in the good space. Pairing this value
-with every good form shows that the descent is zero.
-This conclusion holds for every real Fock polynomial
-with the original finite data, on taking each
-conjugated coordinate of \(\Xi\). Indeed the joint
-highest polynomial gives the displayed descent. Its
-right real translates give the identity on the cyclic
-lowest Weyl vector of the definite receiver, whose
-translates span the receiver Weyl representation. The
-real oscillator pairing against these vectors is the
-projection onto the same joint harmonic component.
+with every good form shows that the joint-harmonic descent is zero.
+For an arbitrary real Fock polynomial on this reversed edge, the
+lift of the fixed input type is a real convolution on the output
+group of its joint-harmonic lift, with the same finite datum.
+Indeed the coefficient projection selects the real partner series;
+the nonzero projected harmonic is cyclic, and projecting its
+translates onto the finitely many compact types of the polynomial
+gives the convolution, as in Section~\ref{sec:completion-rows}.
+This local argument uses Sections~\ref{sec:seesaw-projections}
+and~\ref{sec:comparison-rallis}. Convolution of the zero descent
+vanishes. Compact translates of the highest Weyl vector span the
+definite input representation, giving this vanishing for every
+conjugated coordinate of \(\Xi\).
 
 At a marked place a reflection sum with row \(l\ne0\)
 is the sum of
@@ -1227,8 +1231,10 @@ The finite coordinates of \(d'\) and \(c'\) are integral, so
 \(M\) can be chosen to put all these finite translations in
 the subgroup fixing the finite datum. This choice is uniform
 in the two arguments. The real translation vectors then have
-length \(O(H_{\min}^{-1})\), since the definite lattice has first
-minimum one and hence a bounded short basis. Iterating the
+length \(O(H_{\min}^{-1})\): for the definite lattice the first
+minimum is at least one, so its fixed covolume and Minkowski's
+second theorem bound the last minimum and give a uniformly short
+\(E\)-basis. Iterating the
 mean with \(A\) factors therefore gives a Schwartz seminorm
 \(O(H_{\min}^{-A})\) by the fundamental theorem of calculus in the
 real Heisenberg parameters. Choose \(A\) above the polynomial

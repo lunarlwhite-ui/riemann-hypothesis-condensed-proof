@@ -66,7 +66,8 @@ Let \(\operatorname{md}(c)\) denote the additive modulus, equal to
 of \(w_a(c)^{-1}u\) under
 \(\operatorname{md}(c)^{d_a}\,dc\,d\eta_a(u)\). The orbit map
 \(s\mapsto s^{-1}e_a\) sends it to the isotropic quadric measure.
-In this chart the middle coordinates are \(cv\), and the trace
+Here \(s^{-1}e_a=c\,n_a(-v,-\beta)e_a^*\), so its middle
+coordinates are \(-cv\), with the same additive Jacobian as \(cv\). The trace
 derivative in the norm equation cancels the Jacobian of the
 opposite entry. This leaves exactly \(\operatorname{md}(c)^{d_a}\).
 The zero-pivot set has measure zero, also at split places.
@@ -266,8 +267,8 @@ for complex \(c_v\ne0\) and real \(x_v\), then
  \sum_{\substack{0\ne y\in E\\y\ {\rm integral\ off}\ S_f}}
    \frac{I(y)^{K/2}}{D(y)^6}
                \prod_{v\in\Phi}\ell_K\bigl(|c_v v(y)|^{-1}\bigr)
- \le (b\operatorname{rd}_E)^{3f}
-            \prod_{v\in\Phi}|x_v|^K(bB_0^2)^3 .
+ \le (b\operatorname{rd}_E)^{3f}(bB_0^2)^{3f}
+            \prod_{v\in\Phi}|x_v|^K .
 \end{equation}
 Indeed \(I(y)^{1/2}\le\prod_v |v(y)|\) since \(y\) is
 integral off \(S_f\). Also for \(u\ge0\),
@@ -938,7 +939,11 @@ frequency sum and the individual unequal-pivot majorants.
 For heads the partial products \(P_j\) determine \(p\); summing them
 independently uses the same bound at exponent \(K_h\),
 \(x_v=L_{v,j}^{-1}, B_0=\max_v x_v\le N^i\le b^{30mi}\),
-and \(D(P_j)=1\). Hence \(H_i^2\le b^{O(fn^9)}\), admissible as
+and \(D(P_j)=1\). The factor \(B_0^{6f}\) at each of at most
+\(i\) head sums costs at most \(b^{180fmi^2}\).
+The factors \(\prod_v|x_v|^{K_h}\) cost at most
+\(b^{30fmi^2 K_h}\) altogether. Since \(m=2n,\ i\le n,\ K_h=n^6\),
+both costs fit \(b^{O(fn^9)}\). Hence \(H_i^2\le b^{O(fn^9)}\), admissible as
 a common \(\Gamma\) in \eqref{eq:iterated-poisson}.
 
 In the compact-dual degree

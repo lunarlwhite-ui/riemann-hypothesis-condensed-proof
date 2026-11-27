@@ -1,0 +1,63 @@
+{
+  "bytes": 5172274528,
+  "sha256": "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b",
+  "records": [
+    {
+      "name": "entireL_ne_zero_of_primeError_le",
+      "offset": 568640837,
+      "nameID": 361506,
+      "typeID": 10016918,
+      "valueID": 10019161
+    },
+    {
+      "name": "IsTriangle.weightedChain_descent",
+      "offset": 4209338810,
+      "nameID": 1282821,
+      "typeID": 75736151,
+      "valueID": 75750313
+    },
+    {
+      "name": "Data.hasSum_inner_triLift",
+      "offset": 4437218629,
+      "nameID": 1300806,
+      "typeID": 79851645,
+      "valueID": 79916314
+    },
+    {
+      "name": "Data.exists_isTriangle",
+      "offset": 4447174564,
+      "nameID": 1285269,
+      "typeID": 79931100,
+      "valueID": 80100827
+    },
+    {
+      "name": "Data.exists_family_covolumeSq_le",
+      "offset": 4457657604,
+      "nameID": 1301937,
+      "typeID": 80286698,
+      "valueID": 80292800
+    },
+    {
+      "name": "selmerZ1.exists_split_primes_relations",
+      "offset": 4753993510,
+      "nameID": 1327626,
+      "typeID": 85637231,
+      "valueID": 85692823
+    },
+    {
+      "name": "IsPencil.length_le_of_unseen_class",
+      "offset": 4831309306,
+      "nameID": 1334180,
+      "typeID": 87017514,
+      "valueID": 87108646
+    },
+    {
+      "name": "Data.integral_forms_long",
+      "offset": 5171125107,
+      "nameID": 1356693,
+      "typeID": 93290096,
+      "valueID": 93292708
+    }
+  ],
+  "missing": []
+}
