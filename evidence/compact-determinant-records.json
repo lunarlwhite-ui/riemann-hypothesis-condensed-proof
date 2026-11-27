@@ -1,0 +1,53 @@
+{
+  "uncompressedBytes": 5172274528,
+  "sha256": "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b",
+  "offsetBasis": "zero-based byte offsets at the first byte of each record",
+  "names": {
+    "Data": {
+      "id": 787921,
+      "parent": 0,
+      "byteOffset": 1291648234
+    },
+    "twoSidedSubst_stackedDetProd": {
+      "id": 1337487,
+      "parent": 0,
+      "byteOffset": 4858369261
+    },
+    "lineMultiplier_integral_and_small": {
+      "id": 1349835,
+      "parent": 787921,
+      "byteOffset": 5075752671
+    },
+    "twoSidedSubst_firstColsCoord": {
+      "id": 1349934,
+      "parent": 0,
+      "byteOffset": 5077857261
+    }
+  },
+  "records": [
+    {
+      "fullName": "twoSidedSubst_stackedDetProd",
+      "byteOffset": 4858678731,
+      "rawRecord": "{\"thm\":{\"all\":[1337487],\"levelParams\":[],\"name\":1337487,\"type\":87603732,\"value\":87608770}}",
+      "name": 1337487,
+      "type": 87603732,
+      "value": 87608770
+    },
+    {
+      "fullName": "twoSidedSubst_firstColsCoord",
+      "byteOffset": 5078383932,
+      "rawRecord": "{\"thm\":{\"all\":[1349934],\"levelParams\":[],\"name\":1349934,\"type\":91585256,\"value\":91594730}}",
+      "name": 1349934,
+      "type": 91585256,
+      "value": 91594730
+    },
+    {
+      "fullName": "Data.lineMultiplier_integral_and_small",
+      "byteOffset": 5085115370,
+      "rawRecord": "{\"thm\":{\"all\":[1349835],\"levelParams\":[],\"name\":1349835,\"type\":91642723,\"value\":91717279}}",
+      "name": 1349835,
+      "type": 91642723,
+      "value": 91717279
+    }
+  ]
+}

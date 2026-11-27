@@ -1,6 +1,6 @@
 # 黎曼猜想证明压缩版（322 页 → 293 页）
 
-**[阅读 293 页英文全文（PDF）](manuscript/dirichlet-grh-293.pdf)** · **[下载 LaTeX 源码（ZIP）](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/releases/download/293p-v1/dirichlet-grh-293-tex.zip)** · [在线浏览源码](manuscript/) · [提交勘误](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/issues/new)
+**[阅读 293 页英文全文（PDF）](manuscript/dirichlet-grh-293.pdf)** · **[下载 LaTeX 源码（ZIP）](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/releases/download/293p-v2/dirichlet-grh-293-tex.zip)** · [在线浏览源码](manuscript/) · [提交勘误](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/issues/new)
 
 这份英文稿将 Kaiwen Jin 整理的 **322 页狄利克雷广义黎曼猜想证明**压缩到 **293 页**。两版使用相同的 11 pt 字号、Letter 纸张和 AMS 版式，全文减少 29 页，正文及附录 A–F 均保留。
 
@@ -14,12 +14,12 @@
 | [§8.4 有限域旗标计数](flag-count.md) | 怎样用置换的带符号求和得到完整旗标数的倒数？附 [32 组精确算术复算](check_flag.py)。 |
 | [附录 E.2 单位坐标的保留](primitive-coordinate.md) | 在完整素数幂模数上，增加指定点取零的条件后，何时仍能选到一个可逆坐标？ |
 
-逐段对读时，可用[改动索引说明](index-guide.md)和[342 处变动的行号、文件哈希](review-index.tsv)定位原文与新文。底层紧凑版 Lean 证明已在本机全量重放，五个目标命题均匹配。293 页英文改写仍开放逐步审稿。欢迎用中文或英文提交节号、公式、推导或反例。[重放方法与固定输入](replay.md) · [校验器原始日志](con-ron.log) · [公众复核入口](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/issues)
+逐段对读时，可用[改动索引说明](index-guide.md)和[345 处变动的行号、文件哈希](review-index.tsv)定位原文与新文。底层紧凑版 Lean 证明已在本机全量重放，五个目标命题均匹配。293 页英文改写仍开放逐步审稿。欢迎用中文或英文提交节号、公式、推导或反例。[重放方法与固定输入](replay.md) · [校验器原始日志](con-ron.log) · [公众复核入口](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/issues)
 
-**已知勘误 / Erratum（§11.11）**　[源码第 349 行](manuscript/sections/comparison-forms.tex#L349) 的 $\det(\delta_h^{-1}\delta_L)$ 把不同阶的矩阵写进了同一个乘积。此处应分别取行列式，再将两个标量相乘，即 $\det(\delta_h)^{-1}\det(\delta_L)$。该勘误针对文字稿的显示公式。[上游勘误与形式化核查](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/issues/4)
+**本版已修正 §11.11（第 135 页）。** 原式将不同阶矩阵直接相乘。修正版分别取行列式，再相乘。补齐单位块后的方阵恒等式给出该因子，它与 Weil 特征的相反权重逐处相消，因此式 (84) 的整性界不受这项修正影响。[修正推导、Lean 对照与复算](section11-correction.md) · [修正后的公式](manuscript/sections/comparison-forms.tex#L354)
 
 ## English edition
 
-The **293-page condensed proof of the Dirichlet generalized Riemann hypothesis** includes the classical Riemann hypothesis at modulus one. It reduces the 322-page exposition by 29 pages in the original layout. The release includes the PDF and all sources needed to rebuild it. For a correction, identify the section or equation, the inference at issue, and its effect on the conclusion. [PDF and source downloads](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/releases/tag/293p-v1) · [Build and attribution](manuscript/README.md)
+The **293-page condensed proof of the Dirichlet generalized Riemann hypothesis** includes the classical Riemann hypothesis at modulus one. It reduces the 322-page exposition by 29 pages in the original layout. The release includes the PDF and all sources needed to rebuild it. For a correction, identify the section or equation, the inference at issue, and its effect on the conclusion. [PDF and source downloads](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/releases/tag/293p-v2) · [Build and attribution](manuscript/README.md)
 
 **许可 / License**　293 页 PDF 及其 TeX 和 BibTeX 源码按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布，可在署名并标明改动后分享和改编。仓库根目录的独立审稿笔记和复算程序适用 [MIT 许可证](LICENSE)。[全文署名与许可](manuscript/README.md#license-and-attribution)

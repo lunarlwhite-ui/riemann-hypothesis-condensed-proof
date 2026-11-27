@@ -343,14 +343,19 @@ Transport the short rows by
 \(D_i^\flat\mapsto D_i^\flat\delta_\flat^{\mathsf t}\).
 These rows are integral in the chart because the original
 rows belong to the lattice represented by \(c_i^\flat\).
-Stacking the transformed upper rows with the transformed
-variable rows gives the factor
+In the fixed ordering the stacked square matrix has
+\(2m+n''=p_j+\dim L^+\) rows and columns. Its two multipliers are
+\(\diag(I_{2m},\delta_h^{-\mathsf t})\) on the left and
+\(\diag(I_{p_j},\delta_L^{\mathsf t})\) on the right, using the
+fixed matching for the columns. Taking their determinants
+separately for each of the \(s_v\) stacks at \(v\) gives the factor
 \[
-       \prod_v\det(\delta_h^{-1}\delta_L)_v^{s_v}.
+       \prod_{v\in\Phi}
+       \bigl(\det(\delta_{h,v})^{-1}\det(\delta_{L,v})\bigr)^{s_v}.
 \]
-The finite change of arguments in the Weil kernel gives
-the opposite exponent, since \(b_\eta''\) has weight
-\(-s_v\). Expanding in the first columns, the remaining
+Here the subscript \(v\) denotes evaluation at the indicated embedding.
+The Weil character of weight \(-s_v\) supplies the reciprocal
+scalar at each \(v\). Expanding in the first columns, the remaining
 change of coordinates is the Schur action at
 \(\delta_h^{-1}\). After conjugation this is precisely the
 transport in the Weyl gauge. Thus each coordinate of the
