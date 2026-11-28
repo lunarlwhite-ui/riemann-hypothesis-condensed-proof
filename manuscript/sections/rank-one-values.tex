@@ -457,35 +457,89 @@ For the Weyl pairing the monomial with index
 since the jet pairing itself contributes
 \(\prod_{v,j}\gamma_{v,j}!\).
 
-Averaging the resulting coefficient over
-the rank-one class set gives a character whose Fourier coefficient
-has at least the original \(\ell\)-adic size. Indeed, the sum of
-the normalized Fourier coefficients recovers the original value.
-Each character of this class set extends to a tame character with
-the allowed support over \(g\). In the comparison with the
-rank-\(2h'\) kernel split the definite coordinates into blocks
-of ranks \(12,4,4,2h'-20\). The normalized Hecke values from the last
-two blocks are taken at the trivial twist, and the rank-four block
-with residue character \(\omega\) contributes \(\rho_2(\eta)\).
-For the two trivial-twist factors, write \(a(\chi),b(\chi)\)
-for their normalized values at the characters of the finite group
-of tame characters. If the Fourier coefficient uses \(\chi_0\),
-then
+Put \(V=\kappa_0\), \(J=(\bar\pi_g c_{\rm jet})^{\sum_v d_v}\)
+and \(T=\prod_v d_v!/\prod_{v,j}\gamma_{v,j}!\).
+Let \(s(u)\) be the unscaled rank-\(12\) point kernel for the indicator
+and monomial just selected, with source multiplier the quotient of
+the main multiplier by that of the rank-four \(\omega\)-block.
+Finite Fourier inversion on the \(N_g\) source classes gives a tame
+character \(\psi\) and a translate \(z\) of the representatives with
 \[
- \prod_\chi a(\chi)b(\chi_0\chi^{-1})
-   =\left(\prod_\chi a(\chi)\right)\left(\prod_\chi b(\chi)\right).
+ A=N_g^{-1}\sum_{[u]}\psi(uz)s(uz),\qquad
+ |\phi(A)|_\ell\ge|\phi(s(1))|_\ell .
 \]
-At least one term has absolute value at least that of the geometric
-mean at the fixed embedding. Thus \(p_0\) can be chosen to be
-\(t_0\) times the normalized rank-four value at \(1\) and an
-appropriate root of this fixed product. Both the magnitude of
-every conjugate of that root and those of the normalized flat
-values are bounded by the corresponding maxima among the factors.
-In \eqref{eq:rank-one-depth-test} the passage from the three
-blocks to an integral form on the larger group uses the
-adjunction identity for the product of their kernels.
-The power \(N_g^2\) comes from normalizing that adjunction and
-the average over \(U(1)\).
+Choose \(z\) so the identity is represented. The source stabilizers
+are trivial, and each character of this finite quotient induces a
+weight-zero tame character supported over \(g\). Orthogonality gives
+the original coefficient as the sum of the normalized Fourier
+coefficients. The preceding derivative estimate is therefore
+\(|\phi(V^{12}JT A)|_\ell\ge|\phi(t_0)|_\ell\ell^{-F_\ell^0}\).
+
+Split the receiver into ranks \(12,4,4,2h'-20\). Write \(B_\eta\)
+for the normalized rank-four value of the \(\omega\)-block, so
+\(B_\eta/B_1=\rho_2(\eta)\). For the other two empty-weight blocks
+let \(a(\chi),b(\chi)\) be their normalized values at the trivial
+twist, with tame source characters \(\chi\) in the finite group
+\(H\) of weight-zero tame characters at the chosen places. These
+values use \(M_gD_P^2q_I^{1-2z}\|\widetilde\Xi_{P,\xi}\|^2\)
+as in Section~\ref{sec:fit-euler-insertion}.
+Fix \(L^{|H|}=\prod_{\chi\in H}a(\chi)b(\chi)\) once. Since
+\(\chi\mapsto\psi\chi^{-1}\) permutes \(H\), one may choose
+\(W=a(\chi)b(\psi\chi^{-1})\) with \(|\phi(W)|_\ell\ge|\phi(L)|_\ell\).
+The four source multipliers then multiply to the main one; equivalently
+the first block with its multiplier divided by \(\psi\) gives
+\(\psi(u)s(u)\) in the point kernel.
+
+Here is the adjunction with these normalizations. Pair linearly in
+the second argument, and write \(K_\eta(u)\) for the unscaled main
+point kernel. Start with the point evaluation on the four-block
+diagonal, using the indicated integral monomial functional on the
+first block and the constant vector on the other three. Its pairing
+with \(K_\eta(u)\) factors as the product of the four smaller
+kernels, with Weyl multiplier \(T\). Sum against each of the three
+empty-weight lifts in its receiver variable, with the conjugate
+lift coefficient and the class weights of
+Section~\ref{sec:fit-euler-insertion}; insert \(M_gD_P^2q_I^{1-2z}\)
+in each sum. In an empty-weight block of rank \(r'\), let
+\(Y=\sum_{[v]}K(v)\) be its unscaled constant-source lift.
+The normalized central action fixes \(Y\) and translates \(K(v)\).
+Thus \(\langle K(v),Y\rangle\) is constant in \(v\), and summing gives
+\(N_g\langle K(v),Y\rangle=\|Y\|^2\).
+As the scaled block lift is \(V^{r'}Y\), each contraction supplies
+its normalized value divided by \(N_g V^{r'}\). The three contractions
+therefore give the test \(\Xi_\phi\) with
+\[
+ N_g^3V^{2h'-12}\langle\Xi_\phi,K_\eta(u)\rangle
+       =T W B_\eta\,\psi(u)s(u).
+\]
+The cleared point coefficients are integral at every embedding over
+\(\ell\): \(M_g\) clears stabilizers, \(D_P\) clears each kernel, and
+\(q_I\) is an \(\ell\)-unit. For the split test, pair the last-block
+sum with a form in the intersection in \eqref{eq:fit-split-test}.
+Expanding its empty-weight lift gives the periods of
+Section~\ref{sec:comparison-forms}: the zero descent and split Hecke
+equation kill them, the nontrivial marked character kills the
+hyperplane sums, and the last block fixes the first-block
+coefficient. The other two finite sums preserve this orthogonality.
+
+Finally \(F_\eta=V^{2h'}J\sum_{[u]}K_\eta(uz)\). Summing the last
+kernel identity before division by \(N_g\) gives \(N_gA\) on the
+right. Hence
+\[
+ \frac{N_g^2\langle\Xi_\phi,F_\eta\rangle}{\rho_2(\eta)}
+             =V^{12}JT\, W B_1 A .
+\]
+Take \(p_0=t_0B_1L\). All its factors are nonzero by the exact norm
+formula and the choice of \(t_0\). This choice works for every
+\(\phi\). For each complex automorphism \(\sigma\),
+\(|\sigma L|\le\max_\chi|\sigma a(\chi)|\max_\chi|\sigma b(\chi)|\).
+The logarithms of the absolute values of these untwisted
+zero-degree norms, including \(B_1\), are bounded above by
+\(x^{O(1)}\): use the conjugate vacuum bound
+\eqref{eq:conjugate-vacuum-bound} at degree zero and the
+class count by short bases and their marked reductions.
+Thus \(\log|\sigma p_0|\le fmb/k+x^{O(1)}\le B_0\), proving
+\eqref{eq:rank-one-depth-test}.
 
 The rank-one denominator estimate for this line costs
 \(B_\ell\log\ell\). It also bounds the pairing of two such tests

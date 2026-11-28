@@ -48,7 +48,7 @@ For integral \(w\), let \(m_w(A)\) be the product over integer
 thresholds \(t\) of the principal minor on \(w_i\ge t\),
 dividing a factor by \(\det A\) when \(t\le0\).
 The factors outside the weight range cancel.
-For a unit lowest-type vector the diagonal coefficient is
+For a unit highest-weight vector of the lowest compact type, the diagonal coefficient is
 \begin{equation}\label{eq:real-FJ}
  \psi_0(pzq^{-1})=
  c_\Lambda^{-1}\int_K
@@ -810,6 +810,10 @@ conjugates the derivative by \(y\). Its two entry factors are
 absorbed into the test through
 \(|(y^{-1})_{ad}y_{cb}|/P^{40}\le1\) on the tube.
 There are at most \(r^4\) such terms at each derivative.
+At each step bound the squared first derivative by the sum of
+the squared successor Lie derivatives with their modified tests;
+apply the next interval inequality to those functions. Thus only
+first derivatives of the section occur.
 Including the reciprocal side of the cube, the total Sobolev
 factor is at most \(P^{482n^2}\). For each averaged term use
 Lemma~\ref{lem:real-cell-Haar} in the cube, with
@@ -1070,8 +1074,11 @@ the unit polydisc and \(D_v=\diag(\pi g/(b\lambda_{v,a}))_{a<m}\).
 The sum of Schur weights is left \(\mathsf U_c^0(g)\)-invariant.
 Insert the sum-one identity of its cutoff \(\chi_c\) in
 \(\beta_c=\omega_c\chi_c\) on each real \(\mathsf U^0\)-orbit,
-then right translate Haar by the shear; the other factors are
-unchanged and the averaging polydisc has volume at least one.
+integrating the sum on \(\mathsf U_c^0(g)\backslash\mathsf U^0\).
+Right translate its invariant quotient measure by the shear and
+reinsert \(\chi_c\). The right cutoff moves with the summed weight;
+the left frame box, cut, \(\omega_c\), and squared Bessel norm are
+constant on the orbit. The averaging polydisc has volume at least one.
 After the inner estimate \eqref{eq:real-class-unfold} contributes
 \(\nu d_I\).
 
@@ -1736,18 +1743,13 @@ Lemma~\ref{lem:real-cutoff}. The contribution is bounded by
 \]
 since \(d\Theta\le b^{4r^2}\) and
 \((6n+2)(10^9n^4+24k)+11\le r^2\).
-Here the degree condition follows from the
-compact-dual degree formula: the factorials in the
-ratio of the compact-dual volumes cancel the
-corresponding factors of \(d\), and the remaining
-power of \(\pi\) is nonpositive. Bounding the weight
-differences by \(L\) in the doubled-parameter convention
-gives \(d\Theta\le L^{r(r-1)/2}\le b^{2r^2}\).
-We have proved
+In the compact-dual degree formula the volume factorials cancel those
+of \(d\); the remaining power of \(\pi\) is nonpositive.
+The doubled weight differences are at most \(L\), giving
+\(d\Theta\le L^{r(r-1)/2}\le b^{2r^2}\). With
+\eqref{eq:real-band-bound}, \eqref{eq:real-top-vector} and
+\eqref{eq:real-pivot-recurrence}, the last input to
+Appendix~\ref{app:poisson} is
 \begin{equation}\label{eq:real-band-bottom}
                          |J_0|\le (1+b^{-10})/d .
 \end{equation}
-Equations \eqref{eq:real-band-bound},
-\eqref{eq:real-top-vector}, \eqref{eq:real-pivot-recurrence}
-and \eqref{eq:real-band-bottom} are the real-place input
-to the additive summation in Appendix~\ref{app:poisson}.

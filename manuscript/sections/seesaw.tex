@@ -293,38 +293,56 @@ This is the linear coefficient of the Heisenberg phase
 for the transvection. Here the star is adjunction for
 the two forms, and \((a')^\vee\) reverses the string.
 
-For target grading zero use positive-grade source columns
-and their duals in this test to obtain the Gram matrix of
-the upper-half columns of \(T\). These columns of
-\(Z_1\) are independent: in a relation choose the
-nonzero coefficient of least grade, then use the
-test at its successor down the string. The entry of
-\(T^*T v'\) at that successor is a nonzero multiple of
-the chosen coefficient. Rational Witt extension now
-aligns the positive-grade columns with those of \(T\).
-The stabilizer of the common-entry condition is exactly
-the target Bessel group. To see this, descend in the
-target string grades. The source column one grade
-higher has a nonzero pivot in the target string and
-only previously treated terms above it. The stabilizer
-therefore fixes that target vector modulo the higher
-grades. Unitarity supplies the opposite block and
-the action on the definite quotient.
+For zero target grading take \(v'=e_i,\ a'=j^\vee\) for any two
+positive-grade positions \(i,j\). The first support bound holds because
+\(\deg(i),\deg(j)\ge1\), the second asks for no target of grade zero,
+and the last follows from \(\deg(i)>0\). The \(j^\vee\)-th row of the
+inverse source Gram matrix has its only nonzero entry in column \(j\).
+The test therefore gives
+\(\langle Z_1e_j,Z_1e_i\rangle=\langle Te_j,Te_i\rangle\).
+To prove independence even when this Gram form is degenerate, let
+\(Z_1v'=0\) be a relation among the positive columns. Choose its
+lowest nonzero grade \(h\), at position \(i\), and take \(a'=i+1\)
+of grade \(h-2\). This successor exists even for \(h=1\).
+The three support conditions hold by minimality, \(Z_1v'=0\),
+and positivity of the support, respectively. At the successor
+\(T^*Tv'\) is a nonzero multiple of \(v'_i\), a contradiction.
+The columns of \(T\) are independent as well. Witt extension over
+the rational Hermitian space thus aligns the positive-grade columns
+of \(Z_1\) with those of \(T\). With no such columns this is vacuous.
 
-For the actual target grading, the negative-degree
-entries from positive source grades are already fixed
-by the common condition. For the remaining entries
-descend from the bottom of the target string in the
-order of increasing grade. To test \((b,a)\) with
-\(\deg'(b)<\deg(a)\le0\), use the source column one
-grade higher than the target pivot dual to \(b\), and
-take \(a'=a^\vee\). Its image under \(Z_1\) has pivot
-a nonzero multiple of the vector dual to \(b\), with
-terms of higher degree. These other terms pair with
-entries already shown to be zero in the lower target
-grades of \(Z_1e_a\). The two support conditions on
-the test hold by these same constraints. The identity
-with \(T^*T\) thus fixes \(Z_{1,ba}=T_{ba}\).
+Write \(F'_{>h}\) for the target subspace of grades strictly above \(h\).
+For each target string position \(b\) of grade \(h\ge0\), the source
+position \(a=b\) has grade \(h+1\). The common entries give
+\(Z_1e_a=t_a e'_b\bmod F'_{>h}\), with \(t_a\ne0\).
+Right multiplication by a source Bessel element adds to \(e_a\) only
+higher source columns, whose images lie in \(F'_{>h}\).
+For the resulting matrix a target isometry \(\delta\) preserves all
+pivot conditions exactly when
+\((\delta-1)e'_b\in F'_{>h}\) for all these \(b\):
+descend in \(h\), subtract the already controlled higher string
+terms and divide by \(t_a\). This includes the grade-zero string
+pivot; the definite summand has no positive grades. These equations
+define the target Bessel group. The preserved positive flag gives
+the opposite flag by orthogonality; the induced action on the
+remaining definite quotient is unitary.
+
+For the actual target grading, the common condition already fixes
+the entries below positive source grades. Induct upwards from the lowest
+target grade on the remaining entries. For \(h=\deg'(b)<A=\deg(a)\le0\),
+\(b\) is a string index. Its dual has grade \(-h>0\), and its
+positive source pivot \(i\) has grade \(1-h\). Take
+\(v'=e_i,\ a'=a^\vee\). The first bound follows from \(1-h\ge2-A\).
+Since \(Z_1e_i=t_i e'_{b^\vee}\bmod F'_{>-h}\) and \(-h>-A\),
+its entries of grade at most \(-A\) vanish, as the second bound requires.
+The last bound asks for entries in column \(a\) at grades
+at most \(h-1\); these equal those of \(T\) by induction and vanish
+because \(T\) has degree at least \(-1\). In the Gram identity
+for columns \(a,i\), terms above \(-h\) in \(Z_1e_i\) pair only with
+those already vanishing below \(h\). The coefficient of the remaining
+entry is \(t_i\) times a nonzero antidiagonal Gram entry, up to
+conjugation, so \(Z_{1,ba}=T_{ba}\). This includes \(a\) in the
+grade-zero definite summand.
 Only the class of \(T\) survives this second expansion.
 The orbit decomposition in the zero grading and
 this single term in the actual grading give the
@@ -395,14 +413,16 @@ majorant used to unfold \eqref{eq:unfold}.
 
 \subsection{The finite sum in an unfolded period}
 
-For the graded \(Y_j\), let \(B_j\) be its definite group times the
-upper unitriangular group of its string, \(S_j=B_j(\A_f)\) and
+For the graded \(Y_j\), let \(B_j\) be the semidirect product of its
+full grade-raising unipotent group (including the blocks between the
+string and \(X_j\)) with \(U(X_j)\). Put \(S_j=B_j(\A_f)\) and
 \(J_j=K_j(\vartheta)\subset A_j\) with \(A_j\) compact open.
 From a compact set \(D'_j\) meeting each contributing \(S_j\)-orbit
 choose one \(xJ_j\) per orbit; let \(T_j\) be the union of their
 \((S_j\cap A_j)\)-orbits, finite by compactness of \(A_jD'_j\).
 Normalize \(S_j\cap A_j\) to volume one. The orbit integral of
-\(\mathbf1_{T_j}/\mu\) is one, where the stabilizer index is
+\(\mathbf1_{T_j}/\mu\) is one on each selected orbit. For
+\(xJ_j\in T_j\) its weight denominator is
 \[
  \mu(xJ_j)=[S_j\cap xJ_jx^{-1}:S_j\cap xJ_jx^{-1}\cap A_j].
 \]
@@ -445,9 +465,9 @@ at those places. We give the finite comparison used
 for this statement.
 
 Let \(c_{\rm st}=-(j_E g\varpi)^{-1}\in E^+\).
-The string evaluation \(T\colon Y_j\to Y_{j+1}\) kills \(X_j\),
-sends each string position to the same position of the
-shorter string, and has coefficients \(1,-Nc_{\rm st},
+The string evaluation \(T\colon Y_j\to Y_{j+1}\) kills \(X_j\)
+and the last string vector when present. It sends each remaining vector
+to the same position of the shorter string, with coefficients \(1,-Nc_{\rm st},
 c_{\rm st}\) in positive, zero and negative grade for
 odd \(s\), and \(c_{\rm st},1\) in positive and negative
 grade for even \(s\). It lowers grade by one.
@@ -530,11 +550,12 @@ local isometries gives the required Bessel orbit.
 Thus \(D_j'\) can consist of one integral-stabilizer
 coset for each realized vector of deviations, with
 the representative supported at the twist places
-and their conjugates. The finite group of reduction
-at each such place has principal kernel pro-\(p\)
-for the rational prime \(p\) below it. On conjugating
-by a fixed representative, sufficiently high powers
-of \(p\) take this kernel into \(A_j\). Therefore the
+and their conjugates. At each such split place the
+level \(J_j\) reduces to the identity in the chosen factor,
+and hence also in its conjugate by unitarity. This
+principal kernel is pro-\(p\) for the prime below it.
+Sufficiently high \(p\)-power exponents take its conjugate
+by the chosen representative into \(A_j\). Therefore the
 weights \(1/\mu\) have denominators supported on
 \(q=\prod_{w\mid\mathfrak q}Nw\).
 When \(\mathfrak q=1\), the cut has \(D_j'=A_j\),
@@ -544,40 +565,78 @@ by the marked reduction kernel in rank at most \(n_m\).
 
 \subsection{Pairing two consecutive arrows}
 
-Consider the two arrows out of \(Y_j\) for even \(j\).
-The first finite Hom space is taken to its adjoint
-with the first target form negated. Let \(T,T'\) be
-the two string maps. In the resulting sum of target
-spaces the frequency is \((T^*,T')\).
-Direct evaluation on the antidiagonal strings gives
-\(-TT^*+(T')^*T'=0\); both products are the shift
-by two positions with the same coefficient at each
-position, including the middle factors \(-N\).
-The adjoint in the first component preserves degree,
-since the forms pair opposite grades.
-The product of the two theta evaluations is the theta
-evaluation of their tensor under this scaled adjoint.
-The comparison constant in this identification is
-fixed by the vacuum. Averaging over the positive
-degree spaces gives the zero term on the combined
-space. On the first unipotent the Heisenberg character
-of \(T(u-1)\) cancels the character of the incoming
-period. On the middle unipotent the two frequencies
-are \(T^*u,T'u\), so their phases cancel by the
-displayed isotropy. The remaining degree-zero
-displacement has values in the isotropic line
-\(E(z+z'')\) of the two middle vectors. In fact the
-grade-one vector of the middle string maps to
-\(c_{\rm st}(z+z'')\), and the coefficient is the
-corresponding row of \(u-1\) on \(X_{j+1}\).
-This row is additive on the unipotent and is
-surjective, as seen by the Eichler transvection
-using that grade-one vector and any prescribed
-dual row on \(X_{j+1}\). Integration along it is
-exactly the further zero term removing that plane.
-At the last pair the middle string is empty.
-There the vector \(z/\pi_N\) becomes the additional
-unit vector of \(X_m\).
+For even \(j\) put \(V=Y_j,\ V'=Y_{j+1},\ V''=Y_{j+2}\).
+Taking the adjoint of the first arrow identifies the two Hom spaces
+with the summands of \(\operatorname{Hom}(V',V^-\oplus V'')\),
+where \(V^-\) has the negative of the original source form.
+The standard-frame scalar for the adjoint is one at infinity and
+\(\epsilon\alpha/\bar\alpha\) at the finite places, with
+\(\epsilon\bar\epsilon=-1\) in the finite ideles.
+Write \(S=(T^*,T')\) for the stacked frequency. If the source
+string has length \(s\), let \(h_i,h'_i\) denote its and the target's
+antidiagonal Gram entries, and \(Te_i=t_i e'_i\) where that target
+position exists. Then
+\[
+ T^*T e_i=t_i\bar t_{s-2-i}\,h'_i h_{i+1}^{-1}e_{i+1}
+ \qquad(0\le i<s-1).
+\]
+This shifts by one string position, hence by two grades. With the
+string coefficients above, the shift coefficient is
+\(c_{\rm st}\), multiplied by \(-N\) when leaving grade zero
+and by \(-Nc_{\rm st}\) when leaving grade one.
+The reversed products \(TT^*\) and \((T')^*T'\) give this same
+shift on the middle string, and vanish on its definite part and
+last position. Hence \(S^*S=-TT^*+(T')^*T'=0\).
+
+The rational tensor theta functional on the sum equals a fixed
+\(\zeta\ne0\) times the product of the two original theta
+functionals: both are nonzero and invariant under the rational
+Heisenberg translations on the two summands. The scaled adjoint
+identifies these translations with the rational adjoint in the given
+frames, and the invariant theta line is one-dimensional.
+Adjoint preserves degree since the forms pair opposite grades.
+Thus \((U,U')\mapsto(U^*,U')\) identifies the two original
+positive-degree spaces, including their rational lattices, with
+the positive-degree space \(P_+\) of the sum. Their product Haar
+probability pushes forward to Haar probability on \([P_+]\).
+For a tensor datum \(F\), let \(\widetilde F\) denote its theta
+coordinate function and \(I_0\) the inclusion of the grade-zero part.
+The first zero term evaluated at any residual coordinate \(y\) is
+\(\int_{[P_+]}\widetilde F(I_0y+t)\,dt\). This follows by translating
+the tensor on each summand, then averaging the product. At frequency
+\(S\) replace \(F\) by \(\rho(S)F\). The product in the two original
+periods introduces the single factor \(\zeta^{-1}\).
+
+On the first unipotent the Heisenberg character cancels the character
+of the incoming period. On the middle unipotent \(n\), the displacement
+\(S(n-1)\) has no phase against \(S\) since \(S^*S=0\). Its positive
+part disappears under the first average. When the middle string is
+nonempty, its grade-one position maps under \(S\) to
+\(c_{\rm st}(z+z'')\), as the central entry \(-N\) cancels in the
+adjoint coefficient. All the remaining displacement is the row
+\(c_{\rm st}(n-1)_{1,X_{j+1}}\) into that line, where the subscript
+\(1\) denotes grade one. This row is additive: a product of two
+strictly raising terms has degree at least two. Eichler transvection
+with the grade-one vector and the prescribed dual row on \(X_{j+1}\)
+realizes every row, rationally as well as adelically. Its pushforward
+on the compact row quotient is translation-invariant, hence is
+additive Haar probability when the unipotent fibre has probability
+measure. In \(V^-\oplus V''\), \(z,z''\) have norms \(N,-N\), so
+\(z+z''\) and \((z-z'')/(2N)\) are dual isotropic vectors.
+For \(L=\operatorname{Hom}(X_{j+1},E(z+z''))\) the two zero terms
+at any further surviving coordinate \(y\) therefore give
+\[
+  \int_{[L]}\int_{[P_+]}
+      \widetilde{\rho(S)F}(I y+I_0 r+t)\,dt\,dr ,
+\]
+with \(I\) the surviving inclusion. The two integration directions
+are orthogonal, and their rational sum frame has exactly the product
+of the two quotient lattices. Fubini gives its normalized zero term
+at every \(y\), which determines the residual oscillator vector.
+The original Bessel Haar measures contribute their two fixed fibre
+masses; these and \(\zeta^{-1}\) precede every twist, datum and test.
+At the last pair the middle string is empty and no plane is removed.
+Then \(z/\pi_N\) has norm one and is the additional unit vector of \(X_m\).
 
 For the character factor, write \(2u+1\) for the
 first string length, and \(\delta_i\) for the
@@ -590,9 +649,18 @@ The zero term contributes the inverse of its
 \(\upsilon\)-value. In the middle pairs \(p'=2u-1\)
 and removal of the plane contributes \(\upsilon(\delta_1)\).
 In the last pair \(p'=u=0\).
-These factors cancel the rank shifts \((u,-2u,u)\)
-between the original and definite characters after
-including the scaled-adjoint factor. The norm-one
+To see the cancellation, write \(d_0,d_1,d_2\) for the
+three ranks before reduction. The two twists and the
+scaled adjoint give the \(\upsilon\)-exponents
+\[
+ \left(\left\lceil d_1/2\right\rceil,\,
+ \left\lfloor d_0/2\right\rfloor-\left\lfloor d_2/2\right\rfloor-d_0,\,
+ \left\lfloor d_1/2\right\rfloor\right).
+\]
+The rank differences are \((2u+1,2u,2u-1)\), including the
+extra final unit vector when \(u=0\). The endpoint ranks have
+the same parity, so the exponent differences are \((u,-2u,u)\).
+The two zero terms contribute \((-u,2u,-u)\). The norm-one
 determinants carry no absolute-value factor. In finite
 coordinates the order of evaluation is translation
 by the frequency \(\alpha^{-1}(T^*,T')\), taking the
@@ -609,9 +677,23 @@ part of the polynomial in the prescribed compact
 types is a linear combination of Schur matrix entries.
 Its integral gives the corresponding coefficient of
 the two Schur matrices of jets, in the order of the
-two arrows. At every finite tuple the compact
-integration is continuous in the real Fock vector.
-Polynomials are dense. For the passage to arbitrary
+two arrows. At each fixed finite tuple the theta functional
+is bounded in the Gaussian-coefficient \(L^1\) norm, and
+the compact family of translates has bounded operator norm.
+Thus the compact integral is continuous in this norm.
+Polynomial vectors are dense in the same norm. Indeed the
+vacuum translates span a dense subspace by Gaussian
+reconstruction. In one Fock coordinate the normalized monomial
+has coefficient norm
+\[
+  \frac{2^{n/2+1}\Gamma(n/2+1)}{\sqrt{n!}}
+       =O((1+n)^{1/4})
+\]
+by polar integration and Stirling's formula. Norms multiply in
+the finitely many coordinates. The coherent vector at \(z\) has
+coefficients of modulus \(e^{-\|z\|^2/2}|z^\beta|/\sqrt{\beta!}\)
+in these monomials, so its series converges absolutely in this
+\(L^1\) norm. For the passage to arbitrary
 real data, take the image of the dual of the fixed
 finite-dimensional definite coefficient space under
 evaluation on all finite tuples, columns and test
@@ -778,9 +860,11 @@ are the simultaneous translates
  -y/N\quad\text{in the first last column},\qquad
  -\overline y/N\quad\text{in the second last row}.
 \]
-Before this expansion all the translations were
-integral over \(N\), and they introduce no
-additional \(y\)-dependent phase there. Projection
+Before this expansion the translations at \(N\) are integral
+and fix the local vacuum, so their \(N\)-components may be
+taken to be zero. If translations are combined without this
+choice, the resulting finite-order Heisenberg phases are
+included in their coefficients. Projection
 to the \(N\)-vacuum on both sides keeps just \(y=0\).
 Applying the simultaneous sum to this projection
 therefore recovers the original pair datum.

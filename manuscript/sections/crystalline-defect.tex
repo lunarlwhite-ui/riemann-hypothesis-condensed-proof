@@ -618,8 +618,8 @@ the rank is below \(d\). Thus \(UZ=\mathcal E^h Q\).
 
 We next compare \(P_U^+\) with this same basis. There
 are integers \(k_1,k_2\) such that \(Uy=\mathcal E^h x\),
-\(x\in A_{\inf}^d\), implies \(p^{k_1}y\in A_{\max}^d\),
-and \(Uw=\mathcal E^h b\), \(w\in A_{\max}^d\), implies
+\(x\in A_{\inf}^d,\ y\in(B^+)^d\), implies \(p^{k_1}y\in A_{\max}^d\),
+and \(Uw=\mathcal E^h b\), \(w\in A_{\max}^d,\ b\in(B^+)^d\), implies
 \(p^{k_2}b\in A_{\max}^d\). For the first bound use
 \(\tau^h y=U_*x\), and for the second clear the
 denominators of \(U\). In both cases a factor
@@ -1806,7 +1806,12 @@ positive, apply the fixed-field representative
 argument. Otherwise the target order is
 nonpositive, since the open interval avoids \(0\).
 Thus \(D_0(\mathcal E y)=\mathcal E^{p^a}y'\)
-with \(y'\in K_c\). Write
+with \(y'\) initially in the localized kernel. Division by
+\(\mathcal E^{p^a}\) restores at index zero the bound \(c_0(v)\)
+just proved. At every other index \(b>0\), \(\iota_b(\mathcal E)\)
+is a unit in \(B_{\rm dR}^+\), so no filtration order is lost.
+The resulting bounds \(c\ge-u\) give \(y'\in K_c\) by the
+level-zero characterization. Write
 \(\mathcal E^{p^a}=\mathcal E_a+p r\) in the
 unramified chart. Then
 \[
@@ -2410,8 +2415,9 @@ The prescribed neighborhoods of zero and the thin centers have
 absolute value \(<\ell\). A nonzero multiple at a thick center
 would have absolute value in \((b_1-30h_2^3,b_1+30h_2^3]\),
 forcing \(\lambda\ge h_2^3\) by its defining product.
-The few-low-jumps estimate therefore gives zero on strings, and
-also on rows for \(\lambda<\lfloor h_2/5\rfloor\), when \(A<h_2/2\)
+For a string use the all-low dual case with its one low jump,
+which gives zero independently of the counting bound \(\mu\).
+The defect is also zero on rows for \(\lambda<\lfloor h_2/5\rfloor\), when \(A<h_2/2\)
 and both jump sets avoid \([-A,0)\). Otherwise \(W+1\le X\) by
 \eqref{eq:crys-defect-size}, \(A+1\le6\lambda\) and \(D_v=f_v\),
 giving length \(\le11D_v(6\mu\lambda+n_bX)\).
