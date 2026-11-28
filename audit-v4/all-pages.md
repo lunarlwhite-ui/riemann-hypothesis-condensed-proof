@@ -1,6 +1,6 @@
 # Complete page navigation
 
-Each physical page in the new PDF points back to the source ranges in the previous edition. These links describe pagination; the mathematical evidence for the new follow-up is in [119 pages](pages.md) and [16 statements](statements.md). The previous independent reasoning is preserved in the [pinned 294-page register](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/blob/0caf71b78ab77ad85871efa640b6a6a35c9a2c29/audit-v3/pages.md).
+Each physical page in the new PDF points back to the source ranges in the previous edition. These links describe pagination; the mathematical evidence for the new follow-up is in [119 pages](pages.md) and [16 statements](statements.md). The previous independent reasoning is preserved in the [pinned 294-page register](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof/blob/0caf71b78ab77ad85871efa640b6a6a35c9a2c29/audit-v3/pages.md).
 
 | New PDF | v3 source page(s) | New section or topic starting on this page |
 |---:|---|---|

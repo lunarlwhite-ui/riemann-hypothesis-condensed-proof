@@ -1,6 +1,6 @@
 # 黎曼猜想证明压缩版（322 页 → 299 页）
 
-**[阅读 299 页英文 PDF](manuscript/dirichlet-grh.pdf)** · **[下载可编译的 TeX](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/releases/download/proof-v4/dirichlet-grh-v4-tex.zip)** · [逐页核验](audit-v4/pages.md) · [逐项推导](audit-v4/statements.md) · [提交勘误](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/issues/new)
+**[阅读 299 页英文 PDF](manuscript/dirichlet-grh.pdf)** · **[下载可编译的 TeX](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof/releases/download/proof-v4/dirichlet-grh-v4-tex.zip)** · [逐页核验](audit-v4/pages.md) · [逐项推导](audit-v4/statements.md) · [提交勘误](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof/issues/new)
 
 这份英文稿从 Kaiwen Jin 的 322 页稿压缩而来，保留原 11 pt AMS 版式、Letter 纸张及附录 A–F。它讨论狄利克雷广义黎曼猜想，包括模数 1 的经典黎曼猜想。基础形式证明由 Levent Alpöge 与 Claude 完成，本版使用 OpenAI Codex 协助整理。[原始英文稿](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/tree/163ad1f1289299b14dad7f48aa292cd5f85c69ca) · [固定 Lean 源码](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207)
 
@@ -15,12 +15,12 @@
 | 比较对象 | 记录 |
 |---|---|
 | 322 页原稿与本版的 386 段源码差异 | [逐段行号与校验和](review-index.tsv) · [可复算方法](index-guide.md) |
-| 294 页候选稿与原核验 | [固定版本及台账](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/tree/0caf71b78ab77ad85871efa640b6a6a35c9a2c29/audit-v3) |
-| 已公开的 293 页稿 | [历史发布及附件](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/releases/tag/293p-v2) |
+| 294 页候选稿与原核验 | [固定版本及台账](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof/tree/0caf71b78ab77ad85871efa640b6a6a35c9a2c29/audit-v3) |
+| 已公开的 293 页稿 | [历史发布及附件](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof/releases/tag/293p-v2) |
 | 第 8 节旗标计数与第 11 节行列式修订 | [旗标推导](flag-count.md) · [行列式修正](section11-correction.md) |
 
 ## English edition
 
-This 299-page condensed exposition of Dirichlet GRH includes the classical Riemann hypothesis. The review identifies the hypotheses of each inference. The revision expands the two Section 7 arguments and records the second reads of the sensitive normalizations. [Manuscript](manuscript/) · [English mathematical evidence](audit-v4/) · [Release](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/releases/tag/proof-v4)
+This 299-page condensed exposition of Dirichlet GRH includes the classical Riemann hypothesis. The review identifies the hypotheses of each inference. The revision expands the two Section 7 arguments and records the second reads of the sensitive normalizations. [Manuscript](manuscript/) · [English mathematical evidence](audit-v4/) · [Release](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof/releases/tag/proof-v4)
 
 修订 PDF 和 TeX/BibTeX 源码按 CC BY 4.0 公开。独立审稿材料和复算代码适用仓库 MIT 许可。[署名和许可](manuscript/README.md#license-and-attribution) · [MIT](LICENSE)

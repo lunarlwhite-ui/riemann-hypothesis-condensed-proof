@@ -10,13 +10,13 @@ Levent Alpöge and Claude developed the underlying proof. Kaiwen Jin wrote the 3
 
 Among the changes are a tighter intermediate bound in §3.2, a cycle-index computation of the full flag count in §8.4, and a local-duality argument in Appendix E.2. The source Lean development is pinned to **72fead102f663d5c7a407964a13dc0cf9d977207**. The published kernel checks cover the formal proof objects. The rewritten English arguments still require independent review. [Lean source](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207) · [Verification record](https://math.mit.edu/~drew/shortgrh/)
 
-**Revision 4, November 28, 2026.** Section 7 now treats the positive-column orbit, all pivots and the vector-valued double constant term. The rank-one test, the Selmer conditions, the crystalline bound and the real estimates include additional derivations and corrected hypotheses. The public follow-up pairs the 119 baseline pages and 16 numbered statements with their written arguments. [Review](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/tree/proof-v4/audit-v4)
+**Revision 4, November 28, 2026.** Section 7 now treats the positive-column orbit, all pivots and the vector-valued double constant term. The rank-one test, the Selmer conditions, the crystalline bound and the real estimates include additional derivations and corrected hypotheses. The public follow-up pairs the 119 baseline pages and 16 numbered statements with their written arguments. [Review](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof/tree/proof-v4/audit-v4)
 
 ## License and attribution
 
 The 299-page PDF and its editable LaTeX and BibTeX sources in this directory are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt this edition, including commercially. Give appropriate credit, link to the license, and indicate changes. [Full license text](LICENSE.txt)
 
-Suggested credit: *A Proof of the Generalized Riemann Hypothesis for Dirichlet L-Functions*, 299-page condensed edition. Underlying proof by Levent Alpöge and Claude; English exposition by Kaiwen Jin; independent revision prepared with OpenAI Codex. [Project page](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Suggested credit: *A Proof of the Generalized Riemann Hypothesis for Dirichlet L-Functions*, 299-page condensed edition. Underlying proof by Levent Alpöge and Claude; English exposition by Kaiwen Jin; independent revision prepared with OpenAI Codex. [Project page](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Build
 

@@ -34,7 +34,7 @@ These SHA-256 hashes cover the complete PDF bytes without normalization. A types
 |---|---:|---|
 | [Upstream manuscript](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/blob/163ad1f1289299b14dad7f48aa292cd5f85c69ca/proof-of-GRH.pdf) | 322 | `f9e9f3aba9486d1ace2c5a073c4abe9d47f443ac36bf74e55f26ef986ba7b546` |
 | [293-page revision, corrected §11.11](manuscript/dirichlet-grh-293.pdf) | 293 | `0d2c392e0d8b5ca3685e2c38ae552f14afca1c737df177c901322fd6fe49965a` |
-| [294-page candidate](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/blob/0caf71b78ab77ad85871efa640b6a6a35c9a2c29/manuscript/dirichlet-grh.pdf) | 294 | 0f47b71ae08bbcd85296b91970053bc0fa11bab1670ee50685eefc629d2d5faf |
+| [294-page candidate](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof/blob/0caf71b78ab77ad85871efa640b6a6a35c9a2c29/manuscript/dirichlet-grh.pdf) | 294 | 0f47b71ae08bbcd85296b91970053bc0fa11bab1670ee50685eefc629d2d5faf |
 | [299-page English revision](manuscript/dirichlet-grh.pdf) | 299 | 6edaac658077ffe4a8a3be8377dbdf935d7922d6e9427f59b9fa02b882d73870 |
 
-The [pre-correction PDF](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/blob/e1bcb4b322f5c32f56410faa51454d2e5b6eae36/manuscript/dirichlet-grh-293.pdf) at commit e1bcb4b has SHA-256 f23c93162130fbc8c0ad94be04de036234a5936304a93b0f4d57452c24251587. Only the section source for §11.11 changed between these two manuscript versions. [Correction and proof check](section11-correction.md)
+The [pre-correction PDF](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof/blob/e1bcb4b322f5c32f56410faa51454d2e5b6eae36/manuscript/dirichlet-grh-293.pdf) at commit e1bcb4b has SHA-256 f23c93162130fbc8c0ad94be04de036234a5936304a93b0f4d57452c24251587. Only the section source for §11.11 changed between these two manuscript versions. [Correction and proof check](section11-correction.md)

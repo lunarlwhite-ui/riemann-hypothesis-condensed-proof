@@ -8,7 +8,7 @@
 | 扭曲、原格分母、周期格及伽罗瓦附着 | 56 | 5 | [算术](arithmetic.md) · [临界端点](endpoint.md) · [附录 D](period-lattices.md) |
 | 附录 A–C | 37 | 6 | [CM 曲线、实积分与稳定转移](local-estimates.md) |
 
-这 16 条包括主定理 1.1、命题 3.1–3.3、8.4、9.1、9.2、10.1、A.1、A.2、B.1、B.6、B.7、B.9、E.1 和 F.1，编号类别以逐项表为准。正文中带假设的命题保持原来的条件；应用到主定理时，台账指明这些条件由哪一步提供。上轮另有 171 页与 27 条陈述在列明前提下重推，4 个物理页为目录等非证明材料。[294 页基准全表](https://github.com/lunarlwhite-ui/dirichlet-grh-293-review/blob/0caf71b78ab77ad85871efa640b6a6a35c9a2c29/audit-v3/pages.md)
+这 16 条包括主定理 1.1、命题 3.1–3.3、8.4、9.1、9.2、10.1、A.1、A.2、B.1、B.6、B.7、B.9、E.1 和 F.1，编号类别以逐项表为准。正文中带假设的命题保持原来的条件；应用到主定理时，台账指明这些条件由哪一步提供。上轮另有 171 页与 27 条陈述在列明前提下重推，4 个物理页为目录等非证明材料。[294 页基准全表](https://github.com/lunarlwhite-ui/riemann-hypothesis-condensed-proof/blob/0caf71b78ab77ad85871efa640b6a6a35c9a2c29/audit-v3/pages.md)
 
 ## 两处第 7 节补证
 
